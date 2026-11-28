@@ -1,144 +1,138 @@
 {
   "version": 1,
-  "fetchedAt": 1795868621230,
+  "fetchedAt": 1795904071985,
   "items": [
     {
       "topic": "story",
-      "fact": "The campaign is split into five chapters with 91 story missions in total, following the duo Jason and Lucia through Leonida's criminal underworld.",
+      "fact": "The campaign runs 91 story missions across five chapters, and Jason and Lucia are the leads.",
       "source": "pcgamer.com",
       "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
     },
     {
       "topic": "story",
-      "fact": "Story missions per chapter are 22, 11, 26, 25 and 7. Chapter 2 also has three optional missions and Chapter 3 has one.",
+      "fact": "Chapter 1 has 22 missions, Chapter 2 has 11 (plus 3 optional), Chapter 3 has 26 (plus 1 optional), Chapter 4 has 25, and Chapter 5 has 7, ending with the finale.",
       "source": "gamerant.com",
       "url": "https://gamerant.com/gta-6-main-story-missions-chapters-list/"
     },
     {
       "topic": "story",
-      "fact": "The chapters are named Just Like Paradise, Paradise Lost, Tits Ass Drug Money, Vice City Baby, and Top of the World, Ma. They are set mainly in the Leonida Keys, Port Gellhorn, and then Vice City.",
+      "fact": "The chapters move through the Leonida Keys, then Port Gellhorn, then Vice City for chapters 3 to 5.",
       "source": "gamesradar.com",
       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-mission-list/"
     },
     {
-      "topic": "story",
-      "fact": "Each chapter has a point of no return. For example, Chapter 1 locks once you start Tourist Trap, and Chapter 3 ends after the Cartel Heist, where you pick Hang Out or Go Now. After the finale you return to the Chapter 5 point of no return to finish side content.",
-      "source": "gamerant.com",
-      "url": "https://gamerant.com/gta-6-missables-points-of-no-return-grand-theft-auto-6/"
-    },
-    {
       "topic": "characters",
-      "fact": "The two playable leads are Jason and Lucia. Chapter 1 starts with Jason, and Lucia joins in after her prologue and the Coming Home mission. Supporting names include Donnie, Cal, Dre'Quan, Raul, Tyrone, and Boobie.",
+      "fact": "Chapter 1 starts with Jason in the Keys, where Lucia returns in the mission 'Coming Home'. Recurring characters include Cal, Donnie, Brian, Dre'Quan and Raul.",
       "source": "pcgamer.com",
       "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
     },
     {
       "topic": "map",
-      "fact": "Leonida has six regions: Vice City, Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia, and Mount Kalaga National Park. Rockstar says the map is about twice the size of GTA 5's.",
-      "source": "videogameschronicle.com",
-      "url": "https://www.videogameschronicle.com/news/gta-6-map-is-officially-twice-as-large-as-gta-5-features-hurricanes-and-tropical-storms/"
-    },
-    {
-      "topic": "map",
-      "fact": "One interactive map lists 1,075 marked places across Leonida, sorted into nine categories. Those include robbery targets, safehouses, and hidden packages.",
+      "fact": "Leonida has six regions, ranging from Vice City's beaches and islands to the forests of Mount Kalaga. One interactive map marks 1,075 places across them.",
       "source": "thegamer.com",
       "url": "https://www.thegamer.com/gta-6-interactive-map-every-location-in-leonida/"
     },
     {
       "topic": "collectibles",
-      "fact": "There are 18 collectible card sets. Cards can be sold at pawn shops, and you can view your collection in a wooden box in your apartment.",
+      "fact": "There are 18 collectible card sets, such as Vice City Flamingos with 24 cards and Jack of Hearts with 36. You can sell the cards at pawn shops.",
       "source": "pushsquare.com",
       "url": "https://www.pushsquare.com/guides/gta-6-collectible-card-locations"
     },
     {
       "topic": "collectibles",
-      "fact": "Dexerto has pinned 103 collectible cards on its map so far, spread across places like Hamlet, Key Lento, Port Gellhorn, and Grassrivers.",
-      "source": "dexerto.com",
-      "url": "https://www.dexerto.com/wikis/gta-6/collectible-card-locations/"
+      "fact": "The game has 45 Magazine Styles that unlock cosmetic hair, makeup and tattoo styles. You collect them by scanning them with the WAiNK app.",
+      "source": "pushsquare.com",
+      "url": "https://www.pushsquare.com/guides/gta-6-magazine-style-locations"
     },
     {
       "topic": "collectibles",
-      "fact": "Cards, books and magazines found in safehouses like the Chapter 2 motel move elsewhere after a chapter's point of no return. You can still find them, but not in the original spot.",
-      "source": "gamerant.com",
-      "url": "https://gamerant.com/gta-6-missables-points-of-no-return-grand-theft-auto-6/"
+      "fact": "The Progress menu lists more than 250 animal species, grouped into Hunting, Fishing, Birds and other categories.",
+      "source": "gamesradar.com",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-animals/"
+    },
+    {
+      "topic": "collectibles",
+      "fact": "There are 33 Underwater Discovery locations, and many of them hold Kenton's Treasures.",
+      "source": "pushsquare.com",
+      "url": "https://www.pushsquare.com/guides/gta-6-underwater-discoveries-locations-and-kentons-treasures"
+    },
+    {
+      "topic": "money",
+      "fact": "Robberies are the fastest way to earn cash. Hovering over a target on the map shows its likely payout and any key valuables.",
+      "source": "gamesradar.com",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-make-money-fast/"
+    },
+    {
+      "topic": "money",
+      "fact": "Large bank vault robberies pay up to $200,000. They unlock near the end of Chapter 4 after the side quest 'That's Where The Money Is...'.",
+      "source": "dexerto.com",
+      "url": "https://www.dexerto.com/wikis/gta-6/how-to-make-money-fast/"
+    },
+    {
+      "topic": "money",
+      "fact": "Randy's Wish List asks for 18 high-end sports cars and pays $30,000 or more per car. It becomes available partway through Chapter 3.",
+      "source": "insider-gaming.com",
+      "url": "https://insider-gaming.com/gta-6-money-making/"
+    },
+    {
+      "topic": "vehicles",
+      "fact": "Moses buys stolen cars in Chapter 2, but only ones without trackers. Check for trackers with the WAiNK app before you deliver a car.",
+      "source": "dexerto.com",
+      "url": "https://www.dexerto.com/wikis/gta-6/how-to-make-money-fast/"
     },
     {
       "topic": "activities",
-      "fact": "Optional Chapter 2 activities include Thrillbillies, Twist Wrist Smash Grab, Hit Kingpin Bowling, Hit Avery Pawn, and Veteran Hunted, which is Jason only. You can do them before leaving the motel area.",
+      "fact": "There are 40 unique race locations. Races charge an entry fee and a vehicle rental fee, and a win pays more than you put in.",
+      "source": "insider-gaming.com",
+      "url": "https://insider-gaming.com/gta-6-money-making/"
+    },
+    {
+      "topic": "activities",
+      "fact": "Sunken treasure hunts unlock after the Chapter 1 mission 'Island Dreams' once you visit Kenton in Key Lento. A haul sells for about $2,600.",
+      "source": "dexerto.com",
+      "url": "https://www.dexerto.com/wikis/gta-6/how-to-make-money-fast/"
+    },
+    {
+      "topic": "tips",
+      "fact": "Collect the Starlet Motel's cards and publications before Chapter 2 ends, because the motel stops being your safehouse and they become missable.",
       "source": "gamespot.com",
       "url": "https://www.gamespot.com/articles/gta-6-dont-finish-chapter-2-before-doing-these-things/"
     },
     {
-      "topic": "activities",
-      "fact": "The side content includes Strangers & Freaks missions, such as Kirk's skunk ape hunt, plus robbery missions like Moses vehicle drop-offs and Kitty Litter Labs. There is also a house repair exploration task.",
-      "source": "pushsquare.com",
-      "url": "https://www.pushsquare.com/guides/gta-6-guide"
-    },
-    {
-      "topic": "money",
-      "fact": "Money is tight early on, and robbery loot is sold in stash bags to fences, Tyrone in Vice City, or earlier contacts like Donnie and Dunk. Tyrone pays the best prices.",
-      "source": "pcgamer.com",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-infinite-money-glitch/"
-    },
-    {
-      "topic": "money",
-      "fact": "Chapter 4's Bad Driver mission lets you kill Felipe for an immediate $20,000. Sparing him instead unlocks his car later.",
+      "topic": "tips",
+      "fact": "In Chapter 4 you can kill Felipe for an immediate $20,000, or spare him and get his car later through a follow-up mission.",
       "source": "comicbook.com",
       "url": "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
     },
     {
-      "topic": "vehicles",
-      "fact": "Vans have 10 slots for stash bags, which is why they suit loot runs. Pest control vans are parked outside the Hamlet warehouse.",
-      "source": "pcgamer.com",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-infinite-money-glitch/"
-    },
-    {
-      "topic": "vehicles",
-      "fact": "A Chapter 3 Snapmatic post leads to a free garage and a unique 1010 Cheetah. The post disappears after a while, so check your phone often.",
-      "source": "gamerant.com",
-      "url": "https://gamerant.com/gta-6-missables-points-of-no-return-grand-theft-auto-6/"
-    },
-    {
       "topic": "tips",
-      "fact": "Make manual saves often and rotate save slots. Missions can't be replayed, and old manual saves are the only way to redo story sections without restarting.",
-      "source": "gamerant.com",
-      "url": "https://gamerant.com/gta-6-patch-jason-grayed-out-cant-switch-bug"
+      "fact": "Save manually, because autosave has been inconsistent. The game autosaves only after major single-player missions and some side missions.",
+      "source": "videogameschronicle.com",
+      "url": "https://www.videogameschronicle.com/news/grand-theft-auto-6-has-received-a-new-patch-which-fixes-autosaving/"
     },
     {
-      "topic": "tips",
-      "fact": "Before ditching Donnie's car in Chapter 1, take the unique H&L .38 Revolver from its trunk. You can't get it once the car is gone.",
+      "topic": "patches",
+      "fact": "Update 01.002.002 shipped on November 23. It fixes crashes, autosaving, weather that wouldn't change, phone calls that didn't trigger, and being unable to lose a Wanted Level.",
+      "source": "support.rockstargames.com",
+      "url": "https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s"
+    },
+    {
+      "topic": "patches",
+      "fact": "The same patch also fixes the gym deadlift bar and partners not handing over bags to sell to fences. It is about 603 MB on PS5 and 1.6 GB on Xbox Series X|S.",
+      "source": "purexbox.com",
+      "url": "https://www.purexbox.com/news/2026/11/gta-6-update-now-live-on-xbox-series-xs-includes-seven-official-fixes"
+    },
+    {
+      "topic": "patches",
+      "fact": "Players found a stash bag duplication glitch that multiplies a bag's value until it maxes out at $130,000.",
       "source": "comicbook.com",
-      "url": "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
-    },
-    {
-      "topic": "patches",
-      "fact": "Update 1.002.002 came out on November 23. It fixes crashes, autosave failures, weather that wouldn't change, phone calls that failed to trigger, and the inability to lose a Wanted level.",
-      "source": "kotaku.com",
-      "url": "https://kotaku.com/gta-6s-first-post-launch-update-fixes-7-bugs-2000759480"
-    },
-    {
-      "topic": "patches",
-      "fact": "The patch also fixed a stuck gym deadlift bar and partners not handing over bags to sell to fences.",
-      "source": "techradar.com",
-      "url": "https://www.techradar.com/gaming/gta-6s-first-update-delivers-3-key-fixes-for-ps5-and-xbox-gamers-cures-autosave-and-mission-failing-woes-and-makes-dynamic-weather-actually-work"
-    },
-    {
-      "topic": "patches",
-      "fact": "A Chapter 3 softlock is still reported after the patch. After the Missing Persons side quest, Jason is greyed out and can't be selected. Reported workarounds are loading an older manual save or calling Dunk.",
-      "source": "gamerant.com",
-      "url": "https://gamerant.com/gta-6-patch-jason-grayed-out-cant-switch-bug"
-    },
-    {
-      "topic": "patches",
-      "fact": "The base game is 212GB, and PS5 players were still reporting error CE-108255-1 as of November 25. Free space of about twice the install size may be needed to install patches.",
-      "source": "engadget.com",
-      "url": "https://engadget.com/2329878/gta-6-performance-ways-make-sure-console-not-holding-back"
+      "url": "https://comicbook.com/gaming/news/ultra-fast-gta-6-stash-bag-money-glitch-lets-users-make-1-5-million-in-5-minutes/"
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 74949,
-    "outputTokens": 3138,
-    "searches": 3
+    "inputTokens": 91543,
+    "outputTokens": 2857,
+    "searches": 4
   }
 }
