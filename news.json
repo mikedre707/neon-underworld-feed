@@ -1,7 +1,27 @@
 {
   "version": 1,
-  "fetchedAt": 1795884851592,
+  "fetchedAt": 1795909284679,
   "items": [
+    {
+      "id": "n1cmo7wwcdwv",
+      "title": "GTA 6 dev defends Rockstar after landslide vote against union deal",
+      "summary": "Rockstar North programmer Thomas March says he voted against union recognition and calls the studio the best place he has worked, after a 75.3% to 24.7% ballot result.",
+      "source": "GamesRadar",
+      "category": "Community",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-dev-defends-rockstar-after-landslide-vote-against-union-deal-says-its-the-best-place-ive-ever-worked-and-it-was-endlessly-frustrating-to-see-people-imply-otherwise/",
+      "publishedAt": 1795891284679,
+      "firstSeen": 1795909284679
+    },
+    {
+      "id": "n25dri6tgbpy",
+      "title": "GTA 6 Secret Lets You Own a Police Car",
+      "summary": "A Reddit user found that a Sheriff-equipped Construction Bison spawning in Mariana County can be registered at a vehicle shop and kept with its livery and sirens.",
+      "source": "ComicBook.com",
+      "category": "Community",
+      "url": "https://comicbook.com/gaming/news/gta-6-secret-lets-you-own-a-police-car/",
+      "publishedAt": 1795887684679,
+      "firstSeen": 1795909284679
+    },
     {
       "id": "n2g8w7i6r00o",
       "title": "Gamer Gets Hate for Playing GTA 6 While Their Wife is Giving Birth",
@@ -21,6 +41,16 @@
       "url": "https://engadget.com/2329878/gta-6-performance-ways-make-sure-console-not-holding-back",
       "publishedAt": 1795863251592,
       "firstSeen": 1795884851592
+    },
+    {
+      "id": "n0tzgmx5i3ir",
+      "title": "Unofficial GTA 6 PC Port Is Now Live, No Building Required",
+      "summary": "The ScarlettPort project (v0.5.3) is now public on GitHub with its own launcher, while Take-Two has issued a DMCA takedown against the rival Leonida project.",
+      "source": "Game Rant",
+      "category": "Leak",
+      "url": "https://gamerant.com/gta-6-unofficial-pc-port-scarlettport-release/",
+      "publishedAt": 1795822884679,
+      "firstSeen": 1795909284679
     },
     {
       "id": "n1qpfq5gogz2",
@@ -71,43 +101,13 @@
       "url": "https://www.gamesradar.com/games/grand-theft-auto/former-rockstar-artist-says-gta-6-looks-almost-flawless-but-loses-to-red-dead-redemption-2-in-a-few-areas/",
       "publishedAt": 1795765870053,
       "firstSeen": 1795852270053
-    },
-    {
-      "id": "n1p2gs4ddsdu",
-      "title": "December 11 is Suddenly an Exciting Day for GTA 6 Players",
-      "summary": "Rockstar will release the GTA 6 Original Score by Justice on December 11, on CD, vinyl and streaming.",
-      "source": "Game Rant",
-      "category": "Update",
-      "url": "https://gamerant.com/gta-6-original-score-release-december-11-2026",
-      "publishedAt": 1795734955112,
-      "firstSeen": 1795752955112
-    },
-    {
-      "id": "n0pbqa1zmb90",
-      "title": "GTA 6 Cut Features Officially Revealed by Rockstar",
-      "summary": "Rockstar developers told PCGames.de that tennis, prone, house furnishing, item crafting and cinema visits were cut from the final game.",
-      "source": "Game Rant",
-      "category": "Update",
-      "url": "https://gamerant.com/grand-theft-auto-gta-6-cut-features/",
-      "publishedAt": 1795731355112,
-      "firstSeen": 1795752955112
-    },
-    {
-      "id": "n1tqzfh3at0t",
-      "title": "GTA 6 Secret Mission in Capri: How to Find and Complete the Hidden Mission",
-      "summary": "A walkthrough of a hidden Capri mission that starts when you surrender to police and ends with the CPD Moreland 850 shotgun.",
-      "source": "Video Games Chronicle",
-      "category": "Update",
-      "url": "https://www.videogameschronicle.com/guide/gta-6-secret-mission-in-capri-how-to-find-and-complete-the-hidden-mission/",
-      "publishedAt": 1795712051592,
-      "firstSeen": 1795884851592
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 85604,
-    "outputTokens": 1343,
-    "searches": 3
+    "inputTokens": 50044,
+    "outputTokens": 795,
+    "searches": 2
   },
-  "added": 4
+  "added": 3
 }
