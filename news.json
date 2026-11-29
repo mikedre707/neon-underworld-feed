@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": 1795909284679,
+  "fetchedAt": 1795937386660,
   "items": [
     {
       "id": "n1cmo7wwcdwv",
@@ -43,6 +43,26 @@
       "firstSeen": 1795884851592
     },
     {
+      "id": "n0hwqds6dgmd",
+      "title": "How to unlock Hurricanes in GTA 6, and Freddie's Bunker walkthrough",
+      "summary": "A guide to the Freddie Gibbs bunker questline that unlocks random hurricane weather in Leonida.",
+      "source": "GamesRadar",
+      "category": "Update",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-hurricane/",
+      "publishedAt": 1795850986660,
+      "firstSeen": 1795937386660
+    },
+    {
+      "id": "n1evktf6hkat",
+      "title": "Storm chaser praises GTA 6's \"realistic\" hurricanes after finally experiencing advanced weather",
+      "summary": "Veteran storm chaser Reed Timmer said GTA 6's hurricanes, which unlock after Freddie Gibbs' bunker mission, are \"pretty realistic for a hurricane chase.\"",
+      "source": "Dexerto",
+      "category": "Community",
+      "url": "https://www.dexerto.com/gta/storm-chaser-praises-gta-6s-realistic-hurricanes-after-finally-experiencing-advanced-weather-3431680/",
+      "publishedAt": 1795850986660,
+      "firstSeen": 1795937386660
+    },
+    {
       "id": "n0tzgmx5i3ir",
       "title": "Unofficial GTA 6 PC Port Is Now Live, No Building Required",
       "summary": "The ScarlettPort project (v0.5.3) is now public on GitHub with its own launcher, while Take-Two has issued a DMCA takedown against the rival Leonida project.",
@@ -81,33 +101,13 @@
       "url": "https://www.videogameschronicle.com/guide/gta-6-presidents-bunker-questline-walkthrough-all-locations-codes-puzzles-and-rewards/",
       "publishedAt": 1795798451592,
       "firstSeen": 1795884851592
-    },
-    {
-      "id": "n0xx8jq0asv9",
-      "title": "GTA 6 multiplayer reportedly running on PC as unofficial ports near completion, but it's certainly no Grand Theft Auto Online",
-      "summary": "PortWatch says TeK's group has a private unofficial PC build with players, cars and proximity voice chat running at 25 to 30 fps, and mods are also reportedly appearing.",
-      "source": "GamesRadar",
-      "category": "Leak",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-multiplayer-reportedly-running-on-pc-as-unofficial-ports-near-completion-but-its-certainly-no-grand-theft-auto-online/",
-      "publishedAt": 1795769909759,
-      "firstSeen": 1795787909759
-    },
-    {
-      "id": "n1wzvlcothif",
-      "title": "Former Rockstar artist says GTA 6 looks \"almost flawless\" but loses to Red Dead Redemption 2 in a few areas",
-      "summary": "Ex-Rockstar environment artist David O'Reilly explored Mount Kalaga and said GTA 6's rivers and wilderness detail are slightly behind RDR2's, while its urban detail is stronger.",
-      "source": "GamesRadar",
-      "category": "Community",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/former-rockstar-artist-says-gta-6-looks-almost-flawless-but-loses-to-red-dead-redemption-2-in-a-few-areas/",
-      "publishedAt": 1795765870053,
-      "firstSeen": 1795852270053
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 50044,
-    "outputTokens": 795,
-    "searches": 2
+    "inputTokens": 98400,
+    "outputTokens": 1540,
+    "searches": 4
   },
-  "added": 3
+  "added": 2
 }
