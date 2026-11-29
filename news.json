@@ -1,7 +1,17 @@
 {
   "version": 1,
-  "fetchedAt": 1795937386660,
+  "fetchedAt": 1795971430821,
   "items": [
+    {
+      "id": "n094didcxz2t",
+      "title": "This Hidden GTA 6 Garage Features A Deep-Cut Undead Nightmare Callback",
+      "summary": "A Rockstar-focused dataminer found a GTA 6 garage painting depicting Ayauhtéotl and the jade mask from Red Dead Redemption's Undead Nightmare DLC.",
+      "source": "TheGamer",
+      "category": "Community",
+      "url": "https://www.thegamer.com/gta-6-red-dead-redemption-undead-nightmare-easter-egg/",
+      "publishedAt": 1795946230821,
+      "firstSeen": 1795971430821
+    },
     {
       "id": "n1cmo7wwcdwv",
       "title": "GTA 6 dev defends Rockstar after landslide vote against union deal",
@@ -21,6 +31,26 @@
       "url": "https://comicbook.com/gaming/news/gta-6-secret-lets-you-own-a-police-car/",
       "publishedAt": 1795887684679,
       "firstSeen": 1795909284679
+    },
+    {
+      "id": "n0iezoqbfzhb",
+      "title": "How unofficial GTA 6 PC ports are giving Rockstar its toughest mission yet",
+      "summary": "A rundown of the fast-moving unofficial GTA 6 PC ports triggered by a leaked Xbox build, how Rockstar is fighting them, and the malware risks for gamers.",
+      "source": "TechRadar",
+      "category": "Leak",
+      "url": "https://www.techradar.com/gaming/how-unofficial-gta-6-pc-ports-are-giving-rockstar-its-toughest-mission-yet-and-what-these-ai-powered-heists-mean-for-the-average-gamer",
+      "publishedAt": 1795885030821,
+      "firstSeen": 1795971430821
+    },
+    {
+      "id": "n1i942r0bvh7",
+      "title": "Rockstar knows GTA 6 players might 'reject' the morality system, but believes it 'changes what GTA can be'",
+      "summary": "Rockstar North co-studio head Rob Nelson said the Criminal Profile morality system is additive and designed for players who choose to engage with it, even if some reject it.",
+      "source": "PC Gamer",
+      "category": "Update",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-knows-gta-6-players-might-reject-the-morality-system-but-believes-it-changes-what-gta-can-be/",
+      "publishedAt": 1795885030821,
+      "firstSeen": 1795971430821
     },
     {
       "id": "n2g8w7i6r00o",
@@ -71,43 +101,13 @@
       "url": "https://gamerant.com/gta-6-unofficial-pc-port-scarlettport-release/",
       "publishedAt": 1795822884679,
       "firstSeen": 1795909284679
-    },
-    {
-      "id": "n1qpfq5gogz2",
-      "title": "Black Friday GTA 6 deals LIVE",
-      "summary": "A live tracker of Black Friday GTA 6 discounts, including the first $10 price cut on the PS5 digital version in the US and cheaper Xbox and PS5 copies in the UK.",
-      "source": "GamesRadar",
-      "category": "Update",
-      "url": "https://www.gamesradar.com/live/news/black-friday-gta-6-deals-live/",
-      "publishedAt": 1795808617869,
-      "firstSeen": 1795819417869
-    },
-    {
-      "id": "n0dba45ate4n",
-      "title": "GTA 6 sales estimates place it above Cyberpunk 2077, The Sims, and the first Pokemon games as the 13th best-selling game ever",
-      "summary": "Alinea Analytics estimates GTA 6 sold 53 million copies and made $4.7 billion in its first week, with about 76% of sales on PS5.",
-      "source": "GamesRadar",
-      "category": "Update",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-sales-estimates-place-it-above-cyberpunk-2077-the-sims-and-the-first-pokemon-games-as-the-13th-best-selling-game-ever/",
-      "publishedAt": 1795801417869,
-      "firstSeen": 1795819417869
-    },
-    {
-      "id": "n2d16xzhzfb1",
-      "title": "GTA 6 President's Bunker questline walkthrough: All Locations, Codes, Puzzles and Rewards",
-      "summary": "A guide to the hidden President's Bunker questline, covering the codes, puzzles and the secret tank reward.",
-      "source": "Video Games Chronicle",
-      "category": "Update",
-      "url": "https://www.videogameschronicle.com/guide/gta-6-presidents-bunker-questline-walkthrough-all-locations-codes-puzzles-and-rewards/",
-      "publishedAt": 1795798451592,
-      "firstSeen": 1795884851592
     }
   ],
-  "model": "claude-sonnet-5-5",
+  "model": "claude-opus-4-8",
   "usage": {
-    "inputTokens": 98400,
-    "outputTokens": 1540,
+    "inputTokens": 95585,
+    "outputTokens": 1269,
     "searches": 4
   },
-  "added": 2
+  "added": 3
 }
