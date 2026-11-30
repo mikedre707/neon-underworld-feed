@@ -1,7 +1,17 @@
 {
   "version": 1,
-  "fetchedAt": 1795971430821,
+  "fetchedAt": 1795997947227,
   "items": [
+    {
+      "id": "n0i6i24j7nb2",
+      "title": "Grand Theft Auto 6 Official Album is Available to Listen",
+      "summary": "Rockstar's 34-track GTA 6 album is now on Spotify, Apple Music and YouTube, with limited CD and vinyl editions also on sale.",
+      "source": "Game Rant",
+      "category": "Update",
+      "url": "https://gamerant.com/grand-theft-auto-6-album-soundtrack",
+      "publishedAt": 1795994347227,
+      "firstSeen": 1795997947227
+    },
     {
       "id": "n094didcxz2t",
       "title": "This Hidden GTA 6 Garage Features A Deep-Cut Undead Nightmare Callback",
@@ -91,23 +101,13 @@
       "url": "https://www.dexerto.com/gta/storm-chaser-praises-gta-6s-realistic-hurricanes-after-finally-experiencing-advanced-weather-3431680/",
       "publishedAt": 1795850986660,
       "firstSeen": 1795937386660
-    },
-    {
-      "id": "n0tzgmx5i3ir",
-      "title": "Unofficial GTA 6 PC Port Is Now Live, No Building Required",
-      "summary": "The ScarlettPort project (v0.5.3) is now public on GitHub with its own launcher, while Take-Two has issued a DMCA takedown against the rival Leonida project.",
-      "source": "Game Rant",
-      "category": "Leak",
-      "url": "https://gamerant.com/gta-6-unofficial-pc-port-scarlettport-release/",
-      "publishedAt": 1795822884679,
-      "firstSeen": 1795909284679
     }
   ],
-  "model": "claude-opus-4-8",
+  "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 95585,
-    "outputTokens": 1269,
+    "inputTokens": 113892,
+    "outputTokens": 1213,
     "searches": 4
   },
-  "added": 3
+  "added": 1
 }
