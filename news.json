@@ -1,7 +1,47 @@
 {
   "version": 1,
-  "fetchedAt": 1796038660289,
+  "fetchedAt": 1796090889978,
   "items": [
+    {
+      "id": "n02q9ryjzdat",
+      "title": "GTA 6 Insider Leaks New DLC Expansion",
+      "summary": "Jason Schreier says Rockstar has built a pipeline for \"sideways expansions\", which points to single-player GTA 6 DLC alongside the rumored online mode.",
+      "source": "Game Rant",
+      "category": "Leak",
+      "url": "https://gamerant.com/gta-6-dlc-expansion-leak",
+      "publishedAt": 1796069289978,
+      "firstSeen": 1796090889978
+    },
+    {
+      "id": "n04gu4fhm3z8",
+      "title": "GTA 6 Highlights Game Awards Players' Voice Category",
+      "summary": "GTA 6 made the 30-game Players' Voice nominee list at The Game Awards, with voting open until December 1 and the winner announced December 10.",
+      "source": "Insider Gaming",
+      "category": "Update",
+      "url": "https://insider-gaming.com/gta-6-game-awards-players-voice",
+      "publishedAt": 1796054889978,
+      "firstSeen": 1796090889978
+    },
+    {
+      "id": "n1fnqs41ldo3",
+      "title": "GTA 6 Has Just Achieved Something Else No Other Video Game Has Ever Done",
+      "summary": "The official GTA 6 soundtrack became the first video game soundtrack to hit No. 1 on the Billboard 200 for the week ending November 26.",
+      "source": "GameSpot",
+      "category": "Update",
+      "url": "https://www.gamespot.com/articles/gta-6-has-just-achieved-something-else-no-other-video-game-has-ever-done/",
+      "publishedAt": 1796047689978,
+      "firstSeen": 1796090889978
+    },
+    {
+      "id": "n1a4zec987fk",
+      "title": "GTA 6's latest money-making scheme survived the patch, and I'm $1 million richer as a result",
+      "summary": "A stash-bag value-doubling glitch still works after patch 1.003.000, though the patch did end the first-person mode glitch.",
+      "source": "GamesRadar",
+      "category": "Community",
+      "url": "https://gamesradar.com/games/grand-theft-auto/gta-6s-latest-money-making-scheme-survived-the-patch-and-im-usd1-million-richer-as-a-result",
+      "publishedAt": 1796036889978,
+      "firstSeen": 1796090889978
+    },
     {
       "id": "n00fp05x0uc0",
       "title": "GTA 6 PS5 Patch 1.003 Out Now, Get All the Details Here",
@@ -21,6 +61,16 @@
       "url": "https://insider-gaming.com/gta-6-mod-menu-play-sam-houser-president-rockstar",
       "publishedAt": 1796027860289,
       "firstSeen": 1796038660289
+    },
+    {
+      "id": "n1rw2u12t4dw",
+      "title": "Rockstar Confirms Why Certain GTA 6 Weapons Were Cut",
+      "summary": "Rockstar co-studio head Rob Nelson told VGC that chainsaws would have been \"too much\" at this resolution and for these characters, and that it wasn't a resource issue.",
+      "source": "Game Rant",
+      "category": "Update",
+      "url": "https://gamerant.com/gta-6-realistic-weapons-cut-content/",
+      "publishedAt": 1796004489978,
+      "firstSeen": 1796090889978
     },
     {
       "id": "n0i6i24j7nb2",
@@ -51,63 +101,13 @@
       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-dev-defends-rockstar-after-landslide-vote-against-union-deal-says-its-the-best-place-ive-ever-worked-and-it-was-endlessly-frustrating-to-see-people-imply-otherwise/",
       "publishedAt": 1795891284679,
       "firstSeen": 1795909284679
-    },
-    {
-      "id": "n25dri6tgbpy",
-      "title": "GTA 6 Secret Lets You Own a Police Car",
-      "summary": "A Reddit user found that a Sheriff-equipped Construction Bison spawning in Mariana County can be registered at a vehicle shop and kept with its livery and sirens.",
-      "source": "ComicBook.com",
-      "category": "Community",
-      "url": "https://comicbook.com/gaming/news/gta-6-secret-lets-you-own-a-police-car/",
-      "publishedAt": 1795887684679,
-      "firstSeen": 1795909284679
-    },
-    {
-      "id": "n0iezoqbfzhb",
-      "title": "How unofficial GTA 6 PC ports are giving Rockstar its toughest mission yet",
-      "summary": "A rundown of the fast-moving unofficial GTA 6 PC ports triggered by a leaked Xbox build, how Rockstar is fighting them, and the malware risks for gamers.",
-      "source": "TechRadar",
-      "category": "Leak",
-      "url": "https://www.techradar.com/gaming/how-unofficial-gta-6-pc-ports-are-giving-rockstar-its-toughest-mission-yet-and-what-these-ai-powered-heists-mean-for-the-average-gamer",
-      "publishedAt": 1795885030821,
-      "firstSeen": 1795971430821
-    },
-    {
-      "id": "n1i942r0bvh7",
-      "title": "Rockstar knows GTA 6 players might 'reject' the morality system, but believes it 'changes what GTA can be'",
-      "summary": "Rockstar North co-studio head Rob Nelson said the Criminal Profile morality system is additive and designed for players who choose to engage with it, even if some reject it.",
-      "source": "PC Gamer",
-      "category": "Update",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-knows-gta-6-players-might-reject-the-morality-system-but-believes-it-changes-what-gta-can-be/",
-      "publishedAt": 1795885030821,
-      "firstSeen": 1795971430821
-    },
-    {
-      "id": "n2g8w7i6r00o",
-      "title": "Gamer Gets Hate for Playing GTA 6 While Their Wife is Giving Birth",
-      "summary": "A viral TikTok of a new dad playing GTA 6 in the delivery room drew heavy backlash, though he says his wife suggested he bring the console.",
-      "source": "Game Rant",
-      "category": "Community",
-      "url": "https://gamerant.com/gta-6-playing-hospital-wife-giving-birth",
-      "publishedAt": 1795866851592,
-      "firstSeen": 1795884851592
-    },
-    {
-      "id": "n280u6qlwk9k",
-      "title": "GTA 6 Gets Unofficial Co-Op Mode with Proximity Voice Chat",
-      "summary": "Modders have reportedly added two-player co-op with proximity voice chat to the leaked Xbox build, running at up to about 30 FPS.",
-      "source": "Game Rant",
-      "category": "Leak",
-      "url": "https://gamerant.com/gta-6-co-op-multiplayer-pc-mod-voice-chat/",
-      "publishedAt": 1795865860289,
-      "firstSeen": 1796038660289
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 114604,
-    "outputTokens": 1118,
+    "inputTokens": 111966,
+    "outputTokens": 1460,
     "searches": 4
   },
-  "added": 3
+  "added": 5
 }
