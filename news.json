@@ -1,7 +1,47 @@
 {
   "version": 1,
-  "fetchedAt": 1796152795178,
+  "fetchedAt": 1796227700679,
   "items": [
+    {
+      "id": "n0bgrytnl1e5",
+      "title": "Police say robbery calls fell 50% after GTA 6 launch",
+      "summary": "Greensboro Police in North Carolina said calls for service dropped after launch, including robbery calls down 50% and auto theft down 33%, while noting they can't confirm GTA 6 was the cause.",
+      "source": "Dexerto",
+      "category": "Community",
+      "url": "https://www.dexerto.com/gta/police-say-robbery-calls-fell-50-after-gta-6-launch-3433402/",
+      "publishedAt": 1796226200679,
+      "firstSeen": 1796227700679
+    },
+    {
+      "id": "n0ljz03galzl",
+      "title": "GTA 6 PC \"commercial release\" mentioned by Take-Two as it takes down over 7,000 unofficial projects",
+      "summary": "Take-Two's DMCA notices against more than 7,800 GitHub repositories of unofficial PC ports refer to its own upcoming commercial PC release, the first such acknowledgement.",
+      "source": "GamesRadar",
+      "category": "Update",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-commercial-release-mentioned-by-take-two-as-it-justifies-taking-down-over-7-000-unofficial-projects-trying-to-beat-rockstar-to-the-punch/",
+      "publishedAt": 1796216900679,
+      "firstSeen": 1796227700679
+    },
+    {
+      "id": "n1i7xke3x9n6",
+      "title": "GTA 6 fans convinced parts of map were cut \"super late\" before release",
+      "summary": "Fans comparing Trailer 2 with the final game think a Key West-style area was cut late in development, though others say the structure is the Mile Zero Air Station.",
+      "source": "Dexerto",
+      "category": "Community",
+      "url": "https://www.dexerto.com/gta/gta-6-fans-convinced-parts-of-map-were-cut-super-late-before-release-3433271/",
+      "publishedAt": 1796206100679,
+      "firstSeen": 1796227700679
+    },
+    {
+      "id": "n0mq94bcrxwd",
+      "title": "GTA 6 Graphics 'Downgrade' Put to the Test After Patch",
+      "summary": "Digital Foundry found no graphical downgrade after the first patch and suggests the fixed weather system explains the differences players noticed.",
+      "source": "Push Square",
+      "category": "Patch",
+      "url": "https://www.pushsquare.com/news/2026/12/gta-6-graphics-downgrade-put-to-the-test-after-patch",
+      "publishedAt": 1796173700679,
+      "firstSeen": 1796227700679
+    },
     {
       "id": "n1ff3ggm12rm",
       "title": "GTA 6's First-Person Glitch Has Returned, And It's Easier To Activate",
@@ -61,53 +101,13 @@
       "url": "https://www.purexbox.com/news/2026/12/rockstar-plans-sideways-expansion-for-grand-theft-auto-6-not-just-gta-6-online",
       "publishedAt": 1796066395178,
       "firstSeen": 1796152795178
-    },
-    {
-      "id": "n04gu4fhm3z8",
-      "title": "GTA 6 Highlights Game Awards Players' Voice Category",
-      "summary": "GTA 6 made the 30-game Players' Voice nominee list at The Game Awards, with voting open until December 1 and the winner announced December 10.",
-      "source": "Insider Gaming",
-      "category": "Update",
-      "url": "https://insider-gaming.com/gta-6-game-awards-players-voice",
-      "publishedAt": 1796054889978,
-      "firstSeen": 1796090889978
-    },
-    {
-      "id": "n1fnqs41ldo3",
-      "title": "GTA 6 Has Just Achieved Something Else No Other Video Game Has Ever Done",
-      "summary": "The official GTA 6 soundtrack became the first video game soundtrack to hit No. 1 on the Billboard 200 for the week ending November 26.",
-      "source": "GameSpot",
-      "category": "Update",
-      "url": "https://www.gamespot.com/articles/gta-6-has-just-achieved-something-else-no-other-video-game-has-ever-done/",
-      "publishedAt": 1796047689978,
-      "firstSeen": 1796090889978
-    },
-    {
-      "id": "n1a4zec987fk",
-      "title": "GTA 6's latest money-making scheme survived the patch, and I'm $1 million richer as a result",
-      "summary": "A stash-bag value-doubling glitch still works after patch 1.003.000, though the patch did end the first-person mode glitch.",
-      "source": "GamesRadar",
-      "category": "Community",
-      "url": "https://gamesradar.com/games/grand-theft-auto/gta-6s-latest-money-making-scheme-survived-the-patch-and-im-usd1-million-richer-as-a-result",
-      "publishedAt": 1796036889978,
-      "firstSeen": 1796090889978
-    },
-    {
-      "id": "n00fp05x0uc0",
-      "title": "GTA 6 PS5 Patch 1.003 Out Now, Get All the Details Here",
-      "summary": "Rockstar's biggest post-launch patch so far, version 1.003.000, is rolling out in stages on PS5 and Xbox with a long list of fixes for story blockers, crashes, weather bugs and more.",
-      "source": "Push Square",
-      "category": "Patch",
-      "url": "https://www.pushsquare.com/news/2026/11/gta-6-ps5-patch-1-003-out-now-get-all-the-details-here",
-      "publishedAt": 1796035600289,
-      "firstSeen": 1796038660289
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 37658,
-    "outputTokens": 1308,
+    "inputTokens": 38574,
+    "outputTokens": 1222,
     "searches": 2
   },
-  "added": 5
+  "added": 4
 }
