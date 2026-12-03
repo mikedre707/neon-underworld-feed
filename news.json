@@ -1,7 +1,67 @@
 {
   "version": 1,
-  "fetchedAt": 1796227700679,
+  "fetchedAt": 1796321488187,
   "items": [
+    {
+      "id": "n1rrf8m1kwmq",
+      "title": "Rockstar Store Updated With New GTA 6 Merch, But It's All Selling Out In Minutes",
+      "summary": "Rockstar added Selfridges collab items and new pieces like Lucia's Baddie shirt to its store, and some sold out within minutes.",
+      "source": "TheGamer",
+      "category": "Update",
+      "url": "https://www.thegamer.com/gta-6-new-merch-drop-rockstar-store-selling-out-fast-everything-added/",
+      "publishedAt": 1796303488187,
+      "firstSeen": 1796321488187
+    },
+    {
+      "id": "n2g0508ymuv0",
+      "title": "GTA 6's Critical Acclaim Is Now Official",
+      "summary": "Guinness World Records has verified GTA 6 as the most critically acclaimed game ever, with a Metacritic score of 99 across more reviews than Ocarina of Time.",
+      "source": "TheGamer",
+      "category": "Community",
+      "url": "https://www.thegamer.com/gta-6s-critical-acclaim-is-now-official/",
+      "publishedAt": 1796299888187,
+      "firstSeen": 1796321488187
+    },
+    {
+      "id": "n02bu0b0avjk",
+      "title": "GTA 6 surpasses $5 billion in revenue, analyst says",
+      "summary": "Alinea Analytics estimates GTA 6 has passed $5B in revenue, with about 76.3% coming from PS5 and Xbox's share falling since launch.",
+      "source": "GamesRadar",
+      "category": "Community",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-surpasses-usd5-billion-in-revenue-analyst-says-with-nearly-80-percent-of-rockstars-earnings-coming-from-ps5-alone-as-xbox-sales-steadily-decrease/",
+      "publishedAt": 1796292688187,
+      "firstSeen": 1796321488187
+    },
+    {
+      "id": "n07g9nygz5bd",
+      "title": "GTA 6 Seems to Be Secretly Sprinkling in New Holiday Content",
+      "summary": "Game Informer spotted new Thanksgiving-referencing ads on GTA 6's radio stations, hinting at seasonal content being added quietly.",
+      "source": "Push Square",
+      "category": "Update",
+      "url": "https://www.pushsquare.com/news/2026/12/gta-6-seems-to-be-secretly-sprinkling-in-new-holiday-content",
+      "publishedAt": 1796281888187,
+      "firstSeen": 1796321488187
+    },
+    {
+      "id": "n1gep5v9gf8p",
+      "title": "With GTA 6, Rockstar wanted \"to make money matter again\"",
+      "summary": "Rockstar North's Rob Nelson says the team made money matter more in the story, with Red Dead Redemption 2 helping shape the approach.",
+      "source": "GamesRadar",
+      "category": "Community",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/with-gta-6-rockstar-wanted-to-make-money-matter-again-and-red-dead-redemption-2-helped-the-devs-figure-out-how/",
+      "publishedAt": 1796278288187,
+      "firstSeen": 1796321488187
+    },
+    {
+      "id": "n17yjmzsoqrn",
+      "title": "'GTA VI' Approaches $5 Billion In Revenue, New Estimate Says",
+      "summary": "Sensor Tower estimates $4.81B in revenue from 55 million units through Nov. 30, with other console games losing daily players.",
+      "source": "Forbes",
+      "category": "Community",
+      "url": "https://www.forbes.com/sites/conormurray/2026/12/02/gta-vi-approaches-staggering-5-billion-in-estimated-revenue-has-cratered-rest-of-gaming-ecosystem/",
+      "publishedAt": 1796235088187,
+      "firstSeen": 1796321488187
+    },
     {
       "id": "n0bgrytnl1e5",
       "title": "Police say robbery calls fell 50% after GTA 6 launch",
@@ -41,73 +101,13 @@
       "url": "https://www.pushsquare.com/news/2026/12/gta-6-graphics-downgrade-put-to-the-test-after-patch",
       "publishedAt": 1796173700679,
       "firstSeen": 1796227700679
-    },
-    {
-      "id": "n1ff3ggm12rm",
-      "title": "GTA 6's First-Person Glitch Has Returned, And It's Easier To Activate",
-      "summary": "Days after the second patch removed the first-person exploit, players found a new method that uses two registered vehicles, a garage and the in-game phone.",
-      "source": "GameSpot",
-      "category": "Community",
-      "url": "https://www.gamespot.com/articles/gta-6s-first-person-glitch-has-returned-and-its-easier-to-activate/",
-      "publishedAt": 1796149195178,
-      "firstSeen": 1796152795178
-    },
-    {
-      "id": "n1fh66oohou3",
-      "title": "GTA 6 PC port hits a snag after dev admits they've \"burned\" their company's weekly AI limit",
-      "summary": "The developer behind the unofficial Foxhound PC port paused work after their employer cut off their Claude access, then resumed after a Reddit user gifted them a subscription.",
-      "source": "GamesRadar",
-      "category": "Community",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-port-hits-a-snag-after-dev-admits-theyve-burned-their-companys-weekly-ai-limit-your-organization-has-disabled-claude-subscription-access/",
-      "publishedAt": 1796131195178,
-      "firstSeen": 1796152795178
-    },
-    {
-      "id": "n0ay5tcd6wx9",
-      "title": "GTA 6 dev explains how they made criminals so \"reprehensible\" but relatable",
-      "summary": "Rockstar writer Michael Waife says the main characters are full-blown criminals but also decent people, and that parts of the map were picked out for future story updates.",
-      "source": "Dexerto",
-      "category": "Update",
-      "url": "https://dexerto.com/gta/gta-6-dev-explains-how-they-made-criminals-so-reprehensible-but-relatable-3432936",
-      "publishedAt": 1796123995178,
-      "firstSeen": 1796152795178
-    },
-    {
-      "id": "n1g0juzq9nek",
-      "title": "Rockstar Teases Future GTA 6 Map Expansions",
-      "summary": "Rockstar VP of design Stephen Donkin told Kotaku that some areas of the map give the studio options for future expansion if gameplay or narrative needs arise.",
-      "source": "Game Rant",
-      "category": "Update",
-      "url": "https://gamerant.com/gta-6-map-expansions",
-      "publishedAt": 1796116795178,
-      "firstSeen": 1796152795178
-    },
-    {
-      "id": "n02q9ryjzdat",
-      "title": "GTA 6 Insider Leaks New DLC Expansion",
-      "summary": "Jason Schreier says Rockstar has built a pipeline for \"sideways expansions\", which points to single-player GTA 6 DLC alongside the rumored online mode.",
-      "source": "Game Rant",
-      "category": "Leak",
-      "url": "https://gamerant.com/gta-6-dlc-expansion-leak",
-      "publishedAt": 1796069289978,
-      "firstSeen": 1796090889978
-    },
-    {
-      "id": "n17pivb3pusw",
-      "title": "Rockstar Plans 'Sideways Expansion' For Grand Theft Auto 6, Not Just GTA 6 Online",
-      "summary": "Bloomberg's Jason Schreier says Rockstar built GTA 6 so it can add new content faster, and that this may go beyond the next GTA Online.",
-      "source": "Pure Xbox",
-      "category": "Update",
-      "url": "https://www.purexbox.com/news/2026/12/rockstar-plans-sideways-expansion-for-grand-theft-auto-6-not-just-gta-6-online",
-      "publishedAt": 1796066395178,
-      "firstSeen": 1796152795178
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 38574,
-    "outputTokens": 1222,
-    "searches": 2
+    "inputTokens": 23759,
+    "outputTokens": 1265,
+    "searches": 1
   },
-  "added": 4
+  "added": 6
 }
