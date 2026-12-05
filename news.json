@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": 1796437644604,
+  "fetchedAt": 1796476944108,
   "items": [
     {
       "id": "n072qyimu1ed",
@@ -31,6 +31,26 @@
       "url": "https://www.dexerto.com/gta/rockstar-reveals-popular-gta-6-storyline-was-almost-cut-before-launch-3433877/",
       "publishedAt": 1796396740034,
       "firstSeen": 1796411140034
+    },
+    {
+      "id": "n0hvnnpdxnpm",
+      "title": "Hideo Kojima Shares Special GTA 6 PS5 Pro Rockstar Games Gave Him",
+      "summary": "Kojima posted a video of a custom GTA 6-themed PS5 Pro, controllers and a game copy from Rockstar, and Rockstar replied \"Our pleasure Kojima-san, enjoy!\"",
+      "source": "ComicBook.com",
+      "category": "Community",
+      "url": "https://comicbook.com/gaming/news/hideo-kojima-shares-special-gta-6-ps5-pro-rockstar-games-gave-him/",
+      "publishedAt": 1796390544108,
+      "firstSeen": 1796476944108
+    },
+    {
+      "id": "n1tllfcmvj5e",
+      "title": "GTA 6 development archives will be preserved at the National Library of France",
+      "summary": "Rockstar donated a hard drive of internal GTA 6 development documents and sketches to the Bibliothèque nationale de France, with researcher access starting in early 2027.",
+      "source": "GamesRadar",
+      "category": "Update",
+      "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-development-archives-will-be-preserved-at-the-national-library-of-france-alongside-historic-artifacts-from-the-most-famous-artists-of-all-time",
+      "publishedAt": 1796390544108,
+      "firstSeen": 1796476944108
     },
     {
       "id": "n0gljf1nr364",
@@ -73,41 +93,21 @@
       "firstSeen": 1796411140034
     },
     {
-      "id": "n1rrf8m1kwmq",
-      "title": "Rockstar Store Updated With New GTA 6 Merch, But It's All Selling Out In Minutes",
-      "summary": "Rockstar added Selfridges collab items and new pieces like Lucia's Baddie shirt to its store, and some sold out within minutes.",
-      "source": "TheGamer",
-      "category": "Update",
-      "url": "https://www.thegamer.com/gta-6-new-merch-drop-rockstar-store-selling-out-fast-everything-added/",
-      "publishedAt": 1796303488187,
-      "firstSeen": 1796321488187
-    },
-    {
-      "id": "n2g0508ymuv0",
-      "title": "GTA 6's Critical Acclaim Is Now Official",
-      "summary": "Guinness World Records has verified GTA 6 as the most critically acclaimed game ever, with a Metacritic score of 99 across more reviews than Ocarina of Time.",
-      "source": "TheGamer",
+      "id": "n07g9nygz5bd",
+      "title": "GTA 6 Seems to Be Secretly Sprinkling in New Holiday Content",
+      "summary": "Game Informer spotted new Thanksgiving-themed ads on in-game radio station WKTT, which suggests Rockstar may add more seasonal content.",
+      "source": "Push Square",
       "category": "Community",
-      "url": "https://www.thegamer.com/gta-6s-critical-acclaim-is-now-official/",
-      "publishedAt": 1796299888187,
-      "firstSeen": 1796321488187
-    },
-    {
-      "id": "n02bu0b0avjk",
-      "title": "GTA 6 surpasses $5 billion in revenue, analyst says",
-      "summary": "Alinea Analytics estimates GTA 6 has passed $5B in revenue, with about 76.3% coming from PS5 and Xbox's share falling since launch.",
-      "source": "GamesRadar",
-      "category": "Community",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-surpasses-usd5-billion-in-revenue-analyst-says-with-nearly-80-percent-of-rockstars-earnings-coming-from-ps5-alone-as-xbox-sales-steadily-decrease/",
-      "publishedAt": 1796292688187,
-      "firstSeen": 1796321488187
+      "url": "https://www.pushsquare.com/news/2026/12/gta-6-seems-to-be-secretly-sprinkling-in-new-holiday-content",
+      "publishedAt": 1796304144108,
+      "firstSeen": 1796476944108
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 22488,
-    "outputTokens": 797,
+    "inputTokens": 23232,
+    "outputTokens": 932,
     "searches": 1
   },
-  "added": 1
+  "added": 3
 }
