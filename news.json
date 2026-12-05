@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": 1796411140034,
+  "fetchedAt": 1796437644604,
   "items": [
     {
       "id": "n072qyimu1ed",
@@ -31,6 +31,16 @@
       "url": "https://www.dexerto.com/gta/rockstar-reveals-popular-gta-6-storyline-was-almost-cut-before-launch-3433877/",
       "publishedAt": 1796396740034,
       "firstSeen": 1796411140034
+    },
+    {
+      "id": "n0gljf1nr364",
+      "title": "GTA 6 PC release gets a fresh update as Take-Two targets unofficial port",
+      "summary": "A Take-Two GitHub takedown notice dated December 3 refers to its own \"commercial release\" of GTA 6 on PC, which fans read as the first official hint that a PC version is coming.",
+      "source": "Dexerto",
+      "category": "Update",
+      "url": "https://www.dexerto.com/gta/gta-6-pc-release-gets-a-fresh-update-as-take-two-targets-unofficial-port-3433882/",
+      "publishedAt": 1796380044604,
+      "firstSeen": 1796437644604
     },
     {
       "id": "n0fcvqljucd6",
@@ -91,23 +101,13 @@
       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-surpasses-usd5-billion-in-revenue-analyst-says-with-nearly-80-percent-of-rockstars-earnings-coming-from-ps5-alone-as-xbox-sales-steadily-decrease/",
       "publishedAt": 1796292688187,
       "firstSeen": 1796321488187
-    },
-    {
-      "id": "n083p24qt2um",
-      "title": "GTA 6 Has An Insane '33,000 Unique NPCs', Rockstar Confirms",
-      "summary": "Rockstar told The Washington Post that GTA 6 has more than 33,000 unique NPCs, each able to engage the player on their own.",
-      "source": "Insider Gaming",
-      "category": "Update",
-      "url": "https://insider-gaming.com/gta-6-npc-depth-rockstar-confirms",
-      "publishedAt": 1796290882651,
-      "firstSeen": 1796377282651
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 83158,
-    "outputTokens": 1479,
-    "searches": 3
+    "inputTokens": 22488,
+    "outputTokens": 797,
+    "searches": 1
   },
-  "added": 5
+  "added": 1
 }
