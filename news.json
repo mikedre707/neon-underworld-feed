@@ -1,7 +1,37 @@
 {
   "version": 1,
-  "fetchedAt": 1796476944108,
+  "fetchedAt": 1796507666423,
   "items": [
+    {
+      "id": "n1jnljswo4h4",
+      "title": "The Walking Dead Star Reveals GTA 6 Role",
+      "summary": "Emily Kinney, who played Beth Greene, confirmed on TikTok that she recorded a lot of scenes for GTA 6, though she may be a background character.",
+      "source": "Insider Gaming",
+      "category": "Community",
+      "url": "https://insider-gaming.com/gta-6-walking-dead-actor-role-reveal",
+      "publishedAt": 1796421266423,
+      "firstSeen": 1796507666423
+    },
+    {
+      "id": "n1tbtfmk7sfa",
+      "title": "The Music of GTA 6 Gets Live Show at The Game Awards",
+      "summary": "Geoff Keighley announced a one-night-only live performance of The Music of Grand Theft Auto VI at The Game Awards on December 10.",
+      "source": "Insider Gaming",
+      "category": "Update",
+      "url": "https://insider-gaming.com/music-of-gta-6-live-game-awards/",
+      "publishedAt": 1796421266423,
+      "firstSeen": 1796507666423
+    },
+    {
+      "id": "n2cofw5zsd88",
+      "title": "GTA 6's Brian Voice Actor Recorded 15,000 Lines of ADR",
+      "summary": "Stephen Root, who voices Brian Heder, said on NBC's TODAY that he recorded 15,000 lines of ADR to cover the game's many dialogue scenarios.",
+      "source": "Insider Gaming",
+      "category": "Community",
+      "url": "https://insider-gaming.com/gta-6-brian-voice-actor-15000-lines-adr/",
+      "publishedAt": 1796421266423,
+      "firstSeen": 1796507666423
+    },
     {
       "id": "n072qyimu1ed",
       "title": "CoD streamer refunds GTA 6 over her \"morals\" as clips struggling with controls go viral",
@@ -71,43 +101,13 @@
       "url": "https://gamerant.com/gta-6-online-details-leak-price-features/",
       "publishedAt": 1796378740034,
       "firstSeen": 1796411140034
-    },
-    {
-      "id": "n1idmfxjgg69",
-      "title": "GTA 6 Tops Famitsu Japan Sales Chart for a Second Week",
-      "summary": "GTA 6 sold an estimated 48,124 physical copies in Japan from Nov. 23 to 29, topping the Famitsu chart for a second straight week.",
-      "source": "Insider Gaming",
-      "category": "Update",
-      "url": "https://insider-gaming.com/gta-6-famitsu-japan-sales-second-week",
-      "publishedAt": 1796359282651,
-      "firstSeen": 1796377282651
-    },
-    {
-      "id": "n0vdx4im4b45",
-      "title": "GTA 6 modder uncovers map that looks just like Liberty City hiding in a minigame",
-      "summary": "A modder loaded the full Street Trash 3 minigame map, which looks like Liberty City, and fans are speculating about a possible DLC.",
-      "source": "GamesRadar",
-      "category": "Community",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-modder-uncovers-map-that-looks-just-like-liberty-city-hiding-in-a-minigame-building-up-dlc-hopes-thanks-to-the-absurd-level-of-detail-we-were-never-meant-to-see/",
-      "publishedAt": 1796324740034,
-      "firstSeen": 1796411140034
-    },
-    {
-      "id": "n07g9nygz5bd",
-      "title": "GTA 6 Seems to Be Secretly Sprinkling in New Holiday Content",
-      "summary": "Game Informer spotted new Thanksgiving-themed ads on in-game radio station WKTT, which suggests Rockstar may add more seasonal content.",
-      "source": "Push Square",
-      "category": "Community",
-      "url": "https://www.pushsquare.com/news/2026/12/gta-6-seems-to-be-secretly-sprinkling-in-new-holiday-content",
-      "publishedAt": 1796304144108,
-      "firstSeen": 1796476944108
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 23232,
-    "outputTokens": 932,
-    "searches": 1
+    "inputTokens": 79775,
+    "outputTokens": 985,
+    "searches": 3
   },
   "added": 3
 }
