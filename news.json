@@ -1,7 +1,47 @@
 {
   "version": 1,
-  "fetchedAt": 1796563910762,
+  "fetchedAt": 1796594001695,
   "items": [
+    {
+      "id": "n09dthwccqst",
+      "title": "Modder breaks into GTA 6's zombie minigame as Jason & Lucia to discover shockingly detailed city",
+      "summary": "Modder Speclizer loaded the Street Trash 3 map, Freedom City, with full control of Jason and Lucia and showed off its New York-style detail.",
+      "source": "PC Gamer",
+      "category": "Community",
+      "url": "https://pcgamer.com/games/grand-theft-auto/modder-breaks-into-gta-6s-zombie-minigame-as-jason-and-lucia-to-discover-shockingly-detailed-city",
+      "publishedAt": 1796507601695,
+      "firstSeen": 1796594001695
+    },
+    {
+      "id": "n1d4tnmoaz63",
+      "title": "GTA 6 Officially No Longer the #1 Highest-Rated Game of All Time",
+      "summary": "GTA 6 has slipped to #2 on Metacritic behind Ocarina of Time, though it still holds a 99 from critics and a 6.1 user score.",
+      "source": "ComicBook.com",
+      "category": "Community",
+      "url": "https://comicbook.com/gaming/news/gta-6-the-legend-of-zelda-ocarina-of-time-highest-rated-game/",
+      "publishedAt": 1796507601695,
+      "firstSeen": 1796594001695
+    },
+    {
+      "id": "n1ue9mztujed",
+      "title": "GTA 6 Is Still GTA, With Higher Stakes, Rockstar Says",
+      "summary": "Writer Elizabeth Gauvey-Kern and development head Rob Nelson told The Washington Post that Rockstar built the campaign around persistent stakes while keeping the power fantasy.",
+      "source": "Insider Gaming",
+      "category": "Update",
+      "url": "https://insider-gaming.com/gta-6-still-gta-higher-stakes/",
+      "publishedAt": 1796507601695,
+      "firstSeen": 1796594001695
+    },
+    {
+      "id": "n2eurz3lqjft",
+      "title": "GTA 6 Map Glitch Video Reveals Cut Locations Including a Full Zoo & Key West",
+      "summary": "A video shared on X shows inaccessible or removed areas of Leonida, including a zoo, a cemetery, a northern town and a larger Key West.",
+      "source": "ComicBook.com",
+      "category": "Leak",
+      "url": "https://comicbook.com/gaming/news/gta-6-map-glitch-video-reveals-cut-locations-including-a-full-zoo-key-west/",
+      "publishedAt": 1796507601695,
+      "firstSeen": 1796594001695
+    },
     {
       "id": "n0u6mrbfdofd",
       "title": "GTA 6 Snow Weather Showcased in Clips Online",
@@ -61,53 +101,13 @@
       "url": "https://www.videogameschronicle.com/guide/gta-6-gang-panther-location-secret-unique-animal/",
       "publishedAt": 1796440541527,
       "firstSeen": 1796526941527
-    },
-    {
-      "id": "n1q34wrlz7ym",
-      "title": "Where is the 'Alien Building' in GTA 6? Alien Bunker Code & Puzzle, Explained",
-      "summary": "A guide to the secret Grassrivers bunker shown in the alien dream, covering its door code and the puzzle inside.",
-      "source": "Insider Gaming",
-      "category": "Community",
-      "url": "https://insider-gaming.com/where-is-the-alien-building-in-gta-6-alien-bunker-code-puzzle-explained/",
-      "publishedAt": 1796440541527,
-      "firstSeen": 1796526941527
-    },
-    {
-      "id": "n22atwemiubw",
-      "title": "How to Find and Complete the Leonida Carrier Warehouse Illegal Operation in GTA 6",
-      "summary": "A walkthrough for the Balsero district warehouse covering the safe code and the loot, which includes a rifle, a luxury watch and a unique vehicle.",
-      "source": "Insider Gaming",
-      "category": "Community",
-      "url": "https://insider-gaming.com/gta-6-leonida-carrier-warehouse-all-key-valuables/",
-      "publishedAt": 1796440541527,
-      "firstSeen": 1796526941527
-    },
-    {
-      "id": "n1jnljswo4h4",
-      "title": "The Walking Dead Star Reveals GTA 6 Role",
-      "summary": "Emily Kinney, who played Beth Greene, confirmed on TikTok that she recorded a lot of scenes for GTA 6, though she may be a background character.",
-      "source": "Insider Gaming",
-      "category": "Community",
-      "url": "https://insider-gaming.com/gta-6-walking-dead-actor-role-reveal",
-      "publishedAt": 1796421266423,
-      "firstSeen": 1796507666423
-    },
-    {
-      "id": "n1tbtfmk7sfa",
-      "title": "The Music of GTA 6 Gets Live Show at The Game Awards",
-      "summary": "Geoff Keighley announced a one-night-only live performance of The Music of Grand Theft Auto VI at The Game Awards on December 10.",
-      "source": "Insider Gaming",
-      "category": "Update",
-      "url": "https://insider-gaming.com/music-of-gta-6-live-game-awards/",
-      "publishedAt": 1796421266423,
-      "firstSeen": 1796507666423
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 88773,
-    "outputTokens": 983,
-    "searches": 3
+    "inputTokens": 23495,
+    "outputTokens": 887,
+    "searches": 1
   },
-  "added": 2
+  "added": 4
 }
