@@ -1,138 +1,150 @@
 {
   "version": 1,
-  "fetchedAt": 1796560717210,
+  "fetchedAt": 1796596138818,
   "items": [
     {
       "topic": "story",
-      "fact": "The campaign has five chapters and 91 story missions, according to PC Gamer's mission list.",
-      "source": "pcgamer.com",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      "fact": "The campaign has five chapters, and the game has 91 main story missions across them. The story follows Jason and Lucia through Leonida's criminal underworld.",
+      "source": "thegamer.com",
+      "url": "https://www.thegamer.com/grand-theft-auto-all-story-missions-list-guide/"
     },
     {
       "topic": "story",
-      "fact": "Game Rant counts 92 main story missions across the five chapters and says the story takes roughly 65 to 70 hours. This differs from PC Gamer's count of 91.",
+      "fact": "The chapters are Just Like Paradise, Paradise Lost, Tits Ass Drug Money, Vice City Baby, and Top of the World, Ma. They are set in the Leonida Keys, Port Gellhorn, Vice City, Vice City, and Vice City and Leonida respectively.",
       "source": "gamerant.com",
       "url": "https://gamerant.com/gta-6-main-story-missions-chapters-list/"
+    },
+    {
+      "topic": "story",
+      "fact": "Chapter 5 has seven missions and ends with a finale called 'The End of the Road'.",
+      "source": "pushsquare.com",
+      "url": "https://www.pushsquare.com/guides/gta-6-chapters-and-story-missions"
     },
     {
       "topic": "characters",
-      "fact": "The two protagonists are Jason and Lucia. The story begins with a short Lucia prologue and then follows Jason on a smuggling job for Brian Heder in the Keys.",
-      "source": "gamerant.com",
-      "url": "https://gamerant.com/gta-6-main-story-missions-chapters-list/"
+      "fact": "Jason and Lucia are the two playable leads. The Chapter 1 mission list involves Jason's associates Cal, Brian and Donnie, and Lucia comes home from Hamlet Correctional in the mission 'Coming Home'.",
+      "source": "insider-gaming.com",
+      "url": "https://insider-gaming.com/gta-6-chapter-1-mission-list-in-order/"
     },
     {
       "topic": "characters",
-      "fact": "Chapter 3 moves the pair to Vice City, which is where you can first switch between Jason and Lucia. Their employers there include Dre'Quan Priest, Boobie Ike and Raul Bautista.",
-      "source": "gamerant.com",
-      "url": "https://gamerant.com/gta-6-main-story-missions-chapters-list/"
-    },
-    {
-      "topic": "tips",
-      "fact": "Each chapter ends at a point of no return: Chapter 1 ends when you start Tourist Trap, and Chapter 3 ends after you pick Go Now at the end of the Cartel Heist. In Chapter 5 you can choose Proceed or Postpone before the finale, and after the credits you return to that point to finish side content.",
-      "source": "gamerant.com",
-      "url": "https://gamerant.com/gta-6-missables-points-of-no-return-grand-theft-auto-6/"
-    },
-    {
-      "topic": "money",
-      "fact": "At the end of Chapter 1 you lose the cash in your stash and BuckMe checking account, and also Jason's car. Money in the BuckMe family savings is kept, so fill it and spend the rest first.",
-      "source": "pcgamer.com",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      "fact": "In Chapter 3 you deal with Dre'Quan, Boobie, Tyrone, Raul and Lucia's mother Mia. The chapter builds up to a cartel bank heist.",
+      "source": "insider-gaming.com",
+      "url": "https://insider-gaming.com/gta-6-chapter-3-mission-list-in-order/"
     },
     {
       "topic": "map",
-      "fact": "Leonida is split into six regions, including Vice City and Mount Kalaga, and one post-launch interactive map lists 1,075 places across them.",
+      "fact": "One interactive map lists 1,075 places across Leonida. They include 24 Ammu-Nations, 25 banks, 62 gas stations and 10 cities and towns.",
       "source": "thegamer.com",
       "url": "https://www.thegamer.com/gta-6-interactive-map-every-location-in-leonida/"
     },
     {
-      "topic": "collectibles",
-      "fact": "There are 18 collectible card sets with a total of 480 cards, which makes cards the most plentiful collectible. Dexerto's map pins 483 cards found so far.",
-      "source": "gamespot.com",
-      "url": "https://www.gamespot.com/articles/gta-6-collectible-cards-mariana-county/"
-    },
-    {
-      "topic": "collectibles",
-      "fact": "Collecting three cards in each of the five counties unlocks the Collectible Cards achievement. Rare cards can sell for thousands of dollars.",
+      "topic": "map",
+      "fact": "Leonida is split into five counties. Early missions are based around Key Lento and the Leonida Keys, then Port Gellhorn, then Vice City and areas like Capri and Ocean Beach.",
       "source": "gamerant.com",
       "url": "https://gamerant.com/gta-6-what-do-collectible-cards-how-sell-where/"
     },
     {
       "topic": "collectibles",
-      "fact": "There are seven Book Swap locations. They aren't marked on the map, and the game only tracks how many you have found, not which ones.",
-      "source": "gamerant.com",
-      "url": "https://gamerant.com/all-book-swap-locations-in-gta-6/"
+      "fact": "There are 18 sets of collectible sports and novelty cards, ranging from common to rare. You can sell them at pawn shops.",
+      "source": "pushsquare.com",
+      "url": "https://www.pushsquare.com/guides/gta-6-collectible-card-locations"
     },
     {
       "topic": "collectibles",
-      "fact": "Jason and Lucia each have Magazine Style collectibles scattered across the counties that unlock extra hair and makeup options.",
-      "source": "gamespot.com",
-      "url": "https://www.gamespot.com/articles/gta-6-magazine-styles-jason-lucia/"
-    },
-    {
-      "topic": "money",
-      "fact": "Large bank vault robberies pay up to $200,000 per job. They unlock near the end of Chapter 4 after the side quest 'That's Where The Money Is' and two Payday Loan jobs.",
-      "source": "dexerto.com",
-      "url": "https://www.dexerto.com/wikis/gta-6/how-to-make-money-fast/"
-    },
-    {
-      "topic": "money",
-      "fact": "Randy's Wish List has 18 high-end sports cars, and delivering one earns $30,000 or more. He is available from partway through Chapter 3.",
-      "source": "insider-gaming.com",
-      "url": "https://insider-gaming.com/gta-6-money-making/"
-    },
-    {
-      "topic": "money",
-      "fact": "Moses, unlocked in Chapter 2, buys stolen cars that have no tracker. Check for trackers with the WAiNK app before delivering.",
-      "source": "dexerto.com",
-      "url": "https://www.dexerto.com/wikis/gta-6/how-to-make-money-fast/"
-    },
-    {
-      "topic": "activities",
-      "fact": "There are 39 criminal hideouts (Illegal Operations) across Leonida, and Sunken Treasure dives with Kenton unlock after the Island Dreams mission.",
-      "source": "dexerto.com",
-      "url": "https://www.dexerto.com/wikis/gta-6/how-to-make-money-fast/"
-    },
-    {
-      "topic": "activities",
-      "fact": "The map has 40 unique race locations. Entry and vehicle rental cost money, but winning pays a profit.",
-      "source": "insider-gaming.com",
-      "url": "https://insider-gaming.com/gta-6-money-making/"
-    },
-    {
-      "topic": "vehicles",
-      "fact": "A Dinka Enduro motorcycle and a Crest Kayak are at Jason's house in Key Lento. They are only available in Chapter 1, though you can get Jason's car back after finishing the story.",
+      "fact": "There are 125 Cocaine Flamingos to destroy, and the cocaine inside each can be sold. Only flamingos with cocaine count toward the collectible.",
       "source": "pushsquare.com",
-      "url": "https://www.pushsquare.com/guides/gta-6-how-to-get-ultimate-edition-items-and-pre-order-bonuses"
+      "url": "https://www.pushsquare.com/guides/gta-6-cocaine-flamingo-locations"
+    },
+    {
+      "topic": "collectibles",
+      "fact": "There are 23 WAiNK sculptures to find and scan across Leonida.",
+      "source": "gamerant.com",
+      "url": "https://gamerant.com/gta-6-waink-sculpture-location-where-find/"
+    },
+    {
+      "topic": "collectibles",
+      "fact": "Dexerto's card map has 483 collectible cards pinned so far.",
+      "source": "dexerto.com",
+      "url": "https://www.dexerto.com/wikis/gta-6/collectible-card-locations/"
+    },
+    {
+      "topic": "activities",
+      "fact": "There are 40 unique race locations. Entering costs an entry fee and a vehicle rental fee, but winning pays back more than you spent.",
+      "source": "insider-gaming.com",
+      "url": "https://insider-gaming.com/gta-6-money-making/"
+    },
+    {
+      "topic": "activities",
+      "fact": "Treasure diving unlocks after the Chapter 1 mission 'Island Dreams'. You visit Kenton in Key Lento and sell sunken loot for about $2,600 per haul.",
+      "source": "dexerto.com",
+      "url": "https://www.dexerto.com/wikis/gta-6/how-to-make-money-fast/"
+    },
+    {
+      "topic": "money",
+      "fact": "Large bank vault robberies pay up to about $200,000 and unlock near the end of Chapter 4, after 'That's Where the Money Is'. You get an automatic 4-star wanted level and must leave quickly.",
+      "source": "gamerant.com",
+      "url": "https://gamerant.com/gta-6-how-to-make-money-fast/"
+    },
+    {
+      "topic": "money",
+      "fact": "Randy's Wish List has 18 high-end sports cars. Each pays $30,000 or more, and he unlocks partway through Chapter 3.",
+      "source": "insider-gaming.com",
+      "url": "https://insider-gaming.com/gta-6-money-making/"
+    },
+    {
+      "topic": "money",
+      "fact": "Moses buys stolen cars from Chapter 2, but only ones without trackers. Check for trackers in the WAiNK app first.",
+      "source": "dexerto.com",
+      "url": "https://www.dexerto.com/wikis/gta-6/how-to-make-money-fast/"
     },
     {
       "topic": "tips",
-      "fact": "Before leaving Chapter 1, buy silenced pistols for both characters and don't pay for modifications to Jason's car. Also collect the five magazines and books in Jason's house.",
+      "fact": "Loot often has to be fenced to turn into cash. Tyrone is best for narcotics, and Yasmani is best for jewelry and marked bills.",
+      "source": "gamerant.com",
+      "url": "https://gamerant.com/gta-6-how-to-make-money-fast/"
+    },
+    {
+      "topic": "tips",
+      "fact": "Deposit your cash into your BuckMe account at ATMs after robberies or sales, so you don't lose it if you get busted or die.",
+      "source": "dotesports.com",
+      "url": "https://dotesports.com/gta/guides/best-ways-to-make-money-early-in-gta-6"
+    },
+    {
+      "topic": "tips",
+      "fact": "Outdoor ATMs can be robbed by hooking one with a tow truck or a winch from a Mod Shop. Hover over a robbery target on the map to see its likely payout and security.",
       "source": "gamesradar.com",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-tourist-trap/"
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-make-money-fast/"
     },
     {
       "topic": "patches",
-      "fact": "The first update, 1.002.002, fixed autosaves that failed or vanished, phone calls that didn't trigger and stalled the story, and weather that didn't change.",
-      "source": "techradar.com",
-      "url": "https://www.techradar.com/gaming/gta-6s-first-update-delivers-3-key-fixes-for-ps5-and-xbox-gamers-cures-autosave-and-mission-failing-woes-and-makes-dynamic-weather-actually-work"
+      "fact": "The first patch, version 01.002.002 and about 603 MB, fixed autosaving failures. It also fixed phone calls that failed to trigger, being unable to lose a Wanted Level, and weather that stopped changing.",
+      "source": "videogameschronicle.com",
+      "url": "https://www.videogameschronicle.com/news/grand-theft-auto-6-has-received-a-new-patch-which-fixes-autosaving/"
     },
     {
       "topic": "patches",
-      "fact": "Update 1.003.000 came out on Nov. 30 with 117 listed fixes and no new content. It fixed stuck weather, crashes, blocked BuckMe interest payments and missions that wouldn't start.",
+      "fact": "Update 1.003.000 came out on November 30, 2026, with 117 listed fixes and no new content. It fixed blocked BuckMe interest payments, crashes, black screens and a Chapter 2 bug where time of day stopped.",
       "source": "forbes.com",
       "url": "https://www.forbes.com/sites/brianmazique/2026/12/01/rockstars-new-gta-6-update-doesnt-add-anything-it-tries-to-unstick-the-story-the-weather-and-the-crashes/"
     },
     {
       "topic": "patches",
-      "fact": "The Nov. 30 patch fixed Chapter 3 character switching after Missing Tourists, the vanishing It's a Date map blip, and Jason losing the bag with Lucia's clothes. Stunt Jumps now unlock their reward when all are completed.",
-      "source": "videogameschronicle.com",
-      "url": "https://www.videogameschronicle.com/news/gta-6-has-a-new-update-which-fixes-around-120-bugs-and-other-issues/"
+      "fact": "Update 1.003 fixed the Chapter 3 bug that blocked character switching after 'Missing Tourists'. It also fixed the disappearing 'It's a Date' map blip, and rebooting now resolves a mission appearing twice and blocking completion.",
+      "source": "purexbox.com",
+      "url": "https://www.purexbox.com/news/2026/11/gta-6-gets-its-biggest-update-so-far-includes-fix-for-two-big-xbox-glitches"
+    },
+    {
+      "topic": "patches",
+      "fact": "The latest patch removed the first-person-view glitch that some players had been using after opening the in-game phone.",
+      "source": "kotaku.com",
+      "url": "https://kotaku.com/some-gta-6-players-are-sad-after-rockstar-patches-out-first-person-bug-why-would-they-do-that-2001001904"
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 92057,
-    "outputTokens": 3093,
+    "inputTokens": 127244,
+    "outputTokens": 3035,
     "searches": 4
   }
 }
