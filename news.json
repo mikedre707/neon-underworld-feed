@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": 1796526941527,
+  "fetchedAt": 1796563910762,
   "items": [
     {
       "id": "n0u6mrbfdofd",
@@ -21,6 +21,26 @@
       "url": "https://www.pushsquare.com/news/2026/12/gta-6-seems-to-be-secretly-sprinkling-in-new-holiday-content",
       "publishedAt": 1796487341527,
       "firstSeen": 1796526941527
+    },
+    {
+      "id": "n0hvnnpdxnpm",
+      "title": "Hideo Kojima Shares Special GTA 6 PS5 Pro Rockstar Games Gave Him",
+      "summary": "Kojima showed off a custom GTA 6-themed PS5 Pro that Rockstar sent him, and Rockstar replied publicly to his post; only 100 of the consoles were made.",
+      "source": "ComicBook.com",
+      "category": "Community",
+      "url": "https://comicbook.com/gaming/news/hideo-kojima-shares-special-gta-6-ps5-pro-rockstar-games-gave-him/",
+      "publishedAt": 1796477510762,
+      "firstSeen": 1796563910762
+    },
+    {
+      "id": "n1eeor6bbdmt",
+      "title": "Take-Two Officially Confirms GTA 6 Is Coming To PC In Crackdown Of AI Ports",
+      "summary": "Take-Two's GitHub takedown notice refers to its own future \"commercial release\" of GTA 6 on PC, which fans read as the first official acknowledgment of a PC version.",
+      "source": "TheGamer",
+      "category": "Update",
+      "url": "https://www.thegamer.com/gta-6-pc-port-confirmed/",
+      "publishedAt": 1796477510762,
+      "firstSeen": 1796563910762
     },
     {
       "id": "n0f1qv7koadr",
@@ -81,33 +101,13 @@
       "url": "https://insider-gaming.com/music-of-gta-6-live-game-awards/",
       "publishedAt": 1796421266423,
       "firstSeen": 1796507666423
-    },
-    {
-      "id": "n2cofw5zsd88",
-      "title": "GTA 6's Brian Voice Actor Recorded 15,000 Lines of ADR",
-      "summary": "Stephen Root, who voices Brian Heder, said on NBC's TODAY that he recorded 15,000 lines of ADR to cover the game's many dialogue scenarios.",
-      "source": "Insider Gaming",
-      "category": "Community",
-      "url": "https://insider-gaming.com/gta-6-brian-voice-actor-15000-lines-adr/",
-      "publishedAt": 1796421266423,
-      "firstSeen": 1796507666423
-    },
-    {
-      "id": "n072qyimu1ed",
-      "title": "CoD streamer refunds GTA 6 over her \"morals\" as clips struggling with controls go viral",
-      "summary": "Twitch streamer PrincessUnicorn returned the game after five hours, citing its mature content, and clips of her struggling with the controls went viral.",
-      "source": "Dexerto",
-      "category": "Community",
-      "url": "https://www.dexerto.com/gta/cod-streamer-refunds-gta-6-over-her-morals-as-clips-struggling-with-controls-go-viral-3434012/",
-      "publishedAt": 1796403940034,
-      "firstSeen": 1796411140034
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 107257,
-    "outputTokens": 1643,
+    "inputTokens": 88773,
+    "outputTokens": 983,
     "searches": 3
   },
-  "added": 6
+  "added": 2
 }
