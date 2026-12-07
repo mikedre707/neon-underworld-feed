@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": 1796614249869,
+  "fetchedAt": 1796657098954,
   "items": [
     {
       "id": "n1vs9zudce4x",
@@ -21,6 +21,16 @@
       "url": "https://gamerant.com/gta-6-the-walking-dead-emily-kinney-role",
       "publishedAt": 1796571049869,
       "firstSeen": 1796614249869
+    },
+    {
+      "id": "n1pm4syzish0",
+      "title": "GTA 6 Online Feature Leaked, And It's Quietly Hidden In The Game",
+      "summary": "Footage from an unofficial PC port shows GTA 6's police dispatcher describing a player's custom character appearance, which looks like a feature meant for GTA 6 Online.",
+      "source": "Game Rant",
+      "category": "Leak",
+      "url": "https://gamerant.com/gta-6-online-leak-police-dispatch-callouts/",
+      "publishedAt": 1796570698954,
+      "firstSeen": 1796657098954
     },
     {
       "id": "n09dthwccqst",
@@ -83,31 +93,21 @@
       "firstSeen": 1796526941527
     },
     {
-      "id": "n0hvnnpdxnpm",
-      "title": "Hideo Kojima Shares Special GTA 6 PS5 Pro Rockstar Games Gave Him",
-      "summary": "Kojima showed off a custom GTA 6-themed PS5 Pro that Rockstar sent him, and Rockstar replied publicly to his post; only 100 of the consoles were made.",
-      "source": "ComicBook.com",
-      "category": "Community",
-      "url": "https://comicbook.com/gaming/news/hideo-kojima-shares-special-gta-6-ps5-pro-rockstar-games-gave-him/",
-      "publishedAt": 1796477510762,
-      "firstSeen": 1796563910762
-    },
-    {
-      "id": "n1eeor6bbdmt",
-      "title": "Take-Two Officially Confirms GTA 6 Is Coming To PC In Crackdown Of AI Ports",
-      "summary": "Take-Two's GitHub takedown notice refers to its own future \"commercial release\" of GTA 6 on PC, which fans read as the first official acknowledgment of a PC version.",
-      "source": "TheGamer",
+      "id": "n2dble4fo63t",
+      "title": "GTA 6 vice president of animation says Rockstar decided 'early on' to 'push the variation in character sizes and body types'",
+      "summary": "Rockstar's VP of Animation Mark Tennant says the studio had to build new animation-sharing techniques and a dedicated team to support the game's varied NPC body types.",
+      "source": "TechRadar",
       "category": "Update",
-      "url": "https://www.thegamer.com/gta-6-pc-port-confirmed/",
-      "publishedAt": 1796477510762,
-      "firstSeen": 1796563910762
+      "url": "https://www.techradar.com/gaming/gta-6-vice-president-of-animation-says-rockstar-decided-early-on-to-push-the-variation-in-character-sizes-and-body-types-which-meant-animators-had-to-adopt-new-techniques-compared-to-a-traditional-approach",
+      "publishedAt": 1796484298954,
+      "firstSeen": 1796657098954
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 57897,
-    "outputTokens": 926,
-    "searches": 3
+    "inputTokens": 46019,
+    "outputTokens": 746,
+    "searches": 2
   },
   "added": 2
 }
