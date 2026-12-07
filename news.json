@@ -1,7 +1,27 @@
 {
   "version": 1,
-  "fetchedAt": 1796594001695,
+  "fetchedAt": 1796614249869,
   "items": [
+    {
+      "id": "n1vs9zudce4x",
+      "title": "Grand Theft Auto 6's Key Lento is Actually the Most Detailed Location in GTA History & You Probably Missed Out",
+      "summary": "A YouTuber's deep dive into the starting island shows 117 named businesses, lifelike NPC interactions and many details most players overlooked.",
+      "source": "ComicBook.com",
+      "category": "Community",
+      "url": "https://comicbook.com/gaming/feature/grand-theft-auto-6s-key-lento-is-actually-the-most-detailed-location-in-gta-history-you-probably-missed-out/",
+      "publishedAt": 1796578249869,
+      "firstSeen": 1796614249869
+    },
+    {
+      "id": "n1va8t17phsh",
+      "title": "The Walking Dead Star Confirms Surprise GTA 6 Role",
+      "summary": "Emily Kinney confirmed on TikTok that she voiced the bratty shoplifter yard-sale character in Chapter 2, after fans recognized her voice.",
+      "source": "Game Rant",
+      "category": "Community",
+      "url": "https://gamerant.com/gta-6-the-walking-dead-emily-kinney-role",
+      "publishedAt": 1796571049869,
+      "firstSeen": 1796614249869
+    },
     {
       "id": "n09dthwccqst",
       "title": "Modder breaks into GTA 6's zombie minigame as Jason & Lucia to discover shockingly detailed city",
@@ -81,33 +101,13 @@
       "url": "https://www.thegamer.com/gta-6-pc-port-confirmed/",
       "publishedAt": 1796477510762,
       "firstSeen": 1796563910762
-    },
-    {
-      "id": "n0f1qv7koadr",
-      "title": "Somebody Just Found An Invisible Car In GTA 6",
-      "summary": "A Reddit user claims to have found an invisible car with unique dialogue, though some dispute it.",
-      "source": "TheGamer",
-      "category": "Community",
-      "url": "https://www.thegamer.com/somebody-just-found-an-invisible-car-in-gta-6/",
-      "publishedAt": 1796440541527,
-      "firstSeen": 1796526941527
-    },
-    {
-      "id": "n1lcav1iu2p9",
-      "title": "GTA 6: Gang Panther location, secret Unique Animal",
-      "summary": "A guide to finding the secret Beaded Leonida Panther on the largest Frampton Island and delivering it to Bret.",
-      "source": "VGC",
-      "category": "Community",
-      "url": "https://www.videogameschronicle.com/guide/gta-6-gang-panther-location-secret-unique-animal/",
-      "publishedAt": 1796440541527,
-      "firstSeen": 1796526941527
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 23495,
-    "outputTokens": 887,
-    "searches": 1
+    "inputTokens": 57897,
+    "outputTokens": 926,
+    "searches": 3
   },
-  "added": 4
+  "added": 2
 }
