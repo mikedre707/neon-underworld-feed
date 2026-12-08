@@ -1,7 +1,67 @@
 {
   "version": 1,
-  "fetchedAt": 1796706204957,
+  "fetchedAt": 1796754600333,
   "items": [
+    {
+      "id": "n0o640hvwd0z",
+      "title": "GTA 6's unofficial PC port is now running on handhelds despite Take-Two's clampdown",
+      "summary": "Fans have shown leaked-build PC ports of GTA 6 running at about 17 FPS on the Legion Go S and ROG Ally X.",
+      "source": "Dexerto",
+      "category": "Community",
+      "url": "https://www.dexerto.com/gta/gta-6s-unofficial-pc-port-is-now-running-on-handhelds-despite-take-twos-clampdown-3434973/",
+      "publishedAt": 1796743800333,
+      "firstSeen": 1796754600333
+    },
+    {
+      "id": "n1ahm6sf118r",
+      "title": "GTA 6 Update Fixes Notorious Wall-Clipping Glitch",
+      "summary": "The December 8 update closes the phone-based wall-clipping glitch, which players used to get into places like Mandy's House.",
+      "source": "Insider Gaming",
+      "category": "Patch",
+      "url": "https://insider-gaming.com/gta-6-update-fixes-notorious-wall-clipping-glitch",
+      "publishedAt": 1796736600333,
+      "firstSeen": 1796754600333
+    },
+    {
+      "id": "n23xl3b1dph3",
+      "title": "GTA 6 Money Glitch Quietly Patched By Rockstar Games, It Seems",
+      "summary": "After the December 8 patch, the stash bag duplication cash exploit appears to be gone, even though the patch notes don't mention it.",
+      "source": "Insider Gaming",
+      "category": "Community",
+      "url": "https://insider-gaming.com/gta-6-glitch-quietly-patched-rockstar-games-seems/",
+      "publishedAt": 1796736600333,
+      "firstSeen": 1796754600333
+    },
+    {
+      "id": "n0f15vnpbvn1",
+      "title": "GTA 6 Adds New December 8 Update On Xbox, Full Patch Notes Revealed",
+      "summary": "Rockstar's Xbox Series X|S update is about 1.77GB and covers minor fixes, following last week's larger patch.",
+      "source": "Pure Xbox",
+      "category": "Patch",
+      "url": "https://www.purexbox.com/news/2026/12/gta-6-adds-new-december-8-update-on-xbox-full-patch-notes-revealed",
+      "publishedAt": 1796729400333,
+      "firstSeen": 1796754600333
+    },
+    {
+      "id": "n1dnp66td2b4",
+      "title": "GTA 6 PS5 Patch 1.003.001 Out Now, Get All the Details Here",
+      "summary": "A roughly 600 MB PS5 patch fixes mission progression blockers, autosave problems, heat haze visuals and Wanted level bugs.",
+      "source": "Push Square",
+      "category": "Patch",
+      "url": "https://www.pushsquare.com/news/2026/12/gta-6-ps5-patch-1-003-001-out-now-get-all-the-details-here",
+      "publishedAt": 1796729400333,
+      "firstSeen": 1796754600333
+    },
+    {
+      "id": "n1h5gaolj1le",
+      "title": "GTA 6's Latest Update Fixes Three Of The Game's Missions, But Weather Is Still Broken",
+      "summary": "The update fixes softlocks in Fully Catered, Power Play and The Cartel Heist, but players say weather problems persist.",
+      "source": "TheGamer",
+      "category": "Patch",
+      "url": "https://www.thegamer.com/gta-6s-latest-update-fixes-three-of-the-games-missions/",
+      "publishedAt": 1796729400333,
+      "firstSeen": 1796754600333
+    },
     {
       "id": "n11m5i1b8gge",
       "title": "How to Solve the Gliding Man Mystery in GTA 6",
@@ -41,73 +101,13 @@
       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-boss-denies-rockstar-had-unlimited-money-to-burn-agrees-with-the-odyssey-director-christopher-nolan-on-budgets-very-few-people-have-access-to/",
       "publishedAt": 1796619804957,
       "firstSeen": 1796706204957
-    },
-    {
-      "id": "n285kli783g5",
-      "title": "GTA 6 Skips the 6-7 Meme On Purpose, Says Rockstar's Rob Nelson",
-      "summary": "Nelson told Slant Magazine that Rockstar avoided the viral 6-7 meme so the game's satire would hold up over time.",
-      "source": "Game Rant",
-      "category": "Update",
-      "url": "https://gamerant.com/gta-6-6-7-meme-rockstar-rob-nelson",
-      "publishedAt": 1796619804957,
-      "firstSeen": 1796706204957
-    },
-    {
-      "id": "n1vs9zudce4x",
-      "title": "Grand Theft Auto 6's Key Lento is Actually the Most Detailed Location in GTA History & You Probably Missed Out",
-      "summary": "A YouTuber's deep dive into the starting island shows 117 named businesses, lifelike NPC interactions and many details most players overlooked.",
-      "source": "ComicBook.com",
-      "category": "Community",
-      "url": "https://comicbook.com/gaming/feature/grand-theft-auto-6s-key-lento-is-actually-the-most-detailed-location-in-gta-history-you-probably-missed-out/",
-      "publishedAt": 1796578249869,
-      "firstSeen": 1796614249869
-    },
-    {
-      "id": "n1va8t17phsh",
-      "title": "The Walking Dead Star Confirms Surprise GTA 6 Role",
-      "summary": "Emily Kinney confirmed on TikTok that she voiced the bratty shoplifter yard-sale character in Chapter 2, after fans recognized her voice.",
-      "source": "Game Rant",
-      "category": "Community",
-      "url": "https://gamerant.com/gta-6-the-walking-dead-emily-kinney-role",
-      "publishedAt": 1796571049869,
-      "firstSeen": 1796614249869
-    },
-    {
-      "id": "n1pm4syzish0",
-      "title": "GTA 6 Online Feature Leaked, And It's Quietly Hidden In The Game",
-      "summary": "Footage from an unofficial PC port shows GTA 6's police dispatcher describing a player's custom character appearance, which looks like a feature meant for GTA 6 Online.",
-      "source": "Game Rant",
-      "category": "Leak",
-      "url": "https://gamerant.com/gta-6-online-leak-police-dispatch-callouts/",
-      "publishedAt": 1796570698954,
-      "firstSeen": 1796657098954
-    },
-    {
-      "id": "n0gljf1nr364",
-      "title": "GTA 6 PC release gets a fresh update as Take-Two targets unofficial port",
-      "summary": "A Take-Two GitHub takedown notice dated December 3 refers to a future \"commercial release\" of GTA 6 on PC, though Rockstar hasn't announced a PC version.",
-      "source": "Dexerto",
-      "category": "Update",
-      "url": "https://www.dexerto.com/gta/gta-6-pc-release-gets-a-fresh-update-as-take-two-targets-unofficial-port-3433882/",
-      "publishedAt": 1796533404957,
-      "firstSeen": 1796706204957
-    },
-    {
-      "id": "n09dthwccqst",
-      "title": "Modder breaks into GTA 6's zombie minigame as Jason & Lucia to discover shockingly detailed city",
-      "summary": "Modder Speclizer loaded the Street Trash 3 map, Freedom City, with full control of Jason and Lucia and showed off its New York-style detail.",
-      "source": "PC Gamer",
-      "category": "Community",
-      "url": "https://pcgamer.com/games/grand-theft-auto/modder-breaks-into-gta-6s-zombie-minigame-as-jason-and-lucia-to-discover-shockingly-detailed-city",
-      "publishedAt": 1796507601695,
-      "firstSeen": 1796594001695
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 116065,
-    "outputTokens": 1871,
-    "searches": 4
+    "inputTokens": 87041,
+    "outputTokens": 1236,
+    "searches": 3
   },
   "added": 6
 }
