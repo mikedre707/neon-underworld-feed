@@ -1,7 +1,57 @@
 {
   "version": 1,
-  "fetchedAt": 1796791687676,
+  "fetchedAt": 1796850155260,
   "items": [
+    {
+      "id": "n09czphznpfp",
+      "title": "Sources: GTA 6 Online Mode Might Not Arrive Until Summer 2027",
+      "summary": "Kotaku's sources say GTA 6's multiplayer mode isn't ready, with a launch roughly six months after release (possibly as a beta) and some sources expecting it later.",
+      "source": "Kotaku",
+      "category": "Leak",
+      "url": "https://kotaku.com/sources-grand-theft-auto-6s-multiplayer-mode-might-not-arrive-until-summer-2027-or-later-2001006683",
+      "publishedAt": 1796846555260,
+      "firstSeen": 1796850155260
+    },
+    {
+      "id": "n0w4tr5d2uxo",
+      "title": "GTA 6 PC hopium surges as 44 Rockstar ValveTestApps appear on Steam ahead of The Game Awards",
+      "summary": "Dozens of placeholder ValveTestApp entries under Rockstar North on SteamDB sparked PC-reveal speculation, though GamesRadar's check suggests many are older than they look.",
+      "source": "GamesRadar+",
+      "category": "Leak",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-hopium-surges-as-44-rockstar-valvetestapps-appear-on-steam-ahead-of-the-game-awards-but-after-investigating-every-single-one-of-them-i-wouldnt-get-your-hopes-up/",
+      "publishedAt": 1796828555260,
+      "firstSeen": 1796850155260
+    },
+    {
+      "id": "n0cs2be8ikc5",
+      "title": "Rockstar knew people would say \"that's not my GTA\" in response to Grand Theft Auto 6's relationship",
+      "summary": "Rockstar North co-studio head Rob Nelson told Eurogamer the team knew the Jason and Lucia relationship focus would draw objections but said you can't listen to too much of the criticism.",
+      "source": "GamesRadar+",
+      "category": "Community",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-knew-people-would-say-thats-not-my-gta-in-response-to-grand-theft-auto-6s-relationship-but-you-cant-listen-to-too-much-of-it/",
+      "publishedAt": 1796821355260,
+      "firstSeen": 1796850155260
+    },
+    {
+      "id": "n1lwq7m3rrir",
+      "title": "GTA 6's Latest Major Update Makes a Stronger Case for Bringing Back Mission Replay",
+      "summary": "Following the December 8 patch that fixed Fully Catered, Power Play and The Cartel Heist, this piece argues that Rockstar's ongoing mission fixes make a mission replay feature more desirable.",
+      "source": "Game Rant",
+      "category": "Community",
+      "url": "https://gamerant.com/gta-6-update-december-8-mission-replay/",
+      "publishedAt": 1796814155260,
+      "firstSeen": 1796850155260
+    },
+    {
+      "id": "n0srxin50c25",
+      "title": "GTA 6 Jason and Lucia Actors Manni Perez and Dylan Rourke Sign With UTA",
+      "summary": "The voice and mo-cap actors behind Lucia and Jason signed with UTA, with Perez also nominated for Best Performance at The Game Awards, where GTA 6 has eight nominations.",
+      "source": "Variety",
+      "category": "Community",
+      "url": "https://variety.com/2026/gaming/news/gta-6-jason-lucia-actors-uta-manni-perez-dylan-rourke-1236967857/",
+      "publishedAt": 1796752955260,
+      "firstSeen": 1796850155260
+    },
     {
       "id": "n0o640hvwd0z",
       "title": "GTA 6's unofficial PC port is now running on handhelds despite Take-Two's clampdown",
@@ -51,63 +101,13 @@
       "url": "https://www.pushsquare.com/news/2026/12/gta-6-ps5-patch-1-003-001-out-now-get-all-the-details-here",
       "publishedAt": 1796729400333,
       "firstSeen": 1796754600333
-    },
-    {
-      "id": "n1h5gaolj1le",
-      "title": "GTA 6's Latest Update Fixes Three Of The Game's Missions, But Weather Is Still Broken",
-      "summary": "The update fixes softlocks in Fully Catered, Power Play and The Cartel Heist, but players say weather problems persist.",
-      "source": "TheGamer",
-      "category": "Patch",
-      "url": "https://www.thegamer.com/gta-6s-latest-update-fixes-three-of-the-games-missions/",
-      "publishedAt": 1796729400333,
-      "firstSeen": 1796754600333
-    },
-    {
-      "id": "n0g9nqor406h",
-      "title": "Xbox Brings GTA 6 to Samsung Smart TVs Without a Console",
-      "summary": "Xbox chief Asha Sharma announced on December 8 that GTA 6 can now be streamed on supported Samsung Smart TVs through Xbox Cloud Gaming, with no console needed.",
-      "source": "Insider Gaming",
-      "category": "Update",
-      "url": "https://insider-gaming.com/gta-6-samsung-smart-tvs-xbox-cloud-gaming",
-      "publishedAt": 1796705287676,
-      "firstSeen": 1796791687676
-    },
-    {
-      "id": "n11m5i1b8gge",
-      "title": "How to Solve the Gliding Man Mystery in GTA 6",
-      "summary": "A step-by-step walkthrough of a new secret mission involving the Stone Hill shed code, a logbook and a phone video that appears to show a UFO abduction.",
-      "source": "Game Rant",
-      "category": "Community",
-      "url": "https://gamerant.com/gta-6-gliding-man-mystery/",
-      "publishedAt": 1796691804957,
-      "firstSeen": 1796706204957
-    },
-    {
-      "id": "n2fjlogegvi2",
-      "title": "Red Dead Redemption 2's biggest mystery continues in GTA 6 as new clues discovered",
-      "summary": "Players found a Capri house with a hedge question mark and other clues that seem to carry RDR2's Spider Dream Mystery into GTA 6.",
-      "source": "Dexerto",
-      "category": "Community",
-      "url": "https://www.dexerto.com/gta/red-dead-redemption-2s-biggest-mystery-continues-in-gta-6-as-new-clues-discovered-3434473/",
-      "publishedAt": 1796655804957,
-      "firstSeen": 1796706204957
-    },
-    {
-      "id": "n1jbzyr4nmf8",
-      "title": "GTA 6 Has a Secret Bulletproof Car That's Easy to Miss",
-      "summary": "A guide to stealing the Devil's Rope Gauntlet, a bulletproof muscle car in the Hog Stars Garage in Ambrosia that isn't tied to any mission.",
-      "source": "Game Rant",
-      "category": "Community",
-      "url": "https://gamerant.com/gta-6-bulletproof-car-gauntlet-location/",
-      "publishedAt": 1796645004957,
-      "firstSeen": 1796706204957
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 85037,
-    "outputTokens": 598,
+    "inputTokens": 78744,
+    "outputTokens": 1494,
     "searches": 3
   },
-  "added": 1
+  "added": 5
 }
