@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": 1796754600333,
+  "fetchedAt": 1796791687676,
   "items": [
     {
       "id": "n0o640hvwd0z",
@@ -63,6 +63,16 @@
       "firstSeen": 1796754600333
     },
     {
+      "id": "n0g9nqor406h",
+      "title": "Xbox Brings GTA 6 to Samsung Smart TVs Without a Console",
+      "summary": "Xbox chief Asha Sharma announced on December 8 that GTA 6 can now be streamed on supported Samsung Smart TVs through Xbox Cloud Gaming, with no console needed.",
+      "source": "Insider Gaming",
+      "category": "Update",
+      "url": "https://insider-gaming.com/gta-6-samsung-smart-tvs-xbox-cloud-gaming",
+      "publishedAt": 1796705287676,
+      "firstSeen": 1796791687676
+    },
+    {
       "id": "n11m5i1b8gge",
       "title": "How to Solve the Gliding Man Mystery in GTA 6",
       "summary": "A step-by-step walkthrough of a new secret mission involving the Stone Hill shed code, a logbook and a phone video that appears to show a UFO abduction.",
@@ -91,23 +101,13 @@
       "url": "https://gamerant.com/gta-6-bulletproof-car-gauntlet-location/",
       "publishedAt": 1796645004957,
       "firstSeen": 1796706204957
-    },
-    {
-      "id": "n1ans4myp5xd",
-      "title": "GTA 6 boss denies Rockstar had \"unlimited money\" to burn, agrees with The Odyssey director Christopher Nolan on budgets \"very few people\" have access to",
-      "summary": "Rockstar North co-studio head Rob Nelson tells GamesRadar+ that Rockstar didn't have a blank check and thanks Take-Two for trusting the studio.",
-      "source": "GamesRadar+",
-      "category": "Update",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-boss-denies-rockstar-had-unlimited-money-to-burn-agrees-with-the-odyssey-director-christopher-nolan-on-budgets-very-few-people-have-access-to/",
-      "publishedAt": 1796619804957,
-      "firstSeen": 1796706204957
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 87041,
-    "outputTokens": 1236,
+    "inputTokens": 85037,
+    "outputTokens": 598,
     "searches": 3
   },
-  "added": 6
+  "added": 1
 }
