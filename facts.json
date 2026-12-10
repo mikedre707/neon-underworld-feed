@@ -1,150 +1,156 @@
 {
   "version": 1,
-  "fetchedAt": 1796836985009,
+  "fetchedAt": 1796929007495,
   "items": [
     {
       "topic": "story",
-      "fact": "The campaign has five chapters: Just Like Paradise in the Leonida Keys, Paradise Lost in Port Gellhorn, then Tits, Ass, Drug Money, Vice City Baby and Top of the World, Ma, which are set in Vice City.",
-      "source": "gamesradar.com",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-mission-list/"
+      "fact": "The campaign has five chapters and 91 story missions, according to PC Gamer's mission list. Other outlets give different totals (92 at Game Rant, 95 at VGC).",
+      "source": "pcgamer.com",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+    },
+    {
+      "topic": "tips",
+      "fact": "Money you carry is wiped at the end of Chapter 1. Before the Tourist Trap mission, put as much as you can into the BuckMe family savings, which you keep, and spend the rest on clothes and unique weapons.",
+      "source": "pcgamer.com",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
     },
     {
       "topic": "story",
-      "fact": "The mission count per chapter is 22, 11 (plus 3 optional), 26 (plus 1 optional), 25 and 7, and the story ends with a finale titled The End of the Road.",
+      "fact": "The chapters are Just Like Paradise (Leonida Keys), Paradise Lost (Port Gellhorn), Tits, Ass, Drug Money (Vice City), Vice City, Baby, and Top of the World, Ma. Chapter 3 is the longest.",
       "source": "gamerant.com",
       "url": "https://gamerant.com/gta-6-main-story-missions-chapters-list/"
     },
     {
-      "topic": "story",
-      "fact": "TheGamer counts 91 main story missions across the five chapters.",
-      "source": "thegamer.com",
-      "url": "https://www.thegamer.com/grand-theft-auto-all-story-missions-list-guide/"
+      "topic": "characters",
+      "fact": "Lucia is the first character you play in the Prologue, but Jason takes over almost all of Chapter 1.",
+      "source": "gamerant.com",
+      "url": "https://gamerant.com/gta-6-play-as-lucia-switch-characters/"
     },
     {
       "topic": "characters",
-      "fact": "The story follows the duo Jason and Lucia through Leonida's criminal underworld.",
-      "source": "thegamer.com",
-      "url": "https://www.thegamer.com/grand-theft-auto-all-story-missions-list-guide/"
+      "fact": "Free-roam play as Lucia starts in Chapter 2 with 'What's in the Bag?'. Free switching between Jason and Lucia unlocks around the Breakfast Run and Coffee Break missions.",
+      "source": "gamerant.com",
+      "url": "https://gamerant.com/gta-6-play-as-lucia-switch-characters/"
     },
     {
       "topic": "characters",
-      "fact": "Key supporting characters include Brian, Donnie, Cal, Dre'Quan, Raul, Moses and Randy. The last two are car-buying contacts.",
-      "source": "insider-gaming.com",
-      "url": "https://insider-gaming.com/gta-6-chapter-3-mission-list-in-order/"
-    },
-    {
-      "topic": "map",
-      "fact": "Leonida has five counties. The interactive map lists 1,075 places, including 10 cities and towns, 41 landmarks and 25 banks.",
-      "source": "thegamer.com",
-      "url": "https://www.thegamer.com/gta-6-interactive-map-every-location-in-leonida/"
-    },
-    {
-      "topic": "map",
-      "fact": "Most play happens in Key Lento, Port Gellhorn and the large Vice City sprawl. A few missions take you to Leonard County in the northeast.",
+      "fact": "GameSpot's review says Jason has a military background and a casual manner. Lucia is the more ambitious of the pair, and her friend Andy and her mother Mia drive some of the side plots.",
       "source": "gamespot.com",
-      "url": "https://www.gamespot.com/articles/gta-6-collectible-cards-leonard-county-belville-waning-sands/"
+      "url": "https://www.gamespot.com/reviews/grand-theft-auto-6-review/"
     },
     {
       "topic": "collectibles",
-      "fact": "There are 18 collectible card sets. The cards can be sold at pawn shops, and rare ones fetch high prices.",
-      "source": "gamerant.com",
-      "url": "https://gamerant.com/gta-6-what-do-collectible-cards-how-sell-where/"
-    },
-    {
-      "topic": "collectibles",
-      "fact": "Dexerto has mapped 483 collectible cards found so far.",
-      "source": "dexerto.com",
-      "url": "https://www.dexerto.com/wikis/gta-6/collectible-card-locations/"
-    },
-    {
-      "topic": "collectibles",
-      "fact": "There are 125 Cocaine Flamingos. You must destroy each one for it to count, and the cocaine inside can be sold.",
+      "fact": "There are 18 collectible card sets, and you need 15 full sets to count toward 100% completion.",
       "source": "pushsquare.com",
-      "url": "https://www.pushsquare.com/guides/gta-6-cocaine-flamingo-locations"
+      "url": "https://www.pushsquare.com/guides/gta-6-trophy-guide-and-roadmap"
     },
     {
       "topic": "collectibles",
-      "fact": "There are 23 WAiNK sculptures to scan across Leonida's counties.",
+      "fact": "GameSpot puts the card total at 480 across the 18 sets. Dexerto's map counts 483, so the exact total varies by outlet.",
+      "source": "gamespot.com",
+      "url": "https://www.gamespot.com/articles/gta-6-collectible-cards-mariana-county/"
+    },
+    {
+      "topic": "collectibles",
+      "fact": "Cards can be sold at pawn shops, and rare ones fetch much more. Sold cards still count toward your completion progress.",
+      "source": "pushsquare.com",
+      "url": "https://www.pushsquare.com/guides/gta-6-collectible-card-locations"
+    },
+    {
+      "topic": "collectibles",
+      "fact": "Besides cards, you can find doubloons by diving and sell them to Kenton. You can also find crashed meteorites and sell them at pawn shops.",
       "source": "gamerant.com",
-      "url": "https://gamerant.com/gta-6-waink-sculpture-location-where-find/"
+      "url": "https://gamerant.com/gta-6-best-in-game-collectibles-official-release/"
+    },
+    {
+      "topic": "map",
+      "fact": "The game's counties include Mariana County, Lummox County, South Vice-Dale County (Key Lento is here), and Kelly County. The Key Lento island, Port Gellhorn and Vice City are the main hubs.",
+      "source": "gamespot.com",
+      "url": "https://www.gamespot.com/articles/all-missable-missions-in-gta-6-and-how-to-start-them/"
     },
     {
       "topic": "activities",
-      "fact": "Side activities include treasure diving for Kenton, who buys what you recover in Key Lento. Others are pool, mini golf, fishing, shooting ranges, stunt jumps, and races with cars, monster trucks and dirt bikes.",
-      "source": "dotesports.com",
-      "url": "https://dotesports.com/gta/guides/best-ways-to-make-money-early-in-gta-6"
+      "fact": "Bret Vogel's cabin in Lummox County starts the hunting activity, which pays money and counts toward 100% completion.",
+      "source": "gamespot.com",
+      "url": "https://www.gamespot.com/articles/all-missable-missions-in-gta-6-and-how-to-start-them/"
+    },
+    {
+      "topic": "activities",
+      "fact": "Shirley's odd jobs in Chapter 1 are missable. If you don't do them before the chapter ends, you can't go back to them.",
+      "source": "gamespot.com",
+      "url": "https://www.gamespot.com/articles/all-missable-missions-in-gta-6-and-how-to-start-them/"
+    },
+    {
+      "topic": "activities",
+      "fact": "After the Island Dreams mission, Kenton in Key Lento unlocks underwater treasure hunts.",
+      "source": "dexerto.com",
+      "url": "https://www.dexerto.com/wikis/gta-6/how-to-make-money-fast/"
     },
     {
       "topic": "money",
-      "fact": "Robberies are the fastest way to earn cash. These include mugging, convenience store stick-ups, smash 'n' grabs, gang hideouts, and fencing the loot.",
-      "source": "gamesradar.com",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-make-money-fast/"
+      "fact": "From Chapter 2, you can sell stolen cars to Moses, who only takes vehicles without trackers. Use the WAiNK app to check for trackers.",
+      "source": "dexerto.com",
+      "url": "https://www.dexerto.com/wikis/gta-6/how-to-make-money-fast/"
     },
     {
       "topic": "money",
-      "fact": "Chapter 2 unlocks Moses, who buys untracked stolen cars for about $1,000 to $5,000. Randy's Wish List of 18 supercars can pay $30,000 or more per car from partway through Chapter 3.",
+      "fact": "Randy has a wish list of 18 high-end sports cars. Delivering one can pay $30,000 or more, and the wish list unlocks partway through Chapter 3.",
       "source": "insider-gaming.com",
       "url": "https://insider-gaming.com/gta-6-money-making/"
     },
     {
       "topic": "money",
-      "fact": "Chapter 3 jewelry store robberies pay $10,000 to $25,000. Large bank vault jobs unlocked late in Chapter 4 pay up to $200,000 but trigger a 4-star Wanted level.",
-      "source": "dexerto.com",
-      "url": "https://www.dexerto.com/wikis/gta-6/how-to-make-money-fast/"
+      "fact": "Bank vault robberies are the biggest payout at up to about $200,000. They unlock near the end of Chapter 4 and bring an automatic 4-star wanted level.",
+      "source": "gamerant.com",
+      "url": "https://gamerant.com/gta-6-how-to-make-money-fast/"
     },
     {
       "topic": "vehicles",
-      "fact": "Use the WAiNK app to check whether a car has a tracker before selling it. Tracked vehicles can't be sold early, and standard trackers become sellable at Pay 'n' Sprays later.",
-      "source": "dexerto.com",
-      "url": "https://www.dexerto.com/wikis/gta-6/how-to-make-money-fast/"
-    },
-    {
-      "topic": "tips",
-      "fact": "Robbing with both Jason and Lucia makes medium- and high-difficulty targets much easier. Public buses and trains offer cheaper fast travel than RydeMe, but they run on schedules.",
-      "source": "gamespot.com",
-      "url": "https://www.gamespot.com/articles/gta-6-tips-everything-i-wish-i-knew-before-i-started-playing/"
-    },
-    {
-      "topic": "tips",
-      "fact": "Deposit cash at ATMs through the BuckMe app. The Family Savings pool can't be lost, but contributions to it can't be withdrawn.",
-      "source": "dotesports.com",
-      "url": "https://dotesports.com/gta/guides/best-ways-to-make-money-early-in-gta-6"
-    },
-    {
-      "topic": "tips",
-      "fact": "Hover over a robbery target on the map to see its potential payout and security level. Early on, stick to smaller gang hideouts.",
+      "fact": "Vehicle theft is limited by each car's security and tracker type, and each buyer has a daily limit on cars. Pay 'n' Sprays reach their limit sooner than Randy or Moses.",
       "source": "gamesradar.com",
       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-make-money-fast/"
     },
     {
-      "topic": "patches",
-      "fact": "The December 8 update (930.087.001) fixes progress-blocking bugs in Fully Catered, Power Play and The Cartel Heist. It also improves autosaves and fixes the heat haze graphics bug.",
+      "topic": "tips",
+      "fact": "In co-op robberies, hold right on the D-pad to give your partner orders, such as waiting in the getaway car. You can also let them drive while you set a GPS waypoint.",
       "source": "gamerant.com",
-      "url": "https://gamerant.com/gta-6-update-patch-notes-december-8-2026/"
+      "url": "https://gamerant.com/gta-6-play-as-lucia-switch-characters/"
+    },
+    {
+      "topic": "tips",
+      "fact": "Chapter 4's 'Bad Driver!' mission must be done before 'Power Play'. Once Power Play begins, the chance disappears.",
+      "source": "comicbook.com",
+      "url": "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
     },
     {
       "topic": "patches",
-      "fact": "The November 30 update fixed many crashes, stuck-on-black-screen issues, GPS problems and a Chapter 3 character-switching bug. It also removed the Xbox 60fps exploit and the first-person phone glitch.",
+      "fact": "Title Update 930.087.001 (Dec 8) fixes crashes in Fully Catered, a Power Play photo/whiteboard bug, and missing explosive bags in The Cartel Heist. It also improves autosave.",
+      "source": "gamespot.com",
+      "url": "https://www.gamespot.com/articles/gta-6-new-update-fixes-several-mission-breaking-bugs-and-other-issues/"
+    },
+    {
+      "topic": "patches",
+      "fact": "The Nov 30 update fixed weather getting stuck, blocked BuckMe interest payments, wardrobe items disappearing, and Wanted level problems.",
+      "source": "forbes.com",
+      "url": "https://www.forbes.com/sites/paultassi/2026/11/30/new-gta-6-patch-notes-weather-progression-framerate-money-fixes/"
+    },
+    {
+      "topic": "patches",
+      "fact": "The Nov 30 patch removed the Xbox Quick Resume 60fps trick and the first-person glitch triggered through the in-game phone. The game is otherwise locked to 30fps on consoles.",
       "source": "gamespot.com",
       "url": "https://www.gamespot.com/articles/gta-6-new-patch-may-have-killed-an-xbox-60fps-trick/"
     },
     {
       "topic": "patches",
-      "fact": "The first post-launch patch, version 01.002.002, fixed failing autosaves, stuck weather and phone calls that didn't trigger. It also fixed being unable to lose a Wanted level.",
-      "source": "videogameschronicle.com",
-      "url": "https://www.videogameschronicle.com/news/grand-theft-auto-6-has-received-a-new-patch-which-fixes-autosaving/"
-    },
-    {
-      "topic": "patches",
-      "fact": "Weather complaints continue after the patches. TheGamer says players report the weather system is still not behaving properly.",
-      "source": "thegamer.com",
-      "url": "https://www.thegamer.com/gta-6s-latest-update-fixes-three-of-the-games-missions/"
+      "fact": "GamesRadar reports that the Dec 8 update patched a known money glitch. Weather problems reportedly persist for some players.",
+      "source": "gamesradar.com",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-update-patch-notes/"
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 127170,
-    "outputTokens": 2940,
+    "inputTokens": 119403,
+    "outputTokens": 3103,
     "searches": 4
   }
 }
