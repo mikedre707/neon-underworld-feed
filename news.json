@@ -1,7 +1,17 @@
 {
   "version": 1,
-  "fetchedAt": 1796850155260,
+  "fetchedAt": 1796898383582,
   "items": [
+    {
+      "id": "n0lpyr1pzz6u",
+      "title": "Mysterious GTA 6 Liberty City discovery sparks DLC and GTA 4 remake theories",
+      "summary": "Players found a cargo ship called Platypus IV in Millport with 'Liberty City' and the number 290428 on its stern, which some read as April 29, 2028, the GTA 4 20th anniversary, fuelling DLC and remake speculation.",
+      "source": "Dexerto",
+      "category": "Community",
+      "url": "https://www.dexerto.com/gta/mysterious-gta-6-liberty-city-discovery-sparks-dlc-and-gta-4-remake-theories-3435428/",
+      "publishedAt": 1796855183582,
+      "firstSeen": 1796898383582
+    },
     {
       "id": "n09czphznpfp",
       "title": "Sources: GTA 6 Online Mode Might Not Arrive Until Summer 2027",
@@ -43,6 +53,16 @@
       "firstSeen": 1796850155260
     },
     {
+      "id": "n05rgfdpofdt",
+      "title": "Xbox Unveils GTA 6 For Samsung TVs, And Brings More Rockstar Titles To Cloud Gaming",
+      "summary": "Xbox Cloud Gaming now streams GTA 6 on Samsung Smart TVs from 2021 onward without a console, and GTA 5 and Red Dead Redemption 2 are also now available to stream.",
+      "source": "Pure Xbox",
+      "category": "Update",
+      "url": "https://www.purexbox.com/news/2026/12/xbox-unveils-gta-6-for-samsung-tvs-and-brings-more-rockstar-titles-to-cloud-gaming",
+      "publishedAt": 1796811983582,
+      "firstSeen": 1796898383582
+    },
+    {
       "id": "n0srxin50c25",
       "title": "GTA 6 Jason and Lucia Actors Manni Perez and Dylan Rourke Sign With UTA",
       "summary": "The voice and mo-cap actors behind Lucia and Jason signed with UTA, with Perez also nominated for Best Performance at The Game Awards, where GTA 6 has eight nominations.",
@@ -81,33 +101,13 @@
       "url": "https://insider-gaming.com/gta-6-glitch-quietly-patched-rockstar-games-seems/",
       "publishedAt": 1796736600333,
       "firstSeen": 1796754600333
-    },
-    {
-      "id": "n0f15vnpbvn1",
-      "title": "GTA 6 Adds New December 8 Update On Xbox, Full Patch Notes Revealed",
-      "summary": "Rockstar's Xbox Series X|S update is about 1.77GB and covers minor fixes, following last week's larger patch.",
-      "source": "Pure Xbox",
-      "category": "Patch",
-      "url": "https://www.purexbox.com/news/2026/12/gta-6-adds-new-december-8-update-on-xbox-full-patch-notes-revealed",
-      "publishedAt": 1796729400333,
-      "firstSeen": 1796754600333
-    },
-    {
-      "id": "n1dnp66td2b4",
-      "title": "GTA 6 PS5 Patch 1.003.001 Out Now, Get All the Details Here",
-      "summary": "A roughly 600 MB PS5 patch fixes mission progression blockers, autosave problems, heat haze visuals and Wanted level bugs.",
-      "source": "Push Square",
-      "category": "Patch",
-      "url": "https://www.pushsquare.com/news/2026/12/gta-6-ps5-patch-1-003-001-out-now-get-all-the-details-here",
-      "publishedAt": 1796729400333,
-      "firstSeen": 1796754600333
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 78744,
-    "outputTokens": 1494,
-    "searches": 3
+    "inputTokens": 100822,
+    "outputTokens": 1289,
+    "searches": 4
   },
-  "added": 5
+  "added": 2
 }
