@@ -1,7 +1,37 @@
 {
   "version": 1,
-  "fetchedAt": 1796898383582,
+  "fetchedAt": 1796968406530,
   "items": [
+    {
+      "id": "n01qah5xon0k",
+      "title": "'GTA 6' Wins Game of the Year, Breaks Game Awards Record",
+      "summary": "Grand Theft Auto VI won Game of the Year at The Game Awards 2026, taking eight trophies on the night and reaching a record 10 career wins.",
+      "source": "Variety",
+      "category": "Update",
+      "url": "https://variety.com/2026/gaming/news/gta-6-game-of-the-year-game-awards-2026-all-time-record-1236972111/",
+      "publishedAt": 1796961206530,
+      "firstSeen": 1796968406530
+    },
+    {
+      "id": "n1p1jn9xzk5g",
+      "title": "Game Awards 2026 Spoiled GTA 6's Final Mission in the First 30 Seconds & Fans Are Mad",
+      "summary": "The show's opening played a roughly 30-second cutscene from GTA 6's final mission, angering players who haven't finished the game.",
+      "source": "ComicBook.com",
+      "category": "Community",
+      "url": "https://comicbook.com/gaming/news/game-awards-2026-spoiled-gta-6s-final-mission-in-the-first-30-seconds-fans-are-mad-im-livid/",
+      "publishedAt": 1796950406530,
+      "firstSeen": 1796968406530
+    },
+    {
+      "id": "n2e0zg5or1ky",
+      "title": "GTA 6 Passes 60 Million Copies Sold In 21 Days, Report Says",
+      "summary": "Alinea Analytics estimates GTA 6 has sold about 60 million copies in three weeks, which would make it the No. 10 best-selling game ever.",
+      "source": "GameSpot",
+      "category": "Update",
+      "url": "https://www.gamespot.com/articles/gta-6-is-now-reportedly-one-of-the-top-10-best-selling-games-ever/",
+      "publishedAt": 1796914406530,
+      "firstSeen": 1796968406530
+    },
     {
       "id": "n0lpyr1pzz6u",
       "title": "Mysterious GTA 6 Liberty City discovery sparks DLC and GTA 4 remake theories",
@@ -63,51 +93,21 @@
       "firstSeen": 1796898383582
     },
     {
-      "id": "n0srxin50c25",
-      "title": "GTA 6 Jason and Lucia Actors Manni Perez and Dylan Rourke Sign With UTA",
-      "summary": "The voice and mo-cap actors behind Lucia and Jason signed with UTA, with Perez also nominated for Best Performance at The Game Awards, where GTA 6 has eight nominations.",
-      "source": "Variety",
-      "category": "Community",
-      "url": "https://variety.com/2026/gaming/news/gta-6-jason-lucia-actors-uta-manni-perez-dylan-rourke-1236967857/",
-      "publishedAt": 1796752955260,
-      "firstSeen": 1796850155260
-    },
-    {
-      "id": "n0o640hvwd0z",
-      "title": "GTA 6's unofficial PC port is now running on handhelds despite Take-Two's clampdown",
-      "summary": "Fans have shown leaked-build PC ports of GTA 6 running at about 17 FPS on the Legion Go S and ROG Ally X.",
-      "source": "Dexerto",
-      "category": "Community",
-      "url": "https://www.dexerto.com/gta/gta-6s-unofficial-pc-port-is-now-running-on-handhelds-despite-take-twos-clampdown-3434973/",
-      "publishedAt": 1796743800333,
-      "firstSeen": 1796754600333
-    },
-    {
-      "id": "n1ahm6sf118r",
-      "title": "GTA 6 Update Fixes Notorious Wall-Clipping Glitch",
-      "summary": "The December 8 update closes the phone-based wall-clipping glitch, which players used to get into places like Mandy's House.",
-      "source": "Insider Gaming",
+      "id": "n0f15vnpbvn1",
+      "title": "GTA 6 Adds New December 8 Update On Xbox, Full Patch Notes Revealed",
+      "summary": "Rockstar pushed a new update to Xbox and PS5 that fixes mission bugs, autosaves, wanted levels, graphics issues and LOD pop-in.",
+      "source": "Pure Xbox",
       "category": "Patch",
-      "url": "https://insider-gaming.com/gta-6-update-fixes-notorious-wall-clipping-glitch",
-      "publishedAt": 1796736600333,
-      "firstSeen": 1796754600333
-    },
-    {
-      "id": "n23xl3b1dph3",
-      "title": "GTA 6 Money Glitch Quietly Patched By Rockstar Games, It Seems",
-      "summary": "After the December 8 patch, the stash bag duplication cash exploit appears to be gone, even though the patch notes don't mention it.",
-      "source": "Insider Gaming",
-      "category": "Community",
-      "url": "https://insider-gaming.com/gta-6-glitch-quietly-patched-rockstar-games-seems/",
-      "publishedAt": 1796736600333,
-      "firstSeen": 1796754600333
+      "url": "https://www.purexbox.com/news/2026/12/gta-6-adds-new-december-8-update-on-xbox-full-patch-notes-revealed",
+      "publishedAt": 1796795606530,
+      "firstSeen": 1796968406530
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 100822,
-    "outputTokens": 1289,
-    "searches": 4
+    "inputTokens": 37382,
+    "outputTokens": 1126,
+    "searches": 2
   },
-  "added": 2
+  "added": 4
 }
