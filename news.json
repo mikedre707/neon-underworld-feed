@@ -1,7 +1,17 @@
 {
   "version": 1,
-  "fetchedAt": 1796968406530,
+  "fetchedAt": 1797032024185,
   "items": [
+    {
+      "id": "n0lfb6kk731s",
+      "title": "There's A 'GTA 6' Lucia 'Try On All Outfits' Site For Fashion Planning",
+      "summary": "A fan-made site, gtafits.com, lets players preview every Lucia outfit, and a Jason version went live today, with community-submitted looks and in-game prices and locations.",
+      "source": "Forbes",
+      "category": "Community",
+      "url": "https://forbes.com/sites/paultassi/2026/12/11/theres-a-gta-6-lucia-try-on-all-outfits-site-for-fashion-planning",
+      "publishedAt": 1797010424185,
+      "firstSeen": 1797032024185
+    },
     {
       "id": "n01qah5xon0k",
       "title": "'GTA 6' Wins Game of the Year, Breaks Game Awards Record",
@@ -11,6 +21,16 @@
       "url": "https://variety.com/2026/gaming/news/gta-6-game-of-the-year-game-awards-2026-all-time-record-1236972111/",
       "publishedAt": 1796961206530,
       "firstSeen": 1796968406530
+    },
+    {
+      "id": "n0ku7g6qid0p",
+      "title": "GTA 6 Star Takes Shot At AI During The Game Awards Acceptance Speech",
+      "summary": "Manni L. Perez, who plays Lucia, accepted Best Performance and praised the human team behind the game, saying it took 'not just systems, not just AI, but people'.",
+      "source": "GameSpot",
+      "category": "Community",
+      "url": "https://www.gamespot.com/articles/gta-6-star-takes-shot-at-ai-during-game-awards-acceptance-speech/",
+      "publishedAt": 1796960024185,
+      "firstSeen": 1797032024185
     },
     {
       "id": "n1p1jn9xzk5g",
@@ -81,33 +101,13 @@
       "url": "https://gamerant.com/gta-6-update-december-8-mission-replay/",
       "publishedAt": 1796814155260,
       "firstSeen": 1796850155260
-    },
-    {
-      "id": "n05rgfdpofdt",
-      "title": "Xbox Unveils GTA 6 For Samsung TVs, And Brings More Rockstar Titles To Cloud Gaming",
-      "summary": "Xbox Cloud Gaming now streams GTA 6 on Samsung Smart TVs from 2021 onward without a console, and GTA 5 and Red Dead Redemption 2 are also now available to stream.",
-      "source": "Pure Xbox",
-      "category": "Update",
-      "url": "https://www.purexbox.com/news/2026/12/xbox-unveils-gta-6-for-samsung-tvs-and-brings-more-rockstar-titles-to-cloud-gaming",
-      "publishedAt": 1796811983582,
-      "firstSeen": 1796898383582
-    },
-    {
-      "id": "n0f15vnpbvn1",
-      "title": "GTA 6 Adds New December 8 Update On Xbox, Full Patch Notes Revealed",
-      "summary": "Rockstar pushed a new update to Xbox and PS5 that fixes mission bugs, autosaves, wanted levels, graphics issues and LOD pop-in.",
-      "source": "Pure Xbox",
-      "category": "Patch",
-      "url": "https://www.purexbox.com/news/2026/12/gta-6-adds-new-december-8-update-on-xbox-full-patch-notes-revealed",
-      "publishedAt": 1796795606530,
-      "firstSeen": 1796968406530
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 37382,
-    "outputTokens": 1126,
+    "inputTokens": 37018,
+    "outputTokens": 763,
     "searches": 2
   },
-  "added": 4
+  "added": 2
 }
