@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": 1797032024185,
+  "fetchedAt": 1797087001354,
   "items": [
     {
       "id": "n0lfb6kk731s",
@@ -11,6 +11,36 @@
       "url": "https://forbes.com/sites/paultassi/2026/12/11/theres-a-gta-6-lucia-try-on-all-outfits-site-for-fashion-planning",
       "publishedAt": 1797010424185,
       "firstSeen": 1797032024185
+    },
+    {
+      "id": "n0oupxq81mhi",
+      "title": "GTA 6 boss says players still want \"single-player experiences of all shapes and sizes\"",
+      "summary": "Rockstar North boss Rob Nelson used his Game of the Year speech to say developers need time and resources to make great single-player games.",
+      "source": "GamesRadar+",
+      "category": "Update",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-boss-says-players-still-want-single-player-experiences-of-all-shapes-and-sizes-as-rockstar-steamrolls-the-game-awards-and-bags-goty/",
+      "publishedAt": 1797000601354,
+      "firstSeen": 1797087001354
+    },
+    {
+      "id": "n0ywwp1rbco8",
+      "title": "Grand Theft Auto VI: Original Score by Justice Out Now",
+      "summary": "Rockstar released the 51-track Justice score album on streaming services, with CD and vinyl editions and a limited triple crystal clear vinyl coming in January.",
+      "source": "Rockstar Games",
+      "category": "Update",
+      "url": "https://www.rockstargames.com/newswire/article/178oa87k22o9k5/grand-theft-auto-vi-original-score-by-justice-out-now",
+      "publishedAt": 1797000601354,
+      "firstSeen": 1797087001354
+    },
+    {
+      "id": "n1hjxi1o1b28",
+      "title": "GTA 6 Players Find New Money Glitch After Patch & It's Just As Good As Before",
+      "summary": "Players found a new stash-bag duplication trick using the Jason and Lucia bag handoff, shortly after the December 8 patch closed the original exploit.",
+      "source": "ComicBook.com",
+      "category": "Community",
+      "url": "https://comicbook.com/gaming/feature/gta-6-players-find-new-money-glitch-after-patch-its-just-as-good-as-before/",
+      "publishedAt": 1797000601354,
+      "firstSeen": 1797087001354
     },
     {
       "id": "n01qah5xon0k",
@@ -71,43 +101,13 @@
       "url": "https://kotaku.com/sources-grand-theft-auto-6s-multiplayer-mode-might-not-arrive-until-summer-2027-or-later-2001006683",
       "publishedAt": 1796846555260,
       "firstSeen": 1796850155260
-    },
-    {
-      "id": "n0w4tr5d2uxo",
-      "title": "GTA 6 PC hopium surges as 44 Rockstar ValveTestApps appear on Steam ahead of The Game Awards",
-      "summary": "Dozens of placeholder ValveTestApp entries under Rockstar North on SteamDB sparked PC-reveal speculation, though GamesRadar's check suggests many are older than they look.",
-      "source": "GamesRadar+",
-      "category": "Leak",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-hopium-surges-as-44-rockstar-valvetestapps-appear-on-steam-ahead-of-the-game-awards-but-after-investigating-every-single-one-of-them-i-wouldnt-get-your-hopes-up/",
-      "publishedAt": 1796828555260,
-      "firstSeen": 1796850155260
-    },
-    {
-      "id": "n0cs2be8ikc5",
-      "title": "Rockstar knew people would say \"that's not my GTA\" in response to Grand Theft Auto 6's relationship",
-      "summary": "Rockstar North co-studio head Rob Nelson told Eurogamer the team knew the Jason and Lucia relationship focus would draw objections but said you can't listen to too much of the criticism.",
-      "source": "GamesRadar+",
-      "category": "Community",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-knew-people-would-say-thats-not-my-gta-in-response-to-grand-theft-auto-6s-relationship-but-you-cant-listen-to-too-much-of-it/",
-      "publishedAt": 1796821355260,
-      "firstSeen": 1796850155260
-    },
-    {
-      "id": "n1lwq7m3rrir",
-      "title": "GTA 6's Latest Major Update Makes a Stronger Case for Bringing Back Mission Replay",
-      "summary": "Following the December 8 patch that fixed Fully Catered, Power Play and The Cartel Heist, this piece argues that Rockstar's ongoing mission fixes make a mission replay feature more desirable.",
-      "source": "Game Rant",
-      "category": "Community",
-      "url": "https://gamerant.com/gta-6-update-december-8-mission-replay/",
-      "publishedAt": 1796814155260,
-      "firstSeen": 1796850155260
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 37018,
-    "outputTokens": 763,
-    "searches": 2
+    "inputTokens": 84125,
+    "outputTokens": 1384,
+    "searches": 4
   },
-  "added": 2
+  "added": 3
 }
