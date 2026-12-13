@@ -1,7 +1,37 @@
 {
   "version": 1,
-  "fetchedAt": 1797087001354,
+  "fetchedAt": 1797143207097,
   "items": [
+    {
+      "id": "n1hwals3p1gp",
+      "title": "GTA 6 Has Its Own Version of the Swingset Glitch",
+      "summary": "Players found an electric scooter bug that, like GTA 4's swingset glitch, launches them across the map, and it needs two scooters.",
+      "source": "Game Rant",
+      "category": "Community",
+      "url": "https://gamerant.com/gta-6-swingset-glitch",
+      "publishedAt": 1797100007097,
+      "firstSeen": 1797143207097
+    },
+    {
+      "id": "n1z8a8y19h3g",
+      "title": "GTA 6 Players Discover Hidden Piece of Equipment, But There's a Catch",
+      "summary": "Players found you can pick up a DSLR camera from civilians, but it can't actually take pictures.",
+      "source": "Game Rant",
+      "category": "Community",
+      "url": "https://gamerant.com/gta-6-dslr-camera-equipment/",
+      "publishedAt": 1797089207097,
+      "firstSeen": 1797143207097
+    },
+    {
+      "id": "n261yjkpo65i",
+      "title": "GTA 6 Is No Longer Tied With Ocarina Of Time As Highest-Rated Game",
+      "summary": "A 7/10 review dropped GTA 6's Metacritic score from 99 to 98, tying it with SoulCalibur, Super Mario Galaxy 2 and GTA 4.",
+      "source": "TheGamer",
+      "category": "Community",
+      "url": "https://thegamer.com/grand-theft-auto-6-metacritic-score-drops-98",
+      "publishedAt": 1797056807097,
+      "firstSeen": 1797143207097
+    },
     {
       "id": "n0lfb6kk731s",
       "title": "There's A 'GTA 6' Lucia 'Try On All Outfits' Site For Fashion Planning",
@@ -43,6 +73,16 @@
       "firstSeen": 1797087001354
     },
     {
+      "id": "n0ua70jj2n0l",
+      "title": "GTA 6 Converted 350k PS4 Players to Upgrade to PS5, Up 70% Year-Over-Year",
+      "summary": "Ampere Analysis says GTA 6 prompted about 350,000 PS4 owners to upgrade in the 12 days after launch.",
+      "source": "Push Square",
+      "category": "Update",
+      "url": "https://www.pushsquare.com/news/2026/12/gta-6-converted-350k-ps4-players-to-upgrade-to-ps5-up-70percent-year-over-year",
+      "publishedAt": 1796970407097,
+      "firstSeen": 1797143207097
+    },
+    {
       "id": "n01qah5xon0k",
       "title": "'GTA 6' Wins Game of the Year, Breaks Game Awards Record",
       "summary": "Grand Theft Auto VI won Game of the Year at The Game Awards 2026, taking eight trophies on the night and reaching a record 10 career wins.",
@@ -61,53 +101,13 @@
       "url": "https://www.gamespot.com/articles/gta-6-star-takes-shot-at-ai-during-game-awards-acceptance-speech/",
       "publishedAt": 1796960024185,
       "firstSeen": 1797032024185
-    },
-    {
-      "id": "n1p1jn9xzk5g",
-      "title": "Game Awards 2026 Spoiled GTA 6's Final Mission in the First 30 Seconds & Fans Are Mad",
-      "summary": "The show's opening played a roughly 30-second cutscene from GTA 6's final mission, angering players who haven't finished the game.",
-      "source": "ComicBook.com",
-      "category": "Community",
-      "url": "https://comicbook.com/gaming/news/game-awards-2026-spoiled-gta-6s-final-mission-in-the-first-30-seconds-fans-are-mad-im-livid/",
-      "publishedAt": 1796950406530,
-      "firstSeen": 1796968406530
-    },
-    {
-      "id": "n2e0zg5or1ky",
-      "title": "GTA 6 Passes 60 Million Copies Sold In 21 Days, Report Says",
-      "summary": "Alinea Analytics estimates GTA 6 has sold about 60 million copies in three weeks, which would make it the No. 10 best-selling game ever.",
-      "source": "GameSpot",
-      "category": "Update",
-      "url": "https://www.gamespot.com/articles/gta-6-is-now-reportedly-one-of-the-top-10-best-selling-games-ever/",
-      "publishedAt": 1796914406530,
-      "firstSeen": 1796968406530
-    },
-    {
-      "id": "n0lpyr1pzz6u",
-      "title": "Mysterious GTA 6 Liberty City discovery sparks DLC and GTA 4 remake theories",
-      "summary": "Players found a cargo ship called Platypus IV in Millport with 'Liberty City' and the number 290428 on its stern, which some read as April 29, 2028, the GTA 4 20th anniversary, fuelling DLC and remake speculation.",
-      "source": "Dexerto",
-      "category": "Community",
-      "url": "https://www.dexerto.com/gta/mysterious-gta-6-liberty-city-discovery-sparks-dlc-and-gta-4-remake-theories-3435428/",
-      "publishedAt": 1796855183582,
-      "firstSeen": 1796898383582
-    },
-    {
-      "id": "n09czphznpfp",
-      "title": "Sources: GTA 6 Online Mode Might Not Arrive Until Summer 2027",
-      "summary": "Kotaku's sources say GTA 6's multiplayer mode isn't ready, with a launch roughly six months after release (possibly as a beta) and some sources expecting it later.",
-      "source": "Kotaku",
-      "category": "Leak",
-      "url": "https://kotaku.com/sources-grand-theft-auto-6s-multiplayer-mode-might-not-arrive-until-summer-2027-or-later-2001006683",
-      "publishedAt": 1796846555260,
-      "firstSeen": 1796850155260
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 84125,
-    "outputTokens": 1384,
-    "searches": 4
+    "inputTokens": 74647,
+    "outputTokens": 902,
+    "searches": 3
   },
-  "added": 3
+  "added": 4
 }
