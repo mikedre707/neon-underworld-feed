@@ -1,7 +1,17 @@
 {
   "version": 1,
-  "fetchedAt": 1797143207097,
+  "fetchedAt": 1797205769539,
   "items": [
+    {
+      "id": "n25gv0t5of7w",
+      "title": "How To Get GTA 6's Most Disturbing Side Quest: By Invitation Only",
+      "summary": "A guide to the secret \"By Invitation Only\" Strangers and Freaks quest, which triggers in Capri after a run-in with the wrong cops.",
+      "source": "ComicBook.com",
+      "category": "Community",
+      "url": "https://comicbook.com/gaming/feature/how-to-get-gta-6s-most-disturbing-side-quest-by-invitation-only/",
+      "publishedAt": 1797119369539,
+      "firstSeen": 1797205769539
+    },
     {
       "id": "n1hwals3p1gp",
       "title": "GTA 6 Has Its Own Version of the Swingset Glitch",
@@ -91,23 +101,13 @@
       "url": "https://variety.com/2026/gaming/news/gta-6-game-of-the-year-game-awards-2026-all-time-record-1236972111/",
       "publishedAt": 1796961206530,
       "firstSeen": 1796968406530
-    },
-    {
-      "id": "n0ku7g6qid0p",
-      "title": "GTA 6 Star Takes Shot At AI During The Game Awards Acceptance Speech",
-      "summary": "Manni L. Perez, who plays Lucia, accepted Best Performance and praised the human team behind the game, saying it took 'not just systems, not just AI, but people'.",
-      "source": "GameSpot",
-      "category": "Community",
-      "url": "https://www.gamespot.com/articles/gta-6-star-takes-shot-at-ai-during-game-awards-acceptance-speech/",
-      "publishedAt": 1796960024185,
-      "firstSeen": 1797032024185
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 74647,
-    "outputTokens": 902,
-    "searches": 3
+    "inputTokens": 113241,
+    "outputTokens": 926,
+    "searches": 4
   },
-  "added": 4
+  "added": 1
 }
