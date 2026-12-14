@@ -1,7 +1,27 @@
 {
   "version": 1,
-  "fetchedAt": 1797205769539,
+  "fetchedAt": 1797257379087,
   "items": [
+    {
+      "id": "n00fipe3bhwn",
+      "title": "GTA 6 players are modding Jason and Lucia's body but could risk bans",
+      "summary": "Players are using a free save editor on consoles to change the protagonists' looks, stats and garages, which may break PlayStation's terms of service, though no bans have been confirmed.",
+      "source": "Dexerto",
+      "category": "Community",
+      "url": "https://dexerto.com/gta/gta-6-players-are-modding-jason-and-lucias-body-but-could-risk-bans-3436443",
+      "publishedAt": 1797250179087,
+      "firstSeen": 1797257379087
+    },
+    {
+      "id": "n2czcu3yxovn",
+      "title": "Xbox responds as GTA 6 players get banned for completing missions",
+      "summary": "Xbox says some accounts were wrongly suspended after a GTA 6 achievement with profanity in its name was auto-shared to activity feeds and reported, and it has issued a fix and is lifting the suspensions.",
+      "source": "Dexerto",
+      "category": "Update",
+      "url": "https://www.dexerto.com/gta/xbox-responds-as-gta-6-players-get-banned-for-completing-missions-3436383/",
+      "publishedAt": 1797242979087,
+      "firstSeen": 1797257379087
+    },
     {
       "id": "n25gv0t5of7w",
       "title": "How To Get GTA 6's Most Disturbing Side Quest: By Invitation Only",
@@ -81,33 +101,13 @@
       "url": "https://comicbook.com/gaming/feature/gta-6-players-find-new-money-glitch-after-patch-its-just-as-good-as-before/",
       "publishedAt": 1797000601354,
       "firstSeen": 1797087001354
-    },
-    {
-      "id": "n0ua70jj2n0l",
-      "title": "GTA 6 Converted 350k PS4 Players to Upgrade to PS5, Up 70% Year-Over-Year",
-      "summary": "Ampere Analysis says GTA 6 prompted about 350,000 PS4 owners to upgrade in the 12 days after launch.",
-      "source": "Push Square",
-      "category": "Update",
-      "url": "https://www.pushsquare.com/news/2026/12/gta-6-converted-350k-ps4-players-to-upgrade-to-ps5-up-70percent-year-over-year",
-      "publishedAt": 1796970407097,
-      "firstSeen": 1797143207097
-    },
-    {
-      "id": "n01qah5xon0k",
-      "title": "'GTA 6' Wins Game of the Year, Breaks Game Awards Record",
-      "summary": "Grand Theft Auto VI won Game of the Year at The Game Awards 2026, taking eight trophies on the night and reaching a record 10 career wins.",
-      "source": "Variety",
-      "category": "Update",
-      "url": "https://variety.com/2026/gaming/news/gta-6-game-of-the-year-game-awards-2026-all-time-record-1236972111/",
-      "publishedAt": 1796961206530,
-      "firstSeen": 1796968406530
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 113241,
-    "outputTokens": 926,
-    "searches": 4
+    "inputTokens": 80784,
+    "outputTokens": 670,
+    "searches": 3
   },
-  "added": 1
+  "added": 2
 }
