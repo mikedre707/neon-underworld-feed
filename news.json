@@ -1,7 +1,27 @@
 {
   "version": 1,
-  "fetchedAt": 1797257379087,
+  "fetchedAt": 1797334123324,
   "items": [
+    {
+      "id": "n0b8zmrwoyoi",
+      "title": "GTA 6 modder gets PS2 games running on Jason's in-game console",
+      "summary": "A modder ran a PS2 emulator on Jason's in-game console to play GTA: Vice City Stories, but only on a jailbroken PS5.",
+      "source": "Dexerto",
+      "category": "Community",
+      "url": "https://dexerto.com/gaming/gta-6-modder-gets-ps2-games-running-on-jasons-in-game-console-3436510",
+      "publishedAt": 1797312523324,
+      "firstSeen": 1797334123324
+    },
+    {
+      "id": "n0b5vfp0vbym",
+      "title": "Florida man busted for burglary says he was trying to recreate GTA 6 crimes in real life to make money",
+      "summary": "A Florida man arrested for attempted vehicle burglary reportedly told police he wanted to recreate his in-game GTA 6 bank robberies and car thefts.",
+      "source": "Dexerto",
+      "category": "Community",
+      "url": "https://www.dexerto.com/gta/florida-man-busted-for-burglary-says-he-was-trying-to-recreate-gta-6-crimes-in-real-life-to-make-money-3436554/",
+      "publishedAt": 1797265723324,
+      "firstSeen": 1797334123324
+    },
     {
       "id": "n00fipe3bhwn",
       "title": "GTA 6 players are modding Jason and Lucia's body but could risk bans",
@@ -81,33 +101,13 @@
       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-boss-says-players-still-want-single-player-experiences-of-all-shapes-and-sizes-as-rockstar-steamrolls-the-game-awards-and-bags-goty/",
       "publishedAt": 1797000601354,
       "firstSeen": 1797087001354
-    },
-    {
-      "id": "n0ywwp1rbco8",
-      "title": "Grand Theft Auto VI: Original Score by Justice Out Now",
-      "summary": "Rockstar released the 51-track Justice score album on streaming services, with CD and vinyl editions and a limited triple crystal clear vinyl coming in January.",
-      "source": "Rockstar Games",
-      "category": "Update",
-      "url": "https://www.rockstargames.com/newswire/article/178oa87k22o9k5/grand-theft-auto-vi-original-score-by-justice-out-now",
-      "publishedAt": 1797000601354,
-      "firstSeen": 1797087001354
-    },
-    {
-      "id": "n1hjxi1o1b28",
-      "title": "GTA 6 Players Find New Money Glitch After Patch & It's Just As Good As Before",
-      "summary": "Players found a new stash-bag duplication trick using the Jason and Lucia bag handoff, shortly after the December 8 patch closed the original exploit.",
-      "source": "ComicBook.com",
-      "category": "Community",
-      "url": "https://comicbook.com/gaming/feature/gta-6-players-find-new-money-glitch-after-patch-its-just-as-good-as-before/",
-      "publishedAt": 1797000601354,
-      "firstSeen": 1797087001354
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 80784,
-    "outputTokens": 670,
-    "searches": 3
+    "inputTokens": 35639,
+    "outputTokens": 909,
+    "searches": 2
   },
   "added": 2
 }
