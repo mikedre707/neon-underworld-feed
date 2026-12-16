@@ -1,7 +1,17 @@
 {
   "version": 1,
-  "fetchedAt": 1797400654447,
+  "fetchedAt": 1797441351414,
   "items": [
+    {
+      "id": "n1uumvot8b66",
+      "title": "Arthur Morgan has been modded into GTA 6 complete with his RDR2 interactions",
+      "summary": "A modder put Arthur Morgan into GTA 6 with his Red Dead Redemption 2 interaction system and Roger Clark's original voice lines, and the clip has passed 400,000 views.",
+      "source": "Dexerto",
+      "category": "Community",
+      "url": "https://dexerto.com/gta/arthur-morgan-has-been-modded-into-gta-6-complete-with-his-rdr2-interactions-3437309",
+      "publishedAt": 1797437751414,
+      "firstSeen": 1797441351414
+    },
     {
       "id": "n1efnl26le6a",
       "title": "GTA 6 Gets A $10 Discount On PS5",
@@ -21,6 +31,16 @@
       "url": "https://www.dexerto.com/gta/ex-rockstar-dev-says-fan-made-gta-6-pc-ports-could-speed-up-official-release-3436910/",
       "publishedAt": 1797357454447,
       "firstSeen": 1797400654447
+    },
+    {
+      "id": "n21lsgm18lxq",
+      "title": "GTA 6 already has an Umamusume horse girl mod in unofficial PC port",
+      "summary": "A modder replaced Jason and Lucia with the Umamusume characters Vodka and Daiwa Scarlet in the unofficial PC port, and plans a wider release.",
+      "source": "Dexerto",
+      "category": "Community",
+      "url": "https://dexerto.com/gta/gta-6-already-has-an-umamusume-horse-girl-mod-in-unofficial-pc-port-3437209",
+      "publishedAt": 1797354951414,
+      "firstSeen": 1797441351414
     },
     {
       "id": "n1ggynwel1l7",
@@ -63,6 +83,16 @@
       "firstSeen": 1797334123324
     },
     {
+      "id": "n01cj9wu8sih",
+      "title": "GTA 6's Newly Discovered Secret Warehouse Is a Game-Changer",
+      "summary": "Switching between Jason and Lucia in front of a door in Bluegrass, South Vice-Dale County, opens a hidden warehouse with about ten weapons, body armor and grenades that respawn daily.",
+      "source": "Game Rant",
+      "category": "Community",
+      "url": "https://gamerant.com/gta-6-hidden-warehouse-weapons-vice-dale-location/",
+      "publishedAt": 1797268551414,
+      "firstSeen": 1797441351414
+    },
+    {
       "id": "n0b5vfp0vbym",
       "title": "Florida man busted for burglary says he was trying to recreate GTA 6 crimes in real life to make money",
       "summary": "A Florida man arrested for attempted vehicle burglary reportedly told police he wanted to recreate his in-game GTA 6 bank robberies and car thefts.",
@@ -71,43 +101,13 @@
       "url": "https://www.dexerto.com/gta/florida-man-busted-for-burglary-says-he-was-trying-to-recreate-gta-6-crimes-in-real-life-to-make-money-3436554/",
       "publishedAt": 1797265723324,
       "firstSeen": 1797334123324
-    },
-    {
-      "id": "n00fipe3bhwn",
-      "title": "GTA 6 players are modding Jason and Lucia's body but could risk bans",
-      "summary": "Players are using a free save editor on consoles to change the protagonists' looks, stats and garages, which may break PlayStation's terms of service, though no bans have been confirmed.",
-      "source": "Dexerto",
-      "category": "Community",
-      "url": "https://dexerto.com/gta/gta-6-players-are-modding-jason-and-lucias-body-but-could-risk-bans-3436443",
-      "publishedAt": 1797250179087,
-      "firstSeen": 1797257379087
-    },
-    {
-      "id": "n2czcu3yxovn",
-      "title": "Xbox responds as GTA 6 players get banned for completing missions",
-      "summary": "Xbox says some accounts were wrongly suspended after a GTA 6 achievement with profanity in its name was auto-shared to activity feeds and reported, and it has issued a fix and is lifting the suspensions.",
-      "source": "Dexerto",
-      "category": "Update",
-      "url": "https://www.dexerto.com/gta/xbox-responds-as-gta-6-players-get-banned-for-completing-missions-3436383/",
-      "publishedAt": 1797242979087,
-      "firstSeen": 1797257379087
-    },
-    {
-      "id": "n25gv0t5of7w",
-      "title": "How To Get GTA 6's Most Disturbing Side Quest: By Invitation Only",
-      "summary": "A guide to the secret \"By Invitation Only\" Strangers and Freaks quest, which triggers in Capri after a run-in with the wrong cops.",
-      "source": "ComicBook.com",
-      "category": "Community",
-      "url": "https://comicbook.com/gaming/feature/how-to-get-gta-6s-most-disturbing-side-quest-by-invitation-only/",
-      "publishedAt": 1797119369539,
-      "firstSeen": 1797205769539
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 22571,
-    "outputTokens": 1239,
-    "searches": 1
+    "inputTokens": 72835,
+    "outputTokens": 997,
+    "searches": 3
   },
-  "added": 5
+  "added": 3
 }
