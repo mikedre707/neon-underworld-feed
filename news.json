@@ -1,7 +1,27 @@
 {
   "version": 1,
-  "fetchedAt": 1797534092478,
+  "fetchedAt": 1797550711915,
   "items": [
+    {
+      "id": "n0ypgzhgbmaq",
+      "title": "GTA 6 players may have figured out who Vicki had a baby with thanks to hidden clue",
+      "summary": "Players think a photo of Dunk with hearts drawn on it in Vicki's apartment hints that he is the father of her daughter Jordy.",
+      "source": "Dexerto",
+      "category": "Community",
+      "url": "https://dexerto.com/gta/gta-6-players-may-have-figured-out-who-vicki-had-a-baby-with-thanks-to-hidden-clue-3437860",
+      "publishedAt": 1797539911915,
+      "firstSeen": 1797550711915
+    },
+    {
+      "id": "n2bax1kbrbr9",
+      "title": "Sideshow and Rockstar Announce Official GTA 6 Figures",
+      "summary": "Sideshow Collectibles and Rockstar are partnering on official sixth-scale GTA VI figures, and fans can RSVP on Sideshow's website, but there's no release date or character lineup yet.",
+      "source": "Insider Gaming",
+      "category": "Update",
+      "url": "https://insider-gaming.com/sideshow-rockstar-announce-official-gta-6-figures",
+      "publishedAt": 1797536311915,
+      "firstSeen": 1797550711915
+    },
     {
       "id": "n0pcmt638mfn",
       "title": "Michael McDonald Is As Surprised As You About His 'GTA 6' Song",
@@ -11,6 +31,16 @@
       "url": "https://www.forbes.com/sites/matthewleimkuehler/2026/12/17/michael-mcdonald-is-as-surprised-as-you-about-his-gta-6-song/",
       "publishedAt": 1797519692478,
       "firstSeen": 1797534092478
+    },
+    {
+      "id": "n2bbc3nfttd8",
+      "title": "GTA 6 players uncover more cut locations that were removed before launch",
+      "summary": "Fans, including GTA Wiki contributors and YouTuber Saukko505, are pointing to cut towns and landmarks such as Sundown Beach and Cape Enos, which still appear on in-game signs.",
+      "source": "Dexerto",
+      "category": "Leak",
+      "url": "https://www.dexerto.com/gta/gta-6-players-uncover-more-cut-locations-that-were-removed-before-launch-3437682/",
+      "publishedAt": 1797518311915,
+      "firstSeen": 1797550711915
     },
     {
       "id": "n0txz879t632",
@@ -71,43 +101,13 @@
       "url": "https://gamerant.com/gta-6-prison-break-tunnel-mystery-solution-code-bulletproof-car/",
       "publishedAt": 1797411998866,
       "firstSeen": 1797465998866
-    },
-    {
-      "id": "n1bcaxx4fnkh",
-      "title": "AI matching GTA 6 is a question of when, not if, Tim Sweeney says as fellow Epic Games exec sparks controversy",
-      "summary": "Epic CEO Tim Sweeney backed his COO's claim that AI could replicate GTA 6's features, and said it could happen in weeks or months.",
-      "source": "GamesRadar+",
-      "category": "Community",
-      "url": "https://gamesradar.com/games/grand-theft-auto/ai-matching-gta-6-is-a-question-of-when-not-if-tim-sweeney-says-as-fellow-epic-games-exec-sparks-controversy-a-few-weeks-or-a-few-months",
-      "publishedAt": 1797400469885,
-      "firstSeen": 1797486869885
-    },
-    {
-      "id": "n2e7vdqu1mdx",
-      "title": "GTA 6 Players Found a New Infinite Spawn Money Glitch - Where To Go & How to Do It",
-      "summary": "After a patched stash-bag exploit, players found a new glitch at a swamp near Cottonmouth Lake where respawning drug bricks give about $3,600 per run.",
-      "source": "ComicBook.com",
-      "category": "Community",
-      "url": "https://comicbook.com/gaming/news/gta-6-players-found-a-new-infinite-spawn-money-glitch-where-to-go-how-to-do-it/",
-      "publishedAt": 1797400469885,
-      "firstSeen": 1797486869885
-    },
-    {
-      "id": "n0dwni14s9l8",
-      "title": "GTA 6 achievement seemingly still causing suspensions for Xbox players despite Microsoft having \"issued a fix\" already",
-      "summary": "Xbox players, including The Verge's Tom Warren, were hit with fresh two-day bans over the profane Chapter 2 achievement on December 15, a day after Microsoft said it had fixed the problem.",
-      "source": "GamesRadar+",
-      "category": "Update",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-achievement-seemingly-still-causing-suspensions-for-xbox-players-despite-microsoft-having-issued-a-fix-already/",
-      "publishedAt": 1797379598866,
-      "firstSeen": 1797465998866
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 117482,
-    "outputTokens": 949,
-    "searches": 4
+    "inputTokens": 83946,
+    "outputTokens": 995,
+    "searches": 3
   },
-  "added": 2
+  "added": 3
 }
