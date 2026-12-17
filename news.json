@@ -1,7 +1,17 @@
 {
   "version": 1,
-  "fetchedAt": 1797486869885,
+  "fetchedAt": 1797512929717,
   "items": [
+    {
+      "id": "n0qpmyppdflu",
+      "title": "Tom Hardy's GTA 6 obsession is reportedly delaying TV show's filming",
+      "summary": "A Bang Showbiz-sourced report claims Tom Hardy's GTA 6 playing is holding up filming on the new series of Mobland.",
+      "source": "Dexerto",
+      "category": "Community",
+      "url": "https://www.dexerto.com/gta/tom-hardys-gta-6-obsession-is-reportedly-delaying-tv-shows-filming-3437597/",
+      "publishedAt": 1797502129717,
+      "firstSeen": 1797512929717
+    },
     {
       "id": "n0quhw6on7wt",
       "title": "New GTA 6 Trick Lets You Rob Any Store Without Alerting Cops",
@@ -21,6 +31,16 @@
       "url": "https://dexerto.com/gta/arthur-morgan-has-been-modded-into-gta-6-complete-with-his-rdr2-interactions-3437309",
       "publishedAt": 1797437751414,
       "firstSeen": 1797441351414
+    },
+    {
+      "id": "n2cif6juy5vz",
+      "title": "GTA 6 Glitch Transfers a Van's Storage to Almost Any Car, Supercars Included",
+      "summary": "A character-switching glitch gives almost any vehicle, supercars included, the 10-slot storage normally reserved for vans.",
+      "source": "Game Rant",
+      "category": "Community",
+      "url": "https://gamerant.com/gta-6-car-storage-expanded-van-glitch-guide",
+      "publishedAt": 1797426529717,
+      "firstSeen": 1797512929717
     },
     {
       "id": "n00iq1res414",
@@ -81,33 +101,13 @@
       "url": "https://www.dexerto.com/gta/ex-rockstar-dev-says-fan-made-gta-6-pc-ports-could-speed-up-official-release-3436910/",
       "publishedAt": 1797357454447,
       "firstSeen": 1797400654447
-    },
-    {
-      "id": "n21lsgm18lxq",
-      "title": "GTA 6 already has an Umamusume horse girl mod in unofficial PC port",
-      "summary": "A modder replaced Jason and Lucia with the Umamusume characters Vodka and Daiwa Scarlet in the unofficial PC port, and plans a wider release.",
-      "source": "Dexerto",
-      "category": "Community",
-      "url": "https://dexerto.com/gta/gta-6-already-has-an-umamusume-horse-girl-mod-in-unofficial-pc-port-3437209",
-      "publishedAt": 1797354951414,
-      "firstSeen": 1797441351414
-    },
-    {
-      "id": "n1ggynwel1l7",
-      "title": "Epic Exec Says No 'GTA 6' Features Are 'Out Of Reach Of AI'",
-      "summary": "Epic COO Daniel Vogel's claim that AI can eventually build a game like GTA 6 drew heavy backlash from fans and developers.",
-      "source": "Forbes",
-      "category": "Community",
-      "url": "https://forbes.com/sites/paultassi/2026/12/15/epic-exec-says-no-gta-6-features-are-out-of-reach-of-ai",
-      "publishedAt": 1797339454447,
-      "firstSeen": 1797400654447
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 87811,
-    "outputTokens": 1100,
-    "searches": 3
+    "inputTokens": 120254,
+    "outputTokens": 969,
+    "searches": 4
   },
-  "added": 3
+  "added": 2
 }
