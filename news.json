@@ -1,7 +1,27 @@
 {
   "version": 1,
-  "fetchedAt": 1797512929717,
+  "fetchedAt": 1797534092478,
   "items": [
+    {
+      "id": "n0pcmt638mfn",
+      "title": "Michael McDonald Is As Surprised As You About His 'GTA 6' Song",
+      "summary": "McDonald explains how he co-wrote the game's opening-credits song \"Starting From Zero\" with Justice, a track that also opens the soundtrack album that topped the Billboard 200.",
+      "source": "Forbes",
+      "category": "Community",
+      "url": "https://www.forbes.com/sites/matthewleimkuehler/2026/12/17/michael-mcdonald-is-as-surprised-as-you-about-his-gta-6-song/",
+      "publishedAt": 1797519692478,
+      "firstSeen": 1797534092478
+    },
+    {
+      "id": "n0txz879t632",
+      "title": "Grand Theft Auto 6 Was The Biggest Video Game Launch In U.S. History",
+      "summary": "Circana data shows GTA VI had the biggest US video game launch by dollar sales and is now the best-selling game to date on PS5 and Xbox Series combined.",
+      "source": "Kotaku",
+      "category": "Update",
+      "url": "https://kotaku.com/grand-theft-auto-6-was-the-biggest-video-game-launch-in-u-s-history-2001010026",
+      "publishedAt": 1797516092478,
+      "firstSeen": 1797534092478
+    },
     {
       "id": "n0qpmyppdflu",
       "title": "Tom Hardy's GTA 6 obsession is reportedly delaying TV show's filming",
@@ -81,32 +101,12 @@
       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-achievement-seemingly-still-causing-suspensions-for-xbox-players-despite-microsoft-having-issued-a-fix-already/",
       "publishedAt": 1797379598866,
       "firstSeen": 1797465998866
-    },
-    {
-      "id": "n1efnl26le6a",
-      "title": "GTA 6 Gets A $10 Discount On PS5",
-      "summary": "Woot is selling the PS5 digital code for $70, the first discount on the game, and the deal is digital-code only.",
-      "source": "GameSpot",
-      "category": "Update",
-      "url": "https://www.gamespot.com/articles/gta-6-gets-a-10-discount-on-ps5/",
-      "publishedAt": 1797368254447,
-      "firstSeen": 1797400654447
-    },
-    {
-      "id": "n1h9pgl0kgfb",
-      "title": "Ex-Rockstar dev says fan made GTA 6 PC ports could speed up official release",
-      "summary": "Former Rockstar developer Mike York says unofficial AI-assisted PC ports could worry Rockstar and Take-Two and push the official PC release closer.",
-      "source": "Dexerto",
-      "category": "Community",
-      "url": "https://www.dexerto.com/gta/ex-rockstar-dev-says-fan-made-gta-6-pc-ports-could-speed-up-official-release-3436910/",
-      "publishedAt": 1797357454447,
-      "firstSeen": 1797400654447
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 120254,
-    "outputTokens": 969,
+    "inputTokens": 117482,
+    "outputTokens": 949,
     "searches": 4
   },
   "added": 2
