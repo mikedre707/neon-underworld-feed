@@ -1,7 +1,17 @@
 {
   "version": 1,
-  "fetchedAt": 1797465998866,
+  "fetchedAt": 1797486869885,
   "items": [
+    {
+      "id": "n0quhw6on7wt",
+      "title": "New GTA 6 Trick Lets You Rob Any Store Without Alerting Cops",
+      "summary": "Players found that spraying manure from a tractor at a store entrance makes staff flee, so the store can be robbed without alerting the police.",
+      "source": "Game Rant",
+      "category": "Community",
+      "url": "https://gamerant.com/gta-6-robbery-trick-manure-explained",
+      "publishedAt": 1797443669885,
+      "firstSeen": 1797486869885
+    },
     {
       "id": "n1uumvot8b66",
       "title": "Arthur Morgan has been modded into GTA 6 complete with his RDR2 interactions",
@@ -21,6 +31,26 @@
       "url": "https://gamerant.com/gta-6-prison-break-tunnel-mystery-solution-code-bulletproof-car/",
       "publishedAt": 1797411998866,
       "firstSeen": 1797465998866
+    },
+    {
+      "id": "n1bcaxx4fnkh",
+      "title": "AI matching GTA 6 is a question of when, not if, Tim Sweeney says as fellow Epic Games exec sparks controversy",
+      "summary": "Epic CEO Tim Sweeney backed his COO's claim that AI could replicate GTA 6's features, and said it could happen in weeks or months.",
+      "source": "GamesRadar+",
+      "category": "Community",
+      "url": "https://gamesradar.com/games/grand-theft-auto/ai-matching-gta-6-is-a-question-of-when-not-if-tim-sweeney-says-as-fellow-epic-games-exec-sparks-controversy-a-few-weeks-or-a-few-months",
+      "publishedAt": 1797400469885,
+      "firstSeen": 1797486869885
+    },
+    {
+      "id": "n2e7vdqu1mdx",
+      "title": "GTA 6 Players Found a New Infinite Spawn Money Glitch - Where To Go & How to Do It",
+      "summary": "After a patched stash-bag exploit, players found a new glitch at a swamp near Cottonmouth Lake where respawning drug bricks give about $3,600 per run.",
+      "source": "ComicBook.com",
+      "category": "Community",
+      "url": "https://comicbook.com/gaming/news/gta-6-players-found-a-new-infinite-spawn-money-glitch-where-to-go-how-to-do-it/",
+      "publishedAt": 1797400469885,
+      "firstSeen": 1797486869885
     },
     {
       "id": "n0dwni14s9l8",
@@ -71,43 +101,13 @@
       "url": "https://forbes.com/sites/paultassi/2026/12/15/epic-exec-says-no-gta-6-features-are-out-of-reach-of-ai",
       "publishedAt": 1797339454447,
       "firstSeen": 1797400654447
-    },
-    {
-      "id": "n1gjefbl3903",
-      "title": "GTA 6's WAiNK app is now real as website lets you scan actual cars and 'collect' them",
-      "summary": "A fan-made website copies the in-game WAiNK app, letting users scan real cars and compete on a leaderboard, with a free GTA 6 copy for the top scorer.",
-      "source": "Dexerto",
-      "category": "Community",
-      "url": "https://www.dexerto.com/gta/gta-6s-waink-app-is-now-real-as-website-lets-you-scan-actual-cars-and-collect-them-3436760/",
-      "publishedAt": 1797335854447,
-      "firstSeen": 1797400654447
-    },
-    {
-      "id": "n17uaek007ex",
-      "title": "GTA 5 Got GTA Online Two Weeks After Launch, Sources Say GTA 6's Online Mode Might Not Arrive Until Summer 2027",
-      "summary": "Citing a Kotaku report, Forbes says GTA 6's online mode may arrive around summer 2027 or later, possibly as a beta, and Rockstar has announced no date.",
-      "source": "Forbes",
-      "category": "Update",
-      "url": "https://www.forbes.com/sites/brianmazique/2026/12/15/gta-5-got-gta-online-two-weeks-after-launch-sources-say-gta-6s-online-mode-might-not-arrive-until-summer-2027/",
-      "publishedAt": 1797314254447,
-      "firstSeen": 1797400654447
-    },
-    {
-      "id": "n0b8zmrwoyoi",
-      "title": "GTA 6 modder gets PS2 games running on Jason's in-game console",
-      "summary": "A modder ran a PS2 emulator on Jason's in-game console to play GTA: Vice City Stories, but only on a jailbroken PS5.",
-      "source": "Dexerto",
-      "category": "Community",
-      "url": "https://dexerto.com/gaming/gta-6-modder-gets-ps2-games-running-on-jasons-in-game-console-3436510",
-      "publishedAt": 1797312523324,
-      "firstSeen": 1797334123324
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 97946,
-    "outputTokens": 959,
-    "searches": 4
+    "inputTokens": 87811,
+    "outputTokens": 1100,
+    "searches": 3
   },
-  "added": 2
+  "added": 3
 }
