@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": 1797441351414,
+  "fetchedAt": 1797465998866,
   "items": [
     {
       "id": "n1uumvot8b66",
@@ -11,6 +11,26 @@
       "url": "https://dexerto.com/gta/arthur-morgan-has-been-modded-into-gta-6-complete-with-his-rdr2-interactions-3437309",
       "publishedAt": 1797437751414,
       "firstSeen": 1797441351414
+    },
+    {
+      "id": "n00iq1res414",
+      "title": "GTA 6's Secret Prison Escape Tunnel Hides a Rare .50 Cal and a Bulletproof Muscle Car",
+      "summary": "A new guide shows how to find a barn north of Leonida State Prison that hides a collapsed escape tunnel, a unique Desert Eagle and a bulletproof muscle car.",
+      "source": "Game Rant",
+      "category": "Community",
+      "url": "https://gamerant.com/gta-6-prison-break-tunnel-mystery-solution-code-bulletproof-car/",
+      "publishedAt": 1797411998866,
+      "firstSeen": 1797465998866
+    },
+    {
+      "id": "n0dwni14s9l8",
+      "title": "GTA 6 achievement seemingly still causing suspensions for Xbox players despite Microsoft having \"issued a fix\" already",
+      "summary": "Xbox players, including The Verge's Tom Warren, were hit with fresh two-day bans over the profane Chapter 2 achievement on December 15, a day after Microsoft said it had fixed the problem.",
+      "source": "GamesRadar+",
+      "category": "Update",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-achievement-seemingly-still-causing-suspensions-for-xbox-players-despite-microsoft-having-issued-a-fix-already/",
+      "publishedAt": 1797379598866,
+      "firstSeen": 1797465998866
     },
     {
       "id": "n1efnl26le6a",
@@ -81,33 +101,13 @@
       "url": "https://dexerto.com/gaming/gta-6-modder-gets-ps2-games-running-on-jasons-in-game-console-3436510",
       "publishedAt": 1797312523324,
       "firstSeen": 1797334123324
-    },
-    {
-      "id": "n01cj9wu8sih",
-      "title": "GTA 6's Newly Discovered Secret Warehouse Is a Game-Changer",
-      "summary": "Switching between Jason and Lucia in front of a door in Bluegrass, South Vice-Dale County, opens a hidden warehouse with about ten weapons, body armor and grenades that respawn daily.",
-      "source": "Game Rant",
-      "category": "Community",
-      "url": "https://gamerant.com/gta-6-hidden-warehouse-weapons-vice-dale-location/",
-      "publishedAt": 1797268551414,
-      "firstSeen": 1797441351414
-    },
-    {
-      "id": "n0b5vfp0vbym",
-      "title": "Florida man busted for burglary says he was trying to recreate GTA 6 crimes in real life to make money",
-      "summary": "A Florida man arrested for attempted vehicle burglary reportedly told police he wanted to recreate his in-game GTA 6 bank robberies and car thefts.",
-      "source": "Dexerto",
-      "category": "Community",
-      "url": "https://www.dexerto.com/gta/florida-man-busted-for-burglary-says-he-was-trying-to-recreate-gta-6-crimes-in-real-life-to-make-money-3436554/",
-      "publishedAt": 1797265723324,
-      "firstSeen": 1797334123324
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 72835,
-    "outputTokens": 997,
-    "searches": 3
+    "inputTokens": 97946,
+    "outputTokens": 959,
+    "searches": 4
   },
-  "added": 3
+  "added": 2
 }
