@@ -89,7 +89,18 @@ jobs:
           git add news.json
           if git diff --cached --quiet; then
             echo "No change."
-          else
-            git commit -m "Refresh feed"
-            git push
+            exit 0
           fi
+          git commit -m "Refresh feed"
+          # GitHub's runners sometimes lose their connection to github.com for a
+          # few seconds, so try the pull and push a few times before failing.
+          for attempt in 1 2 3 4 5; do
+            if git pull --rebase -q && git push; then
+              exit 0
+            fi
+            git rebase --abort 2>/dev/null || true
+            echo "Push attempt $attempt failed; trying again in 15 seconds." >&2
+            sleep 15
+          done
+          echo "Could not push after 5 attempts." >&2
+          exit 1
