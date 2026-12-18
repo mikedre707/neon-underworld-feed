@@ -1,7 +1,17 @@
 {
   "version": 1,
-  "fetchedAt": 1797598133966,
+  "fetchedAt": 1797620171643,
   "items": [
+    {
+      "id": "n0y6ez7y2039",
+      "title": "GTA 6 Exploit Allows Players to Register a Tank",
+      "summary": "Players found a garage-door exploit in Moses' Chapter 2 mission that lets you register and respray the Hauners Ridgway tank and other restricted vehicles.",
+      "source": "Insider Gaming",
+      "category": "Community",
+      "url": "https://insider-gaming.com/gta-6-exploit-allows-players-to-register-a-tank/",
+      "publishedAt": 1797609371643,
+      "firstSeen": 1797620171643
+    },
     {
       "id": "n1s1y6qtydww",
       "title": "GTA 6 Trading Cards Sell Out Immediately, Listed On Resale Sites For 6x MSRP",
@@ -43,6 +53,26 @@
       "firstSeen": 1797550711915
     },
     {
+      "id": "n1oluydkpf78",
+      "title": "The Weeknd Got A 'GTA 6' Avatar At The Game Awards, But Players Have To Reach The Final Chapter To Hear Him",
+      "summary": "The Weeknd is not an in-game character, but his Justice collaboration \"My Only Vice\" plays in the final chapter and his track \"Wanderlust\" is on Flash FM.",
+      "source": "Forbes",
+      "category": "Update",
+      "url": "https://www.forbes.com/sites/brianmazique/2026/12/17/the-weeknd-got-a-gta-6-avatar-at-the-game-awards-but-players-have-to-reach-the-final-chapter-to-hear-him/",
+      "publishedAt": 1797533771643,
+      "firstSeen": 1797620171643
+    },
+    {
+      "id": "n23jk6vtlqwz",
+      "title": "'GTA 6' Gets Lucia Plastic Surgery, Buyable Homes And 'Fortnite' Emotes Through Mods",
+      "summary": "Players running GTA 6 through a leaked PC build and jailbroken PS5s are sharing mods like a purchasable property system, pet adoption and Fortnite-style emotes.",
+      "source": "Forbes",
+      "category": "Community",
+      "url": "https://www.forbes.com/sites/paultassi/2026/12/17/gta-6-gets-lucia-plastic-surgery-buyable-homes-and-fortnite-emotes-through-mods/",
+      "publishedAt": 1797533771643,
+      "firstSeen": 1797620171643
+    },
+    {
       "id": "n0pcmt638mfn",
       "title": "Michael McDonald Is As Surprised As You About His 'GTA 6' Song",
       "summary": "McDonald explains how he co-wrote the game's opening-credits song \"Starting From Zero\" with Justice, a track that also opens the soundtrack album that topped the Billboard 200.",
@@ -71,43 +101,13 @@
       "url": "https://kotaku.com/grand-theft-auto-6-was-the-biggest-video-game-launch-in-u-s-history-2001010026",
       "publishedAt": 1797516092478,
       "firstSeen": 1797534092478
-    },
-    {
-      "id": "n0qpmyppdflu",
-      "title": "Tom Hardy's GTA 6 obsession is reportedly delaying TV show's filming",
-      "summary": "A Bang Showbiz-sourced report claims Tom Hardy's GTA 6 playing is holding up filming on the new series of Mobland.",
-      "source": "Dexerto",
-      "category": "Community",
-      "url": "https://www.dexerto.com/gta/tom-hardys-gta-6-obsession-is-reportedly-delaying-tv-shows-filming-3437597/",
-      "publishedAt": 1797502129717,
-      "firstSeen": 1797512929717
-    },
-    {
-      "id": "n17u91rxqe2v",
-      "title": "Rockstar Said GTA 6's Map Was Built For The Long Term, And Fans Think That's A Hint About Story DLC",
-      "summary": "Fans are speculating about single-player story DLC after Rockstar execs said the map was built for the long term and that people still want great single-player experiences, though no DLC has been announced.",
-      "source": "Forbes",
-      "category": "Update",
-      "url": "https://www.forbes.com/sites/brianmazique/2026/12/16/rockstar-said-gta-6s-map-was-built-for-the-long-term-and-fans-think-thats-a-hint-about-story-dlc/",
-      "publishedAt": 1797485157156,
-      "firstSeen": 1797571557156
-    },
-    {
-      "id": "n0quhw6on7wt",
-      "title": "New GTA 6 Trick Lets You Rob Any Store Without Alerting Cops",
-      "summary": "Players found that spraying manure from a tractor at a store entrance makes staff flee, so the store can be robbed without alerting the police.",
-      "source": "Game Rant",
-      "category": "Community",
-      "url": "https://gamerant.com/gta-6-robbery-trick-manure-explained",
-      "publishedAt": 1797443669885,
-      "firstSeen": 1797486869885
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 93386,
-    "outputTokens": 1230,
+    "inputTokens": 107915,
+    "outputTokens": 1001,
     "searches": 4
   },
-  "added": 2
+  "added": 3
 }
