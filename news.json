@@ -1,7 +1,27 @@
 {
   "version": 1,
-  "fetchedAt": 1797571557156,
+  "fetchedAt": 1797598133966,
   "items": [
+    {
+      "id": "n1s1y6qtydww",
+      "title": "GTA 6 Trading Cards Sell Out Immediately, Listed On Resale Sites For 6x MSRP",
+      "summary": "Panini's $100 GTA 6 hobby boxes sold out within minutes of going on sale on December 18 and quickly appeared on eBay at inflated prices.",
+      "source": "TheGamer",
+      "category": "Update",
+      "url": "https://thegamer.com/gta-6-trading-cards-sold-out-listed-ebay",
+      "publishedAt": 1797576533966,
+      "firstSeen": 1797598133966
+    },
+    {
+      "id": "n174lecr13y3",
+      "title": "China's GTA 6 Ban Expands After Taiwan Flag Controversy",
+      "summary": "Bilibili and Douyin issued a blanket livestream ban on GTA 6 on December 12 after a Taiwan flag in a game location triggered complaints.",
+      "source": "GameSpot",
+      "category": "Update",
+      "url": "https://www.gamespot.com/articles/china-gta-6-ban-expands-after-taiwan-flag-controversy/",
+      "publishedAt": 1797547733966,
+      "firstSeen": 1797598133966
+    },
     {
       "id": "n0ypgzhgbmaq",
       "title": "GTA 6 players may have figured out who Vicki had a baby with thanks to hidden clue",
@@ -81,33 +101,13 @@
       "url": "https://gamerant.com/gta-6-robbery-trick-manure-explained",
       "publishedAt": 1797443669885,
       "firstSeen": 1797486869885
-    },
-    {
-      "id": "n1uumvot8b66",
-      "title": "Arthur Morgan has been modded into GTA 6 complete with his RDR2 interactions",
-      "summary": "A modder put Arthur Morgan into GTA 6 with his Red Dead Redemption 2 interaction system and Roger Clark's original voice lines, and the clip has passed 400,000 views.",
-      "source": "Dexerto",
-      "category": "Community",
-      "url": "https://dexerto.com/gta/arthur-morgan-has-been-modded-into-gta-6-complete-with-his-rdr2-interactions-3437309",
-      "publishedAt": 1797437751414,
-      "firstSeen": 1797441351414
-    },
-    {
-      "id": "n2cif6juy5vz",
-      "title": "GTA 6 Glitch Transfers a Van's Storage to Almost Any Car, Supercars Included",
-      "summary": "A character-switching glitch gives almost any vehicle, supercars included, the 10-slot storage normally reserved for vans.",
-      "source": "Game Rant",
-      "category": "Community",
-      "url": "https://gamerant.com/gta-6-car-storage-expanded-van-glitch-guide",
-      "publishedAt": 1797426529717,
-      "firstSeen": 1797512929717
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 83367,
-    "outputTokens": 616,
-    "searches": 3
+    "inputTokens": 93386,
+    "outputTokens": 1230,
+    "searches": 4
   },
-  "added": 1
+  "added": 2
 }
