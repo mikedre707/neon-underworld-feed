@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": 1797550711915,
+  "fetchedAt": 1797571557156,
   "items": [
     {
       "id": "n0ypgzhgbmaq",
@@ -63,6 +63,16 @@
       "firstSeen": 1797512929717
     },
     {
+      "id": "n17u91rxqe2v",
+      "title": "Rockstar Said GTA 6's Map Was Built For The Long Term, And Fans Think That's A Hint About Story DLC",
+      "summary": "Fans are speculating about single-player story DLC after Rockstar execs said the map was built for the long term and that people still want great single-player experiences, though no DLC has been announced.",
+      "source": "Forbes",
+      "category": "Update",
+      "url": "https://www.forbes.com/sites/brianmazique/2026/12/16/rockstar-said-gta-6s-map-was-built-for-the-long-term-and-fans-think-thats-a-hint-about-story-dlc/",
+      "publishedAt": 1797485157156,
+      "firstSeen": 1797571557156
+    },
+    {
       "id": "n0quhw6on7wt",
       "title": "New GTA 6 Trick Lets You Rob Any Store Without Alerting Cops",
       "summary": "Players found that spraying manure from a tractor at a store entrance makes staff flee, so the store can be robbed without alerting the police.",
@@ -91,23 +101,13 @@
       "url": "https://gamerant.com/gta-6-car-storage-expanded-van-glitch-guide",
       "publishedAt": 1797426529717,
       "firstSeen": 1797512929717
-    },
-    {
-      "id": "n00iq1res414",
-      "title": "GTA 6's Secret Prison Escape Tunnel Hides a Rare .50 Cal and a Bulletproof Muscle Car",
-      "summary": "A new guide shows how to find a barn north of Leonida State Prison that hides a collapsed escape tunnel, a unique Desert Eagle and a bulletproof muscle car.",
-      "source": "Game Rant",
-      "category": "Community",
-      "url": "https://gamerant.com/gta-6-prison-break-tunnel-mystery-solution-code-bulletproof-car/",
-      "publishedAt": 1797411998866,
-      "firstSeen": 1797465998866
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 83946,
-    "outputTokens": 995,
+    "inputTokens": 83367,
+    "outputTokens": 616,
     "searches": 3
   },
-  "added": 3
+  "added": 1
 }
