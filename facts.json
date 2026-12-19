@@ -1,156 +1,156 @@
 {
   "version": 1,
-  "fetchedAt": 1797624529779,
+  "fetchedAt": 1797673148660,
   "items": [
     {
       "topic": "story",
-      "fact": "The campaign has five chapters, and the main missions total 91 (22, 11, 26, 25 and 7 per chapter), not counting a few optional ones.",
+      "fact": "The campaign is split into five chapters and has 91 story missions, with Chapter 1 at 22, Chapter 2 at 11, Chapter 3 at 26, Chapter 4 at 25 and Chapter 5 at 7. Outlets report slightly different totals, from 91 to 95, depending on whether optional jobs are counted.",
+      "source": "thegamer.com",
+      "url": "https://www.thegamer.com/grand-theft-auto-all-story-missions-list-guide/"
+    },
+    {
+      "topic": "story",
+      "fact": "The chapters are Just Like Paradise (Leonida Keys), Paradise Lost (Port Gellhorn), Tits Ass Drug Money (Vice City), Vice City Baby (Vice City) and Top of the World, Ma (Vice City and Leonida). Completing the story can take 65 to 70 hours.",
       "source": "gamerant.com",
       "url": "https://gamerant.com/gta-6-main-story-missions-chapters-list/"
     },
     {
-      "topic": "story",
-      "fact": "The five chapters are Just Like Paradise, Paradise Lost, Tits Ass Drug Money, Vice City Baby and Top of the World, Ma. They are set in the Leonida Keys, Port Gellhorn and then Vice City.",
+      "topic": "tips",
+      "fact": "Story missions cannot be replayed once you finish them, so finish any missable content before you progress.",
       "source": "gamesradar.com",
       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-mission-list/"
     },
     {
       "topic": "characters",
-      "fact": "The story follows Jason and Lucia, a pair who work their way through Leonida's criminal underworld.",
-      "source": "thegamer.com",
-      "url": "https://www.thegamer.com/grand-theft-auto-all-story-missions-list-guide/"
+      "fact": "You follow Jason and Lucia as they work through Leonida's criminal underworld. Their relationship develops over the five chapters.",
+      "source": "kotaku.com",
+      "url": "https://kotaku.com/the-non-gamers-guide-to-grand-theft-auto-6-all-your-questions-even-silly-ones-answered-2001000011"
     },
     {
-      "topic": "characters",
-      "fact": "Supporting characters named in the mission list include Brian, Cal, Donnie, Dre'Quan, Raul, Tyrone, Boobie and Mattia.",
+      "topic": "story",
+      "fact": "The heist missions are singled out as the highlight of the campaign, and each one is staged like a big crime-movie set piece.",
+      "source": "gamespot.com",
+      "url": "https://www.gamespot.com/reviews/grand-theft-auto-6-review/"
+    },
+    {
+      "topic": "map",
+      "fact": "Leonida has six main regions: Vice City, Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia and Mount Kalaga National Park. Rockstar says the map is about twice the size of GTA 5's.",
+      "source": "videogameschronicle.com",
+      "url": "https://www.videogameschronicle.com/news/gta-6-map-is-officially-twice-as-large-as-gta-5-features-hurricanes-and-tropical-storms/"
+    },
+    {
+      "topic": "map",
+      "fact": "The map is also divided into the counties Vice-Dale, Leonard, Kelly, Lummox and Mariana. Key Lento, where you start as Jason, is part of the Keys. Ambrosia is an industrial town with a biker gang and a sugar refinery.",
       "source": "pcgamer.com",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-map/"
     },
     {
       "topic": "map",
-      "fact": "Rockstar's official material describes six major regions in Leonida, including the Leonida Keys, which are modelled on the Florida Keys.",
-      "source": "insider-gaming.com",
-      "url": "https://insider-gaming.com/all-gta-6-locations-revealed-so-far/"
-    },
-    {
-      "topic": "map",
-      "fact": "An interactive map lists 1,075 places across Leonida, including 25 banks, 43 illegal operations, 36 smash 'n' grabs, 13 garages and 4 safehouses.",
-      "source": "thegamer.com",
-      "url": "https://www.thegamer.com/gta-6-interactive-map-every-location-in-leonida/"
+      "fact": "Rockstar has put a free downloadable map of all of Leonida on its website. It labels the counties and key areas, and it includes a printable poster version.",
+      "source": "gamerant.com",
+      "url": "https://gamerant.com/gta-6-map-download-free/"
     },
     {
       "topic": "collectibles",
-      "fact": "Collectible cards are the most plentiful collectible: 18 sets and 480 cards in total, according to GameSpot's county-by-county guide.",
+      "fact": "There are 18 collectible card sets with about 480 cards in total. Set sizes range from 12 to 36 cards.",
       "source": "gamespot.com",
       "url": "https://www.gamespot.com/articles/gta-6-collectible-cards-mariana-county/"
     },
     {
       "topic": "collectibles",
-      "fact": "Collecting three cards in each of the five counties unlocks the Collectible Cards achievement, and rare cards sell for much more than common ones.",
+      "fact": "You only need 15 of the 18 card sets for 100% completion. Cards you have sold still count toward progress.",
+      "source": "pushsquare.com",
+      "url": "https://www.pushsquare.com/guides/gta-6-trophy-guide-and-roadmap"
+    },
+    {
+      "topic": "money",
+      "fact": "Collectible cards can be sold at pawn shops. Rare cards can fetch large sums; one Leroy Rook card north of Key Lento sells for about $6K.",
       "source": "gamerant.com",
       "url": "https://gamerant.com/gta-6-what-do-collectible-cards-how-sell-where/"
     },
     {
-      "topic": "collectibles",
-      "fact": "Seven Book Swap locations are spread across the map, and you can reach all of them by Chapter 2.",
-      "source": "thegamer.com",
-      "url": "https://www.thegamer.com/grand-theft-auto-6-magazines-books-comics-book-swap-location-gta6-guide/"
-    },
-    {
-      "topic": "collectibles",
-      "fact": "Doubloons found by diving off Leonida's coast can be sold to Kenton in Key Lento.",
+      "topic": "money",
+      "fact": "Doubloons found by diving off Leonida's coast can be sold to Kenton in Key Lento. Crashed meteorites can be sold to pawn shops.",
       "source": "gamerant.com",
       "url": "https://gamerant.com/gta-6-best-in-game-collectibles-official-release/"
     },
     {
-      "topic": "activities",
-      "fact": "Yellow icons on the map mark rival gang hideouts. Each label shows the gang, the security level and the possible score, and each hideout holds roughly one or two dozen enemies.",
-      "source": "gamespot.com",
-      "url": "https://www.gamespot.com/articles/best-ways-to-make-money-fast-in-gta-6/"
+      "topic": "collectibles",
+      "fact": "Other collectibles beyond cards include magazines, books, luxury watches, Cocaine Flamingos to shoot, and standout vehicles to scan.",
+      "source": "pushsquare.com",
+      "url": "https://www.pushsquare.com/guides/gta-6-key-lento-collectibles-and-secrets-walkthrough"
     },
     {
       "topic": "activities",
-      "fact": "Side activities include treasure diving for Kenton, street races, and pool at bars.",
-      "source": "gamesradar.com",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-make-money-fast/"
+      "fact": "In-game activities include fishing, pool, mini golf, shooting ranges and stunt jumps. Completing every stunt jump unlocks a reward.",
+      "source": "purexbox.com",
+      "url": "https://www.purexbox.com/news/2026/11/gta-6-gets-its-biggest-update-so-far-includes-fix-for-two-big-xbox-glitches"
     },
     {
-      "topic": "money",
-      "fact": "Robbing a large bank vault can pay up to about $200,000. It unlocks near the end of Chapter 4 and brings an instant 4-star wanted level.",
-      "source": "insider-gaming.com",
-      "url": "https://insider-gaming.com/gta-6-money-making/"
+      "topic": "activities",
+      "fact": "The game has a Papa Audacity series of side missions, including The Unknown Stuntman, Trial by Tire and AudaCity Stunts.",
+      "source": "pushsquare.com",
+      "url": "https://www.pushsquare.com/guides/gta-6-chapters-and-story-missions"
     },
     {
-      "topic": "money",
-      "fact": "Moses buys untracked stolen cars from Chapter 2 for roughly $1,000 to $5,000 each, and his cooldown resets after you sleep at a safehouse.",
+      "topic": "vehicles",
+      "fact": "The Fathom FR36 has been found in the game and is reported to be the new fastest car.",
       "source": "videogameschronicle.com",
-      "url": "https://www.videogameschronicle.com/guide/how-to-make-money-in-gta-6/"
-    },
-    {
-      "topic": "money",
-      "fact": "Randy's Wish List has 18 high-end sports cars, and delivering one can pay upwards of $30,000 once he unlocks partway through Chapter 3.",
-      "source": "insider-gaming.com",
-      "url": "https://insider-gaming.com/gta-6-money-making/"
-    },
-    {
-      "topic": "money",
-      "fact": "BuckMe account limits rise as you progress: $15k in Chapter 1 and $100k in Chapter 2.",
-      "source": "gamerant.com",
-      "url": "https://gamerant.com/gta-6-how-to-make-money-fast/"
-    },
-    {
-      "topic": "vehicles",
-      "fact": "Vehicles carry trackers that limit where you can sell them, so scan a car with the WAiNK app before stealing it.",
-      "source": "dexerto.com",
-      "url": "https://www.dexerto.com/wikis/gta-6/how-to-make-money-fast/"
-    },
-    {
-      "topic": "vehicles",
-      "fact": "A van has ten stash-bag slots, so it is a good vehicle for hauling loot.",
-      "source": "pcgamer.com",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-infinite-money-glitch/"
+      "url": "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/"
     },
     {
       "topic": "tips",
-      "fact": "Fence loot at the right contact: Tyrone pays best for narcotics, while Yasmani is best for jewelry and marked bills.",
-      "source": "gamerant.com",
-      "url": "https://gamerant.com/gta-6-how-to-make-money-fast/"
-    },
-    {
-      "topic": "tips",
-      "fact": "Deposit cash at an ATM through BuckMe often. Family Savings is a separate pool that cannot be lost, but you cannot withdraw from it.",
-      "source": "dotesports.com",
-      "url": "https://dotesports.com/gta/guides/best-ways-to-make-money-early-in-gta-6"
-    },
-    {
-      "topic": "patches",
-      "fact": "Update 1.003.000 (November 30) listed 117 fixes and added no new content. It fixed blocked BuckMe interest payments, stuck weather and Chapter 3 progression bugs.",
-      "source": "forbes.com",
-      "url": "https://www.forbes.com/sites/brianmazique/2026/12/01/rockstars-new-gta-6-update-doesnt-add-anything-it-tries-to-unstick-the-story-the-weather-and-the-crashes/"
-    },
-    {
-      "topic": "patches",
-      "fact": "The December 8 update (930.087.001) fixed softlocks in Fully Catered, Power Play and The Cartel Heist, and also improved autosaves.",
+      "fact": "Kelly County, which includes Port Gellhorn, is packed with collectible cards. GameSpot advises waiting until Chapter 2 to collect there, because that is when the story takes you to the area.",
       "source": "gamespot.com",
-      "url": "https://www.gamespot.com/articles/gta-6-new-update-fixes-several-mission-breaking-bugs-and-other-issues/"
+      "url": "https://www.gamespot.com/articles/gta-6-collectible-cards-kelly-county-port-gellhorn/"
+    },
+    {
+      "topic": "tips",
+      "fact": "Early on, autosave was unreliable and players lost hours of progress, so saving manually was the advice. The first patch targeted the problem.",
+      "source": "techradar.com",
+      "url": "https://www.techradar.com/gaming/gta-6s-first-update-delivers-3-key-fixes-for-ps5-and-xbox-gamers-cures-autosave-and-mission-failing-woes-and-makes-dynamic-weather-actually-work"
     },
     {
       "topic": "patches",
-      "fact": "The December 8 patch also closed a known money glitch, and GamesRadar+ confirmed in testing that it no longer works.",
+      "fact": "The first post-launch patch, version 01.002.002 and about 603 MB, fixed autosaving, crashes, weather that never changed, phone calls that didn't trigger, and being unable to lose a Wanted level.",
+      "source": "videogameschronicle.com",
+      "url": "https://www.videogameschronicle.com/news/grand-theft-auto-6-has-received-a-new-patch-which-fixes-autosaving/"
+    },
+    {
+      "topic": "patches",
+      "fact": "Update 01.003.000 fixed a large number of crashes and black screens, and it fixed the Chapter 3 character-switch block after 'Missing Tourists'. It also fixed GPS problems and removed the glitch that left the game stuck in first-person view.",
+      "source": "gamespot.com",
+      "url": "https://www.gamespot.com/articles/gta-6-new-patch-may-have-killed-an-xbox-60fps-trick/"
+    },
+    {
+      "topic": "patches",
+      "fact": "On Xbox Series X|S the game runs at 30fps, and the update fixed the Quick Resume exploit that let players reach 60fps.",
+      "source": "purexbox.com",
+      "url": "https://www.purexbox.com/news/2026/11/gta-6-gets-its-biggest-update-so-far-includes-fix-for-two-big-xbox-glitches"
+    },
+    {
+      "topic": "patches",
+      "fact": "The December 8 update, 930.087.001 and about 1.8 GB, fixed softlocks in Fully Catered, Power Play and The Cartel Heist.",
+      "source": "gamerant.com",
+      "url": "https://gamerant.com/gta-6-update-patch-notes-december-8-2026/"
+    },
+    {
+      "topic": "patches",
+      "fact": "The same December patch also fixed a known money glitch, though it never appears in the official notes. GamesRadar says it tested the glitch and found it no longer works.",
       "source": "gamesradar.com",
       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-update-patch-notes/"
     },
     {
       "topic": "patches",
-      "fact": "Weather progression was still reported as broken by players after the December 8 update, even though Rockstar had listed fixes for it earlier.",
-      "source": "thegamer.com",
-      "url": "https://www.thegamer.com/gta-6s-latest-update-fixes-three-of-the-games-missions/"
+      "fact": "The latest patch, 1.003.001 on PS5 and 1.0.3.1 on Xbox, fixes the heat haze shimmer on distant scenery and further story-mission progression bugs.",
+      "source": "engadget.com",
+      "url": "https://www.engadget.com/2339410/latest-gta-6-patch-fixes-that-weird-heat-haze-bug/"
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 116625,
-    "outputTokens": 3426,
+    "inputTokens": 120799,
+    "outputTokens": 3495,
     "searches": 4
   }
 }
