@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": 1797637396591,
+  "fetchedAt": 1797657308325,
   "items": [
     {
       "id": "n0v62c99lhgt",
@@ -13,6 +13,16 @@
       "firstSeen": 1797637396591
     },
     {
+      "id": "n1tgtclh64wd",
+      "title": "GTA 6 Players Are Getting Very Serious About Their Mafia Role-Playing",
+      "summary": "Players on Reddit and social media are sharing Godfather-style mob role-play routines, protection-fee runs and other self-made careers in Vice City.",
+      "source": "GameSpot",
+      "category": "Community",
+      "url": "https://www.gamespot.com/articles/gta-6-players-are-getting-very-serious-about-their-mafia-role-playing/",
+      "publishedAt": 1797614108325,
+      "firstSeen": 1797657308325
+    },
+    {
       "id": "n0y6ez7y2039",
       "title": "GTA 6 Exploit Allows Players to Register a Tank",
       "summary": "Players found a garage-door exploit in Moses' Chapter 2 mission that lets you register and respray the Hauners Ridgway tank and other restricted vehicles.",
@@ -23,6 +33,16 @@
       "firstSeen": 1797620171643
     },
     {
+      "id": "n0qtwujr3jqm",
+      "title": "GTA 5 Saw Sales Surge During GTA 6 Launch Month",
+      "summary": "Circana data shows GTA 5 climbing from No. 18 to No. 9 in November, while GTA 6 was the No. 1 seller and the biggest launch in US history.",
+      "source": "GameSpot",
+      "category": "Update",
+      "url": "https://www.gamespot.com/articles/gta-5-saw-sales-surge-during-gta-6-launch-month/",
+      "publishedAt": 1797606908325,
+      "firstSeen": 1797657308325
+    },
+    {
       "id": "n1s1y6qtydww",
       "title": "GTA 6 Trading Cards Sell Out Immediately, Listed On Resale Sites For 6x MSRP",
       "summary": "Panini's $100 GTA 6 hobby boxes sold out within minutes of going on sale on December 18 and quickly appeared on eBay at inflated prices.",
@@ -31,6 +51,16 @@
       "url": "https://thegamer.com/gta-6-trading-cards-sold-out-listed-ebay",
       "publishedAt": 1797576533966,
       "firstSeen": 1797598133966
+    },
+    {
+      "id": "n069m2xzkl7o",
+      "title": "GTA 6 smashes US sales records, fuelling the games industry's biggest November on record",
+      "summary": "Circana says GTA 6 was the biggest US launch by dollar sales and helped push November spending to a record $7.14 billion.",
+      "source": "Video Games Chronicle",
+      "category": "Update",
+      "url": "https://www.videogameschronicle.com/news/gta-6-smashes-us-sales-records-fuelling-the-games-industrys-biggest-november-on-record/",
+      "publishedAt": 1797570908325,
+      "firstSeen": 1797657308325
     },
     {
       "id": "n0fnlf6dedop",
@@ -71,42 +101,12 @@
       "url": "https://dexerto.com/gta/gta-6-players-may-have-figured-out-who-vicki-had-a-baby-with-thanks-to-hidden-clue-3437860",
       "publishedAt": 1797539911915,
       "firstSeen": 1797550711915
-    },
-    {
-      "id": "n2bax1kbrbr9",
-      "title": "Sideshow and Rockstar Announce Official GTA 6 Figures",
-      "summary": "Sideshow Collectibles and Rockstar are partnering on official sixth-scale GTA VI figures, and fans can RSVP on Sideshow's website, but there's no release date or character lineup yet.",
-      "source": "Insider Gaming",
-      "category": "Update",
-      "url": "https://insider-gaming.com/sideshow-rockstar-announce-official-gta-6-figures",
-      "publishedAt": 1797536311915,
-      "firstSeen": 1797550711915
-    },
-    {
-      "id": "n1oluydkpf78",
-      "title": "The Weeknd Got A 'GTA 6' Avatar At The Game Awards, But Players Have To Reach The Final Chapter To Hear Him",
-      "summary": "The Weeknd is not an in-game character, but his Justice collaboration \"My Only Vice\" plays in the final chapter and his track \"Wanderlust\" is on Flash FM.",
-      "source": "Forbes",
-      "category": "Update",
-      "url": "https://www.forbes.com/sites/brianmazique/2026/12/17/the-weeknd-got-a-gta-6-avatar-at-the-game-awards-but-players-have-to-reach-the-final-chapter-to-hear-him/",
-      "publishedAt": 1797533771643,
-      "firstSeen": 1797620171643
-    },
-    {
-      "id": "n23jk6vtlqwz",
-      "title": "'GTA 6' Gets Lucia Plastic Surgery, Buyable Homes And 'Fortnite' Emotes Through Mods",
-      "summary": "Players running GTA 6 through a leaked PC build and jailbroken PS5s are sharing mods like a purchasable property system, pet adoption and Fortnite-style emotes.",
-      "source": "Forbes",
-      "category": "Community",
-      "url": "https://www.forbes.com/sites/paultassi/2026/12/17/gta-6-gets-lucia-plastic-surgery-buyable-homes-and-fortnite-emotes-through-mods/",
-      "publishedAt": 1797533771643,
-      "firstSeen": 1797620171643
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 100148,
-    "outputTokens": 1269,
+    "inputTokens": 86992,
+    "outputTokens": 1400,
     "searches": 4
   },
   "added": 3
