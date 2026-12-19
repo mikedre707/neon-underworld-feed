@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": 1797682323421,
+  "fetchedAt": 1797700036724,
   "items": [
     {
       "id": "n0v62c99lhgt",
@@ -31,6 +31,16 @@
       "url": "https://www.gamespot.com/articles/gta-6-players-are-getting-very-serious-about-their-mafia-role-playing/",
       "publishedAt": 1797614108325,
       "firstSeen": 1797657308325
+    },
+    {
+      "id": "n165hqo858cu",
+      "title": "China's Sudden GTA 6 Ban On Livestreaming Platforms Linked To In-Game Taiwanese Flag",
+      "summary": "Chinese platforms including Bilibili and Douyin wiped GTA 6 streams on December 12, apparently because of the Taiwanese flag in Vice City.",
+      "source": "Kotaku",
+      "category": "Update",
+      "url": "https://kotaku.com/gta6-grand-theft-auto-vi-china-taiwan-flag-streaming-video-ban-2001010698",
+      "publishedAt": 1797613636724,
+      "firstSeen": 1797700036724
     },
     {
       "id": "n0y6ez7y2039",
@@ -91,23 +101,13 @@
       "url": "https://comicbook.com/gaming/news/gta-6-grand-theft-auto-vi-money-glitch-ladder-explained/",
       "publishedAt": 1797550996591,
       "firstSeen": 1797637396591
-    },
-    {
-      "id": "n1ho1nluodis",
-      "title": "Grand Theft Auto Could Go On a Generational Hot Streak",
-      "summary": "A roundup of rumors about Rockstar's 2027 plans, including a GTA 6 PC release and GTA 6 Online roughly six months after launch, plus possible \"sideways\" single-player expansions.",
-      "source": "Game Rant",
-      "category": "Leak",
-      "url": "https://gamerant.com/gta-6-rumors-leaks-pc-online-gta4-remake/",
-      "publishedAt": 1797550996591,
-      "firstSeen": 1797637396591
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 104593,
-    "outputTokens": 1246,
+    "inputTokens": 103904,
+    "outputTokens": 848,
     "searches": 4
   },
-  "added": 2
+  "added": 1
 }
