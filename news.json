@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": 1797657308325,
+  "fetchedAt": 1797682323421,
   "items": [
     {
       "id": "n0v62c99lhgt",
@@ -11,6 +11,16 @@
       "url": "https://gamerant.com/new-gta-6-updates-slowing-down/",
       "publishedAt": 1797633796591,
       "firstSeen": 1797637396591
+    },
+    {
+      "id": "n1vny636wotw",
+      "title": "GTA 6's Unofficial PC Ports Already Have Mods Adding Home Ownership, Star Wars Vehicles, And More",
+      "summary": "Fan-made PC ports built from a leaked Xbox build now run at up to 60 FPS and have mods for buying homes, adopting pets, web-swinging and even multiplayer, while Take-Two issues DMCA takedowns.",
+      "source": "Kotaku",
+      "category": "Community",
+      "url": "https://kotaku.com/gta-6s-unofficial-pc-ports-already-have-mods-adding-home-ownership-star-wars-vehicles-and-more-2001010775",
+      "publishedAt": 1797621123421,
+      "firstSeen": 1797682323421
     },
     {
       "id": "n1tgtclh64wd",
@@ -41,6 +51,16 @@
       "url": "https://www.gamespot.com/articles/gta-5-saw-sales-surge-during-gta-6-launch-month/",
       "publishedAt": 1797606908325,
       "firstSeen": 1797657308325
+    },
+    {
+      "id": "n20lngloffdw",
+      "title": "Epic Games exec doubles down on an AI-generated GTA 6-tier game taking only a few months to make by early 2027",
+      "summary": "Epic COO Daniel Vogel posted a 2,000-word follow-up defending his claim that GTA 6-scale games are within reach of AI, laying out a timeline starting in March 2027.",
+      "source": "PC Gamer",
+      "category": "Community",
+      "url": "https://www.pcgamer.com/software/ai/epic-games-exec-doubles-down-on-an-ai-generated-gta-6-tier-game-taking-only-a-few-months-to-make-by-early-2027-you-want-a-small-ai-pilled-core-team-of-people/",
+      "publishedAt": 1797595923421,
+      "firstSeen": 1797682323421
     },
     {
       "id": "n1s1y6qtydww",
@@ -81,33 +101,13 @@
       "url": "https://gamerant.com/gta-6-rumors-leaks-pc-online-gta4-remake/",
       "publishedAt": 1797550996591,
       "firstSeen": 1797637396591
-    },
-    {
-      "id": "n174lecr13y3",
-      "title": "China's GTA 6 Ban Expands After Taiwan Flag Controversy",
-      "summary": "Bilibili and Douyin issued a blanket livestream ban on GTA 6 on December 12 after a Taiwan flag in a game location triggered complaints.",
-      "source": "GameSpot",
-      "category": "Update",
-      "url": "https://www.gamespot.com/articles/china-gta-6-ban-expands-after-taiwan-flag-controversy/",
-      "publishedAt": 1797547733966,
-      "firstSeen": 1797598133966
-    },
-    {
-      "id": "n0ypgzhgbmaq",
-      "title": "GTA 6 players may have figured out who Vicki had a baby with thanks to hidden clue",
-      "summary": "Players think a photo of Dunk with hearts drawn on it in Vicki's apartment hints that he is the father of her daughter Jordy.",
-      "source": "Dexerto",
-      "category": "Community",
-      "url": "https://dexerto.com/gta/gta-6-players-may-have-figured-out-who-vicki-had-a-baby-with-thanks-to-hidden-clue-3437860",
-      "publishedAt": 1797539911915,
-      "firstSeen": 1797550711915
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 86992,
-    "outputTokens": 1400,
+    "inputTokens": 104593,
+    "outputTokens": 1246,
     "searches": 4
   },
-  "added": 3
+  "added": 2
 }
