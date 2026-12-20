@@ -1,7 +1,17 @@
 {
   "version": 1,
-  "fetchedAt": 1797797189062,
+  "fetchedAt": 1797809730616,
   "items": [
+    {
+      "id": "n02pkcyfbyu5",
+      "title": "GTA 6 Subtly Teased One Of Its Big Plot Points More Than A Year Before Launch",
+      "summary": "Fans noticed that the Trailer 2 artwork shows Lucia holding the briefcase from Chapter 1's final mission, and that a pre-launch screenshot showed her necklace name.",
+      "source": "TheGamer",
+      "category": "Community",
+      "url": "https://thegamer.com/gta-6-trailer-2-artwork-briefcase-tease-big-plot-point-lucia-necklace",
+      "publishedAt": 1797788130616,
+      "firstSeen": 1797809730616
+    },
     {
       "id": "n22478g08knh",
       "title": "Eagle-Eyed GTA 6 Fan Spots Secret Cal Folder",
@@ -91,23 +101,13 @@
       "url": "https://www.gamespot.com/articles/gta-6-players-are-getting-very-serious-about-their-mafia-role-playing/",
       "publishedAt": 1797614108325,
       "firstSeen": 1797657308325
-    },
-    {
-      "id": "n165hqo858cu",
-      "title": "China's Sudden GTA 6 Ban On Livestreaming Platforms Linked To In-Game Taiwanese Flag",
-      "summary": "Chinese platforms including Bilibili and Douyin wiped GTA 6 streams on December 12, apparently because of the Taiwanese flag in Vice City.",
-      "source": "Kotaku",
-      "category": "Update",
-      "url": "https://kotaku.com/gta6-grand-theft-auto-vi-china-taiwan-flag-streaming-video-ban-2001010698",
-      "publishedAt": 1797613636724,
-      "firstSeen": 1797700036724
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 106012,
-    "outputTokens": 315,
-    "searches": 3
+    "inputTokens": 105961,
+    "outputTokens": 567,
+    "searches": 4
   },
-  "added": 0
+  "added": 1
 }
