@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": 1797728371337,
+  "fetchedAt": 1797754360874,
   "items": [
     {
       "id": "n22478g08knh",
@@ -21,6 +21,16 @@
       "url": "https://kotaku.com/gta-6-glitch-keep-customize-tank",
       "publishedAt": 1797693631027,
       "firstSeen": 1797715231027
+    },
+    {
+      "id": "n1bfo78gcdhf",
+      "title": "GTA 6's Rubber-Banding Problem Has Ruined Racing For Me",
+      "summary": "A Kotaku opinion piece argues the game's street races rely on heavy rubber-banding: the AI is nearly impossible to pass until it slows down at the finish line.",
+      "source": "Kotaku",
+      "category": "Community",
+      "url": "https://kotaku.com/gta-6s-rubber-banding-problem-has-ruined-racing-for-me-2001010852",
+      "publishedAt": 1797667960874,
+      "firstSeen": 1797754360874
     },
     {
       "id": "n1jyvl899gwk",
@@ -91,23 +101,13 @@
       "url": "https://insider-gaming.com/gta-6-exploit-allows-players-to-register-a-tank/",
       "publishedAt": 1797609371643,
       "firstSeen": 1797620171643
-    },
-    {
-      "id": "n0qtwujr3jqm",
-      "title": "GTA 5 Saw Sales Surge During GTA 6 Launch Month",
-      "summary": "Circana data shows GTA 5 climbing from No. 18 to No. 9 in November, while GTA 6 was the No. 1 seller and the biggest launch in US history.",
-      "source": "GameSpot",
-      "category": "Update",
-      "url": "https://www.gamespot.com/articles/gta-5-saw-sales-surge-during-gta-6-launch-month/",
-      "publishedAt": 1797606908325,
-      "firstSeen": 1797657308325
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 81001,
-    "outputTokens": 1051,
-    "searches": 3
+    "inputTokens": 167661,
+    "outputTokens": 1144,
+    "searches": 4
   },
-  "added": 2
+  "added": 1
 }
