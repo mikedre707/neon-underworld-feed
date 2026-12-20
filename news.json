@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": 1797754360874,
+  "fetchedAt": 1797777302057,
   "items": [
     {
       "id": "n22478g08knh",
@@ -21,6 +21,16 @@
       "url": "https://kotaku.com/gta-6-glitch-keep-customize-tank",
       "publishedAt": 1797693631027,
       "firstSeen": 1797715231027
+    },
+    {
+      "id": "n02z9e4emr4g",
+      "title": "Epic Games boss responds to backlash over AI comments and calls GTA 6 a \"masterpiece\"",
+      "summary": "Epic COO Daniel Vogel said on X on Dec 17 that he meant no disrespect to Rockstar's developers, but he still thinks AI will speed up the development of open-world games like GTA 6.",
+      "source": "Dexerto",
+      "category": "Community",
+      "url": "https://dexerto.com/gaming/epic-games-boss-responds-to-backlash-over-ai-comments-and-calls-gta-6-a-masterpiece-3438330",
+      "publishedAt": 1797690902057,
+      "firstSeen": 1797777302057
     },
     {
       "id": "n1bfo78gcdhf",
@@ -91,22 +101,12 @@
       "url": "https://kotaku.com/gta6-grand-theft-auto-vi-china-taiwan-flag-streaming-video-ban-2001010698",
       "publishedAt": 1797613636724,
       "firstSeen": 1797700036724
-    },
-    {
-      "id": "n0y6ez7y2039",
-      "title": "GTA 6 Exploit Allows Players to Register a Tank",
-      "summary": "Players found a garage-door exploit in Moses' Chapter 2 mission that lets you register and respray the Hauners Ridgway tank and other restricted vehicles.",
-      "source": "Insider Gaming",
-      "category": "Community",
-      "url": "https://insider-gaming.com/gta-6-exploit-allows-players-to-register-a-tank/",
-      "publishedAt": 1797609371643,
-      "firstSeen": 1797620171643
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 167661,
-    "outputTokens": 1144,
+    "inputTokens": 109701,
+    "outputTokens": 703,
     "searches": 4
   },
   "added": 1
