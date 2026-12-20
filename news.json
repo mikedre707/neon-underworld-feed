@@ -1,7 +1,17 @@
 {
   "version": 1,
-  "fetchedAt": 1797715231027,
+  "fetchedAt": 1797728371337,
   "items": [
+    {
+      "id": "n22478g08knh",
+      "title": "Eagle-Eyed GTA 6 Fan Spots Secret Cal Folder",
+      "summary": "A fan zoomed in with binoculars on Cal's laptop and found a folder of dirt on Brian that Cal is keeping \"just in case\".",
+      "source": "TheGamer",
+      "category": "Community",
+      "url": "https://thegamer.com/gta-6-easter-egg-cal-hidden-folder-dirt-on-brian",
+      "publishedAt": 1797713971337,
+      "firstSeen": 1797728371337
+    },
     {
       "id": "n0kqqlpz0w9r",
       "title": "Newly Discovered GTA 6 Glitch Lets You Keep And Customize The Tank",
@@ -11,6 +21,16 @@
       "url": "https://kotaku.com/gta-6-glitch-keep-customize-tank",
       "publishedAt": 1797693631027,
       "firstSeen": 1797715231027
+    },
+    {
+      "id": "n1jyvl899gwk",
+      "title": "GTA 6 Players Find New Infinite Money Glitch That Uses Ladders",
+      "summary": "A player on X showed that a stash bag's value can be duplicated by dropping and picking up the bag next to a ladder and then climbing it.",
+      "source": "Game Rant",
+      "category": "Community",
+      "url": "https://gamerant.com/gta-6-infinite-money-glitch-ladders/",
+      "publishedAt": 1797641971337,
+      "firstSeen": 1797728371337
     },
     {
       "id": "n0v62c99lhgt",
@@ -81,33 +101,13 @@
       "url": "https://www.gamespot.com/articles/gta-5-saw-sales-surge-during-gta-6-launch-month/",
       "publishedAt": 1797606908325,
       "firstSeen": 1797657308325
-    },
-    {
-      "id": "n20lngloffdw",
-      "title": "Epic Games exec doubles down on an AI-generated GTA 6-tier game taking only a few months to make by early 2027",
-      "summary": "Epic COO Daniel Vogel posted a 2,000-word follow-up defending his claim that GTA 6-scale games are within reach of AI, laying out a timeline starting in March 2027.",
-      "source": "PC Gamer",
-      "category": "Community",
-      "url": "https://www.pcgamer.com/software/ai/epic-games-exec-doubles-down-on-an-ai-generated-gta-6-tier-game-taking-only-a-few-months-to-make-by-early-2027-you-want-a-small-ai-pilled-core-team-of-people/",
-      "publishedAt": 1797595923421,
-      "firstSeen": 1797682323421
-    },
-    {
-      "id": "n1s1y6qtydww",
-      "title": "GTA 6 Trading Cards Sell Out Immediately, Listed On Resale Sites For 6x MSRP",
-      "summary": "Panini's $100 GTA 6 hobby boxes sold out within minutes of going on sale on December 18 and quickly appeared on eBay at inflated prices.",
-      "source": "TheGamer",
-      "category": "Update",
-      "url": "https://thegamer.com/gta-6-trading-cards-sold-out-listed-ebay",
-      "publishedAt": 1797576533966,
-      "firstSeen": 1797598133966
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 110118,
-    "outputTokens": 942,
-    "searches": 4
+    "inputTokens": 81001,
+    "outputTokens": 1051,
+    "searches": 3
   },
   "added": 2
 }
