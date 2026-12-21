@@ -1,7 +1,37 @@
 {
   "version": 1,
-  "fetchedAt": 1797831760439,
+  "fetchedAt": 1797866804049,
   "items": [
+    {
+      "id": "n1gzny0mo51z",
+      "title": "Baby Tomas is now playable in GTA 6 and it's completely ridiculous",
+      "summary": "A viral mod video, with over 6.4 million views, lets players control Jason and Lucia's son Tomas with a full arsenal, carjacking and robbing banks alongside his parents.",
+      "source": "Dexerto",
+      "category": "Community",
+      "url": "https://www.dexerto.com/gta/baby-tomas-is-now-playable-in-gta-6-and-its-completely-ridiculous-3438531/",
+      "publishedAt": 1797864404049,
+      "firstSeen": 1797866804049
+    },
+    {
+      "id": "n2dcgr6j794b",
+      "title": "Nearly 90% of GTA 6 players still haven't finished the story a month after launch",
+      "summary": "Trophy data as of December 21 shows only about 11% of players have beaten the final mission, while a speedrunner became the first to finish in under 24 hours.",
+      "source": "Dexerto",
+      "category": "Community",
+      "url": "https://www.dexerto.com/gta/nearly-90-of-gta-6-players-still-havent-finished-the-story-a-month-after-launch-3438431/",
+      "publishedAt": 1797856004049,
+      "firstSeen": 1797866804049
+    },
+    {
+      "id": "n1fy3f9v4pj7",
+      "title": "GTA 6 Online leak debunked as insider reveals Rockstar has \"hidden\" everything",
+      "summary": "Insider Tex2 dismissed a December 20 datamine claiming crossplay and Gold Bars in GTA 6 Online, saying the references come from Xbox's GDK and Rockstar kept online content hidden.",
+      "source": "Dexerto",
+      "category": "Leak",
+      "url": "https://www.dexerto.com/gta/gta-6-online-leak-debunked-as-insider-reveals-rockstar-has-hidden-everything-3438377/",
+      "publishedAt": 1797848804049,
+      "firstSeen": 1797866804049
+    },
     {
       "id": "n01sm8g5uyhm",
       "title": "GTA 6 DLC Map Expansion Narrowed Down to 3 Locations, Fans Think",
@@ -71,42 +101,12 @@
       "url": "https://kotaku.com/gta-6s-rubber-banding-problem-has-ruined-racing-for-me-2001010852",
       "publishedAt": 1797667960874,
       "firstSeen": 1797754360874
-    },
-    {
-      "id": "n0sh1xndh5s8",
-      "title": "Where to Find Dark Souls 2 and The Last of Us Easter Eggs in GTA 6",
-      "summary": "A guide to the Game Horde shop in Port Gellhorn, where shelf items parody Dark Souls 2 and The Last of Us.",
-      "source": "Game Rant",
-      "category": "Community",
-      "url": "https://gamerant.com/gta-6-dark-souls-2-last-of-us-easter-eggs-locations-where-find",
-      "publishedAt": 1797658960439,
-      "firstSeen": 1797831760439
-    },
-    {
-      "id": "n1jyvl899gwk",
-      "title": "GTA 6 Players Find New Infinite Money Glitch That Uses Ladders",
-      "summary": "A player on X showed that a stash bag's value can be duplicated by dropping and picking up the bag next to a ladder and then climbing it.",
-      "source": "Game Rant",
-      "category": "Community",
-      "url": "https://gamerant.com/gta-6-infinite-money-glitch-ladders/",
-      "publishedAt": 1797641971337,
-      "firstSeen": 1797728371337
-    },
-    {
-      "id": "n0v62c99lhgt",
-      "title": "New GTA 6 Updates Have Already Slowed Down",
-      "summary": "No GTA 6 patch has shipped since December 8, and the next one may not land until Dec. 21 or later, with the holidays adding uncertainty.",
-      "source": "Game Rant",
-      "category": "Patch",
-      "url": "https://gamerant.com/new-gta-6-updates-slowing-down/",
-      "publishedAt": 1797633796591,
-      "firstSeen": 1797637396591
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 115908,
-    "outputTokens": 1168,
+    "inputTokens": 165059,
+    "outputTokens": 1334,
     "searches": 4
   },
   "added": 3
