@@ -1,7 +1,27 @@
 {
   "version": 1,
-  "fetchedAt": 1797809730616,
+  "fetchedAt": 1797831760439,
   "items": [
+    {
+      "id": "n01sm8g5uyhm",
+      "title": "GTA 6 DLC Map Expansion Narrowed Down to 3 Locations, Fans Think",
+      "summary": "Fans point to cut-content evidence for Key West (Abismo Key), Cape Enos and Sundown Beach as likely future DLC map areas.",
+      "source": "Game Rant",
+      "category": "Community",
+      "url": "https://gamerant.com/gta-6-dlc-map-expansion-locations/",
+      "publishedAt": 1797817360439,
+      "firstSeen": 1797831760439
+    },
+    {
+      "id": "n0t98rf881mk",
+      "title": "New GTA 6 Online Details Leaked",
+      "summary": "A Reddit leak attributed to Roro, said to come from Xbox Series X/S game files used in unofficial PC ports, claims GTA 6 Online will have PS5/Xbox crossplay, 12 co-op missions, wagers, Shark Cards, Gold Bars, an anti-cheat and a GTA+-style subscription.",
+      "source": "Game Rant",
+      "category": "Leak",
+      "url": "https://gamerant.com/gta-6-online-leaks-crossplay-game-modes",
+      "publishedAt": 1797817360439,
+      "firstSeen": 1797831760439
+    },
     {
       "id": "n02pkcyfbyu5",
       "title": "GTA 6 Subtly Teased One Of Its Big Plot Points More Than A Year Before Launch",
@@ -53,6 +73,16 @@
       "firstSeen": 1797754360874
     },
     {
+      "id": "n0sh1xndh5s8",
+      "title": "Where to Find Dark Souls 2 and The Last of Us Easter Eggs in GTA 6",
+      "summary": "A guide to the Game Horde shop in Port Gellhorn, where shelf items parody Dark Souls 2 and The Last of Us.",
+      "source": "Game Rant",
+      "category": "Community",
+      "url": "https://gamerant.com/gta-6-dark-souls-2-last-of-us-easter-eggs-locations-where-find",
+      "publishedAt": 1797658960439,
+      "firstSeen": 1797831760439
+    },
+    {
       "id": "n1jyvl899gwk",
       "title": "GTA 6 Players Find New Infinite Money Glitch That Uses Ladders",
       "summary": "A player on X showed that a stash bag's value can be duplicated by dropping and picking up the bag next to a ladder and then climbing it.",
@@ -71,43 +101,13 @@
       "url": "https://gamerant.com/new-gta-6-updates-slowing-down/",
       "publishedAt": 1797633796591,
       "firstSeen": 1797637396591
-    },
-    {
-      "id": "n0zn2kpxi2mm",
-      "title": "GTA 6 speedrunner becomes first to beat the game in under 24 hours",
-      "summary": "Speedrunner EBen finished the game on PS5 in 21 hours 38 minutes without skipping missions, which took more than three hours off the previous record.",
-      "source": "Dexerto",
-      "category": "Community",
-      "url": "https://www.dexerto.com/gaming/gta-6-speedrunner-becomes-first-to-beat-the-game-in-under-24-hours-3438206/",
-      "publishedAt": 1797628831027,
-      "firstSeen": 1797715231027
-    },
-    {
-      "id": "n1vny636wotw",
-      "title": "GTA 6's Unofficial PC Ports Already Have Mods Adding Home Ownership, Star Wars Vehicles, And More",
-      "summary": "Fan-made PC ports built from a leaked Xbox build now run at up to 60 FPS and have mods for buying homes, adopting pets, web-swinging and even multiplayer, while Take-Two issues DMCA takedowns.",
-      "source": "Kotaku",
-      "category": "Community",
-      "url": "https://kotaku.com/gta-6s-unofficial-pc-ports-already-have-mods-adding-home-ownership-star-wars-vehicles-and-more-2001010775",
-      "publishedAt": 1797621123421,
-      "firstSeen": 1797682323421
-    },
-    {
-      "id": "n1tgtclh64wd",
-      "title": "GTA 6 Players Are Getting Very Serious About Their Mafia Role-Playing",
-      "summary": "Players on Reddit and social media are sharing Godfather-style mob role-play routines, protection-fee runs and other self-made careers in Vice City.",
-      "source": "GameSpot",
-      "category": "Community",
-      "url": "https://www.gamespot.com/articles/gta-6-players-are-getting-very-serious-about-their-mafia-role-playing/",
-      "publishedAt": 1797614108325,
-      "firstSeen": 1797657308325
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 105961,
-    "outputTokens": 567,
+    "inputTokens": 115908,
+    "outputTokens": 1168,
     "searches": 4
   },
-  "added": 1
+  "added": 3
 }
