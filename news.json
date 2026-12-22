@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": 1797894113550,
+  "fetchedAt": 1797921914009,
   "items": [
     {
       "id": "n2eb9oujtei2",
@@ -43,6 +43,26 @@
       "firstSeen": 1797866804049
     },
     {
+      "id": "n0jkhz20wtmf",
+      "title": "GTA 6 Pokes Fun At Fans With Self-Aware NPC Conspiracy",
+      "summary": "A fan shared a garage belonging to an NPC who has worked out they're living in a simulation, with corkboards and notes that seem to joke about common fan complaints such as the lack of children and duplicate NPCs.",
+      "source": "TheGamer",
+      "category": "Community",
+      "url": "https://thegamer.com/gta-6-grand-theft-auto-easter-egg-npc",
+      "publishedAt": 1797835514009,
+      "firstSeen": 1797921914009
+    },
+    {
+      "id": "n10kacbkc2gc",
+      "title": "GTA 6 Actor Addresses Potential 'Ernesto and Raymond' DLC",
+      "summary": "Ed Trucco, the actor who plays Ernesto, said in a new interview that he recorded his lines in 2021 and had forgotten the role until the game launched, and he also answered a question about a possible DLC built around the character.",
+      "source": "Insider Gaming",
+      "category": "Community",
+      "url": "https://insider-gaming.com/gta-6-dlc-ernesto-raymond-interview-actor",
+      "publishedAt": 1797835514009,
+      "firstSeen": 1797921914009
+    },
+    {
       "id": "n01sm8g5uyhm",
       "title": "GTA 6 DLC Map Expansion Narrowed Down to 3 Locations, Fans Think",
       "summary": "Fans point to cut-content evidence for Key West (Abismo Key), Cape Enos and Sundown Beach as likely future DLC map areas.",
@@ -81,33 +101,13 @@
       "url": "https://thegamer.com/gta-6-easter-egg-cal-hidden-folder-dirt-on-brian",
       "publishedAt": 1797713971337,
       "firstSeen": 1797728371337
-    },
-    {
-      "id": "n0kqqlpz0w9r",
-      "title": "Newly Discovered GTA 6 Glitch Lets You Keep And Customize The Tank",
-      "summary": "A viral clip shows players using an SUV and a pile of tires to register a tank as an ordinary vehicle and customize it. This looks like the same exploit as the Insider Gaming story already in the feed, so it may need removing as a duplicate.",
-      "source": "Kotaku",
-      "category": "Community",
-      "url": "https://kotaku.com/gta-6-glitch-keep-customize-tank",
-      "publishedAt": 1797693631027,
-      "firstSeen": 1797715231027
-    },
-    {
-      "id": "n02z9e4emr4g",
-      "title": "Epic Games boss responds to backlash over AI comments and calls GTA 6 a \"masterpiece\"",
-      "summary": "Epic COO Daniel Vogel said on X on Dec 17 that he meant no disrespect to Rockstar's developers, but he still thinks AI will speed up the development of open-world games like GTA 6.",
-      "source": "Dexerto",
-      "category": "Community",
-      "url": "https://dexerto.com/gaming/epic-games-boss-responds-to-backlash-over-ai-comments-and-calls-gta-6-a-masterpiece-3438330",
-      "publishedAt": 1797690902057,
-      "firstSeen": 1797777302057
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 81716,
-    "outputTokens": 822,
-    "searches": 3
+    "inputTokens": 58371,
+    "outputTokens": 548,
+    "searches": 2
   },
-  "added": 1
+  "added": 2
 }
