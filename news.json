@@ -1,7 +1,17 @@
 {
   "version": 1,
-  "fetchedAt": 1797954843199,
+  "fetchedAt": 1797974937344,
   "items": [
+    {
+      "id": "n07u1msm89j5",
+      "title": "GTA 6 Leak Reveals Over 500 Cut Songs From Game",
+      "summary": "A GTAForums datamine of the game's internal TrackID listings suggests more than 500 songs may have been cut during development, though the figure is a rough estimate that Rockstar hasn't confirmed.",
+      "source": "ComicBook.com",
+      "category": "Leak",
+      "url": "https://comicbook.com/gaming/news/gta-6-leak-reveals-over-500-cut-songs-from-game/",
+      "publishedAt": 1797953337344,
+      "firstSeen": 1797974937344
+    },
     {
       "id": "n09c9w7fsuui",
       "title": "Are Fortnite & GTA 6 Down Right Now? Why the Xbox Outage Is Leaving Over 100 Games Unplayable",
@@ -31,6 +41,16 @@
       "url": "https://www.dexerto.com/gta/baby-tomas-is-now-playable-in-gta-6-and-its-completely-ridiculous-3438531/",
       "publishedAt": 1797864404049,
       "firstSeen": 1797866804049
+    },
+    {
+      "id": "n0ra5pyqyh6u",
+      "title": "GTA 6 Has Given A \"Spark To The Whole Industry\" Of What's Possible, BioShock Creator Says",
+      "summary": "BioShock creator Ken Levine told IGN that GTA 6 is the game that truly feels next-gen and has energized the industry.",
+      "source": "GameSpot",
+      "category": "Community",
+      "url": "https://www.gamespot.com/articles/gta-6-has-given-a-spark-to-the-whole-industry-of-whats-possible-bioshock-creator-says/",
+      "publishedAt": 1797863337344,
+      "firstSeen": 1797974937344
     },
     {
       "id": "n2dcgr6j794b",
@@ -81,33 +101,13 @@
       "url": "https://gamerant.com/gta-6-dlc-map-expansion-locations/",
       "publishedAt": 1797817360439,
       "firstSeen": 1797831760439
-    },
-    {
-      "id": "n0t98rf881mk",
-      "title": "New GTA 6 Online Details Leaked",
-      "summary": "A Reddit leak attributed to Roro, said to come from Xbox Series X/S game files used in unofficial PC ports, claims GTA 6 Online will have PS5/Xbox crossplay, 12 co-op missions, wagers, Shark Cards, Gold Bars, an anti-cheat and a GTA+-style subscription.",
-      "source": "Game Rant",
-      "category": "Leak",
-      "url": "https://gamerant.com/gta-6-online-leaks-crossplay-game-modes",
-      "publishedAt": 1797817360439,
-      "firstSeen": 1797831760439
-    },
-    {
-      "id": "n02pkcyfbyu5",
-      "title": "GTA 6 Subtly Teased One Of Its Big Plot Points More Than A Year Before Launch",
-      "summary": "Fans noticed that the Trailer 2 artwork shows Lucia holding the briefcase from Chapter 1's final mission, and that a pre-launch screenshot showed her necklace name.",
-      "source": "TheGamer",
-      "category": "Community",
-      "url": "https://thegamer.com/gta-6-trailer-2-artwork-briefcase-tease-big-plot-point-lucia-necklace",
-      "publishedAt": 1797788130616,
-      "firstSeen": 1797809730616
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 57329,
-    "outputTokens": 547,
-    "searches": 2
+    "inputTokens": 94646,
+    "outputTokens": 914,
+    "searches": 4
   },
-  "added": 1
+  "added": 2
 }
