@@ -1,7 +1,17 @@
 {
   "version": 1,
-  "fetchedAt": 1797921914009,
+  "fetchedAt": 1797954843199,
   "items": [
+    {
+      "id": "n09c9w7fsuui",
+      "title": "Are Fortnite & GTA 6 Down Right Now? Why the Xbox Outage Is Leaving Over 100 Games Unplayable",
+      "summary": "A December 22 Xbox sign-in outage locked players out of over 100 games, including GTA 6, even though GTA 6 is a single-player game.",
+      "source": "ComicBook.com",
+      "category": "Update",
+      "url": "https://comicbook.com/gaming/news/are-fortnite-gta-6-down-right-now-why-the-xbox-outage-is-leaving-over-100-games-unplayable",
+      "publishedAt": 1797936843199,
+      "firstSeen": 1797954843199
+    },
     {
       "id": "n2eb9oujtei2",
       "title": "GTA 6 Exploit Gets Max Jason and Lucia Relationship in Minutes",
@@ -91,23 +101,13 @@
       "url": "https://thegamer.com/gta-6-trailer-2-artwork-briefcase-tease-big-plot-point-lucia-necklace",
       "publishedAt": 1797788130616,
       "firstSeen": 1797809730616
-    },
-    {
-      "id": "n22478g08knh",
-      "title": "Eagle-Eyed GTA 6 Fan Spots Secret Cal Folder",
-      "summary": "A fan zoomed in with binoculars on Cal's laptop and found a folder of dirt on Brian that Cal is keeping \"just in case\".",
-      "source": "TheGamer",
-      "category": "Community",
-      "url": "https://thegamer.com/gta-6-easter-egg-cal-hidden-folder-dirt-on-brian",
-      "publishedAt": 1797713971337,
-      "firstSeen": 1797728371337
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 58371,
-    "outputTokens": 548,
+    "inputTokens": 57329,
+    "outputTokens": 547,
     "searches": 2
   },
-  "added": 2
+  "added": 1
 }
