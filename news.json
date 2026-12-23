@@ -1,7 +1,27 @@
 {
   "version": 1,
-  "fetchedAt": 1798025401292,
+  "fetchedAt": 1798052418443,
   "items": [
+    {
+      "id": "n1fzr69ioajf",
+      "title": "Gun-wielding gamer arrested for stealing man's Xbox and Air Jordans while playing GTA 6",
+      "summary": "A Pennsylvania man was arrested after allegedly pulling a gun on the person he was playing GTA 6 with and taking his Xbox and three pairs of sneakers.",
+      "source": "Dexerto",
+      "category": "Community",
+      "url": "https://www.dexerto.com/gta/gun-wielding-gamer-arrested-for-stealing-mans-xbox-and-air-jordans-while-playing-gta-6-3439058/",
+      "publishedAt": 1798041618443,
+      "firstSeen": 1798052418443
+    },
+    {
+      "id": "n29gp3econab",
+      "title": "'GTA 6' Actor Gets Death Threats Over How His Character Treated Lucia",
+      "summary": "Mike Forbs, who plays Boobie, says he has received death threats and hate mail from fans over how his character treats Lucia.",
+      "source": "Forbes",
+      "category": "Community",
+      "url": "https://www.forbes.com/sites/paultassi/2026/12/23/gta-6-actor-gets-death-threats-over-how-his-character-treated-lucia/",
+      "publishedAt": 1798041618443,
+      "firstSeen": 1798052418443
+    },
     {
       "id": "n0qm2bcjtr4f",
       "title": "GTA 6 actor addresses potential story DLC amid fan theories",
@@ -21,6 +41,26 @@
       "url": "https://dotesports.com/gta/news/gta-6-christmas-easter-egg-house-update-holiday",
       "publishedAt": 1798003801292,
       "firstSeen": 1798025401292
+    },
+    {
+      "id": "n1fy3f9v4pj7",
+      "title": "GTA 6 Online leak debunked as insider reveals Rockstar has \"hidden\" everything",
+      "summary": "Insider Tex2 dismissed a Reddit datamine claiming crossplay and Gold Bars for GTA 6 Online, saying the references come from Xbox's GDK and Rockstar has hidden its online files.",
+      "source": "Dexerto",
+      "category": "Leak",
+      "url": "https://www.dexerto.com/gta/gta-6-online-leak-debunked-as-insider-reveals-rockstar-has-hidden-everything-3438377/",
+      "publishedAt": 1797966018443,
+      "firstSeen": 1798052418443
+    },
+    {
+      "id": "n1ijwceveklh",
+      "title": "How to find the GTA 6 Satan encounter",
+      "summary": "A guide to the hidden Port Gellhorn Hell House encounter, which has Chapter 2 and time-of-night requirements and rewards a shotgun variant, tattoos and a band shirt.",
+      "source": "GamesRadar",
+      "category": "Update",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-satan-encounter-boss-fight/",
+      "publishedAt": 1797966018443,
+      "firstSeen": 1798052418443
     },
     {
       "id": "n1hrkob3u3ld",
@@ -61,53 +101,13 @@
       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-peewees-billboards/",
       "publishedAt": 1797939001292,
       "firstSeen": 1798025401292
-    },
-    {
-      "id": "n09c9w7fsuui",
-      "title": "Are Fortnite & GTA 6 Down Right Now? Why the Xbox Outage Is Leaving Over 100 Games Unplayable",
-      "summary": "A December 22 Xbox sign-in outage locked players out of over 100 games, including GTA 6, even though GTA 6 is a single-player game.",
-      "source": "ComicBook.com",
-      "category": "Update",
-      "url": "https://comicbook.com/gaming/news/are-fortnite-gta-6-down-right-now-why-the-xbox-outage-is-leaving-over-100-games-unplayable",
-      "publishedAt": 1797936843199,
-      "firstSeen": 1797954843199
-    },
-    {
-      "id": "n2eb9oujtei2",
-      "title": "GTA 6 Exploit Gets Max Jason and Lucia Relationship in Minutes",
-      "summary": "Players found a repeatable trick at the Quick Buck store in La Perle that maxes out Jason and Lucia's relationship status in minutes.",
-      "source": "Game Rant",
-      "category": "Community",
-      "url": "https://gamerant.com/gta-6-max-relationship-exploit",
-      "publishedAt": 1797883313550,
-      "firstSeen": 1797894113550
-    },
-    {
-      "id": "n1gzny0mo51z",
-      "title": "Baby Tomas is now playable in GTA 6 and it's completely ridiculous",
-      "summary": "A viral mod video, with over 6.4 million views, lets players control Jason and Lucia's son Tomas with a full arsenal, carjacking and robbing banks alongside his parents.",
-      "source": "Dexerto",
-      "category": "Community",
-      "url": "https://www.dexerto.com/gta/baby-tomas-is-now-playable-in-gta-6-and-its-completely-ridiculous-3438531/",
-      "publishedAt": 1797864404049,
-      "firstSeen": 1797866804049
-    },
-    {
-      "id": "n0ra5pyqyh6u",
-      "title": "GTA 6 Has Given A \"Spark To The Whole Industry\" Of What's Possible, BioShock Creator Says",
-      "summary": "BioShock creator Ken Levine told IGN that GTA 6 is the game that truly feels next-gen and has energized the industry.",
-      "source": "GameSpot",
-      "category": "Community",
-      "url": "https://www.gamespot.com/articles/gta-6-has-given-a-spark-to-the-whole-industry-of-whats-possible-bioshock-creator-says/",
-      "publishedAt": 1797863337344,
-      "firstSeen": 1797974937344
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 85154,
-    "outputTokens": 831,
+    "inputTokens": 83052,
+    "outputTokens": 1395,
     "searches": 3
   },
-  "added": 3
+  "added": 4
 }
