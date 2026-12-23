@@ -1,7 +1,17 @@
 {
   "version": 1,
-  "fetchedAt": 1797974937344,
+  "fetchedAt": 1797992592120,
   "items": [
+    {
+      "id": "n1hrkob3u3ld",
+      "title": "Replaying GTA 4 Made Rockstar's Boss Scrap GTA 6's Original Post-Game Plan",
+      "summary": "Rockstar North co-studio head Rob Nelson told VGC that replaying GTA 4 changed the plan for GTA 6's ending, so the game sends players back to a point before the final mission instead of offering a traditional post-game.",
+      "source": "Forbes",
+      "category": "Update",
+      "url": "https://www.forbes.com/sites/brianmazique/2026/12/22/replaying-gta-4-made-rockstars-boss-scrap-gta-6s-original-post-game-plan/",
+      "publishedAt": 1797956592120,
+      "firstSeen": 1797992592120
+    },
     {
       "id": "n07u1msm89j5",
       "title": "GTA 6 Leak Reveals Over 500 Cut Songs From Game",
@@ -11,6 +21,16 @@
       "url": "https://comicbook.com/gaming/news/gta-6-leak-reveals-over-500-cut-songs-from-game/",
       "publishedAt": 1797953337344,
       "firstSeen": 1797974937344
+    },
+    {
+      "id": "n0r4qytp8qks",
+      "title": "Grand Theft Auto 6 is Playable on the Last Device You'd Expect",
+      "summary": "A modder known as MORPHH got GTA 6 running on the 160x80 screen of a Clear Blue pregnancy test, while the game still has no PC release date.",
+      "source": "Game Rant",
+      "category": "Community",
+      "url": "https://gamerant.com/grand-theft-auto-6-pregnancy-test",
+      "publishedAt": 1797949392120,
+      "firstSeen": 1797992592120
     },
     {
       "id": "n09c9w7fsuui",
@@ -81,33 +101,13 @@
       "url": "https://thegamer.com/gta-6-grand-theft-auto-easter-egg-npc",
       "publishedAt": 1797835514009,
       "firstSeen": 1797921914009
-    },
-    {
-      "id": "n10kacbkc2gc",
-      "title": "GTA 6 Actor Addresses Potential 'Ernesto and Raymond' DLC",
-      "summary": "Ed Trucco, the actor who plays Ernesto, said in a new interview that he recorded his lines in 2021 and had forgotten the role until the game launched, and he also answered a question about a possible DLC built around the character.",
-      "source": "Insider Gaming",
-      "category": "Community",
-      "url": "https://insider-gaming.com/gta-6-dlc-ernesto-raymond-interview-actor",
-      "publishedAt": 1797835514009,
-      "firstSeen": 1797921914009
-    },
-    {
-      "id": "n01sm8g5uyhm",
-      "title": "GTA 6 DLC Map Expansion Narrowed Down to 3 Locations, Fans Think",
-      "summary": "Fans point to cut-content evidence for Key West (Abismo Key), Cape Enos and Sundown Beach as likely future DLC map areas.",
-      "source": "Game Rant",
-      "category": "Community",
-      "url": "https://gamerant.com/gta-6-dlc-map-expansion-locations/",
-      "publishedAt": 1797817360439,
-      "firstSeen": 1797831760439
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 94646,
-    "outputTokens": 914,
-    "searches": 4
+    "inputTokens": 54919,
+    "outputTokens": 547,
+    "searches": 2
   },
   "added": 2
 }
