@@ -1,7 +1,17 @@
 {
   "version": 1,
-  "fetchedAt": 1798132619200,
+  "fetchedAt": 1798153034568,
   "items": [
+    {
+      "id": "n09n8z1eiqnn",
+      "title": "GTA 6 Leak Reveals Hundreds of Cut Vehicles",
+      "summary": "A datamine found files for hundreds of vehicles, many of them not in the game, which may point to future DLC or GTA 6 Online content.",
+      "source": "Game Rant",
+      "category": "Leak",
+      "url": "https://gamerant.com/gta-6-leak-reveals-hundreds-cut-vehicles/",
+      "publishedAt": 1798135034568,
+      "firstSeen": 1798153034568
+    },
     {
       "id": "n200e0mhb7xu",
       "title": "There may be no snow in Leonida this year, but you can still celebrate Christmas in GTA 6",
@@ -91,23 +101,13 @@
       "url": "https://comicbook.com/gaming/news/gta-6-manni-perez-stars-travis-scott-grand-theft-auto-inspired-music-video-game/",
       "publishedAt": 1798016033562,
       "firstSeen": 1798102433562
-    },
-    {
-      "id": "n0qm2bcjtr4f",
-      "title": "GTA 6 actor addresses potential story DLC amid fan theories",
-      "summary": "Ed Trucco, who plays Ernesto, says he would love to revisit Ernesto and Raymond's story in a DLC but doesn't know if a spin-off is planned.",
-      "source": "Dexerto",
-      "category": "Community",
-      "url": "https://www.dexerto.com/gta/gta-6-actor-adresses-potential-story-dlc-amid-fan-theories-3438743/",
-      "publishedAt": 1798007401292,
-      "firstSeen": 1798025401292
     }
   ],
-  "model": "claude-opus-4-8",
+  "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 90674,
-    "outputTokens": 1076,
+    "inputTokens": 116570,
+    "outputTokens": 1122,
     "searches": 4
   },
-  "added": 2
+  "added": 1
 }
