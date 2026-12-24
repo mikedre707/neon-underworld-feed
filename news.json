@@ -1,7 +1,17 @@
 {
   "version": 1,
-  "fetchedAt": 1798102433562,
+  "fetchedAt": 1798132619200,
   "items": [
+    {
+      "id": "n200e0mhb7xu",
+      "title": "There may be no snow in Leonida this year, but you can still celebrate Christmas in GTA 6",
+      "summary": "GamesRadar details the holiday easter eggs hidden around Leonida, including the Holiday House, a festive poodle, a Christmas speedboat, and the Candy Fish caught with a special candy cane lure.",
+      "source": "GamesRadar",
+      "category": "Community",
+      "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-christmas",
+      "publishedAt": 1798114619200,
+      "firstSeen": 1798132619200
+    },
     {
       "id": "n0yf3mwoaiku",
       "title": "GTA 6's Flashing Vice City Signs Hide a Secret Message",
@@ -11,6 +21,16 @@
       "url": "https://gamerant.com/gta-6-secrets-easter-eggs-consume-signs/",
       "publishedAt": 1798046611275,
       "firstSeen": 1798071811275
+    },
+    {
+      "id": "n0ckn1s2de8p",
+      "title": "GTA Online Christmas Update is Out Now",
+      "summary": "GTA Online's second Christmas content rotation is live through December 29 with festive modes, snow in Los Santos, and free holiday weapons in the Gun Van.",
+      "source": "Game Rant",
+      "category": "Update",
+      "url": "https://gamerant.com/gta-online-christmas-update-december-2026/",
+      "publishedAt": 1798046219200,
+      "firstSeen": 1798132619200
     },
     {
       "id": "n1fzr69ioajf",
@@ -81,33 +101,13 @@
       "url": "https://www.dexerto.com/gta/gta-6-actor-adresses-potential-story-dlc-amid-fan-theories-3438743/",
       "publishedAt": 1798007401292,
       "firstSeen": 1798025401292
-    },
-    {
-      "id": "n0nq0buikpnf",
-      "title": "Fans are convinced GTA 6 has a Christmas surprise planned",
-      "summary": "Players expect a holiday Easter egg in Leonida, citing the earlier Thanksgiving radio ad, the year-round Christmas House and snow found in the game files.",
-      "source": "Dot Esports",
-      "category": "Community",
-      "url": "https://dotesports.com/gta/news/gta-6-christmas-easter-egg-house-update-holiday",
-      "publishedAt": 1798003801292,
-      "firstSeen": 1798025401292
-    },
-    {
-      "id": "n0ra5pyqyh6u",
-      "title": "GTA 6 Has Given A \"Spark To The Whole Industry\" Of What's Possible, BioShock Creator Says",
-      "summary": "Ken Levine told IGN that GTA 6 is the first game that feels truly next-gen this console generation.",
-      "source": "GameSpot",
-      "category": "Community",
-      "url": "https://www.gamespot.com/articles/gta-6-has-given-a-spark-to-the-whole-industry-of-whats-possible-bioshock-creator-says/",
-      "publishedAt": 1797985411275,
-      "firstSeen": 1798071811275
     }
   ],
-  "model": "claude-sonnet-5-5",
+  "model": "claude-opus-4-8",
   "usage": {
-    "inputTokens": 122941,
-    "outputTokens": 955,
+    "inputTokens": 90674,
+    "outputTokens": 1076,
     "searches": 4
   },
-  "added": 3
+  "added": 2
 }
