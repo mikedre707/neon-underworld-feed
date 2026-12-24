@@ -1,7 +1,17 @@
 {
   "version": 1,
-  "fetchedAt": 1798052418443,
+  "fetchedAt": 1798071811275,
   "items": [
+    {
+      "id": "n0yf3mwoaiku",
+      "title": "GTA 6's Flashing Vice City Signs Hide a Secret Message",
+      "summary": "Players found that the flickering letters on seven neon signs near Panos Plaza at night spell out \"CONSUME\", which looks like a nod to a classic 1980s sci-fi film.",
+      "source": "Game Rant",
+      "category": "Community",
+      "url": "https://gamerant.com/gta-6-secrets-easter-eggs-consume-signs/",
+      "publishedAt": 1798046611275,
+      "firstSeen": 1798071811275
+    },
     {
       "id": "n1fzr69ioajf",
       "title": "Gun-wielding gamer arrested for stealing man's Xbox and Air Jordans while playing GTA 6",
@@ -23,6 +33,16 @@
       "firstSeen": 1798052418443
     },
     {
+      "id": "n14nlg44n2hl",
+      "title": "GTA 6 is \"a once in a generation title,\" says Fable creator Peter Molyneux: \"I am blown away\"",
+      "summary": "Peter Molyneux praised GTA 6 for how its systems work together and for how fully realised its world is, adding to the stream of reactions from other game developers.",
+      "source": "GamesRadar",
+      "category": "Community",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-is-a-once-in-a-generation-title-says-fable-creator-peter-molyneux-i-am-blown-away/",
+      "publishedAt": 1798028611275,
+      "firstSeen": 1798071811275
+    },
+    {
       "id": "n0qm2bcjtr4f",
       "title": "GTA 6 actor addresses potential story DLC amid fan theories",
       "summary": "Ed Trucco, who plays Ernesto, says he would love to revisit Ernesto and Raymond's story in a DLC but doesn't know if a spin-off is planned.",
@@ -41,6 +61,16 @@
       "url": "https://dotesports.com/gta/news/gta-6-christmas-easter-egg-house-update-holiday",
       "publishedAt": 1798003801292,
       "firstSeen": 1798025401292
+    },
+    {
+      "id": "n0ra5pyqyh6u",
+      "title": "GTA 6 Has Given A \"Spark To The Whole Industry\" Of What's Possible, BioShock Creator Says",
+      "summary": "Ken Levine told IGN that GTA 6 is the first game that feels truly next-gen this console generation.",
+      "source": "GameSpot",
+      "category": "Community",
+      "url": "https://www.gamespot.com/articles/gta-6-has-given-a-spark-to-the-whole-industry-of-whats-possible-bioshock-creator-says/",
+      "publishedAt": 1797985411275,
+      "firstSeen": 1798071811275
     },
     {
       "id": "n1fy3f9v4pj7",
@@ -71,43 +101,13 @@
       "url": "https://www.forbes.com/sites/brianmazique/2026/12/22/replaying-gta-4-made-rockstars-boss-scrap-gta-6s-original-post-game-plan/",
       "publishedAt": 1797956592120,
       "firstSeen": 1797992592120
-    },
-    {
-      "id": "n07u1msm89j5",
-      "title": "GTA 6 Leak Reveals Over 500 Cut Songs From Game",
-      "summary": "A GTAForums datamine of the game's internal TrackID listings suggests more than 500 songs may have been cut during development, though the figure is a rough estimate that Rockstar hasn't confirmed.",
-      "source": "ComicBook.com",
-      "category": "Leak",
-      "url": "https://comicbook.com/gaming/news/gta-6-leak-reveals-over-500-cut-songs-from-game/",
-      "publishedAt": 1797953337344,
-      "firstSeen": 1797974937344
-    },
-    {
-      "id": "n0r4qytp8qks",
-      "title": "Grand Theft Auto 6 is Playable on the Last Device You'd Expect",
-      "summary": "A modder known as MORPHH got GTA 6 running on the 160x80 screen of a Clear Blue pregnancy test, while the game still has no PC release date.",
-      "source": "Game Rant",
-      "category": "Community",
-      "url": "https://gamerant.com/grand-theft-auto-6-pregnancy-test",
-      "publishedAt": 1797949392120,
-      "firstSeen": 1797992592120
-    },
-    {
-      "id": "n283uyyaakub",
-      "title": "Where to find the Peewees Billboards in GTA 6 to get a unique outfit and free food",
-      "summary": "A guide to the four Peewees billboards and the Belville prize, a Mr Enigma cap and t-shirt that gets you free food at any Peewees.",
-      "source": "GamesRadar",
-      "category": "Community",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-peewees-billboards/",
-      "publishedAt": 1797939001292,
-      "firstSeen": 1798025401292
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 83052,
-    "outputTokens": 1395,
-    "searches": 3
+    "inputTokens": 96145,
+    "outputTokens": 1147,
+    "searches": 4
   },
-  "added": 4
+  "added": 3
 }
