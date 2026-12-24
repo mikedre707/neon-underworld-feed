@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": 1798071811275,
+  "fetchedAt": 1798102433562,
   "items": [
     {
       "id": "n0yf3mwoaiku",
@@ -43,6 +43,36 @@
       "firstSeen": 1798071811275
     },
     {
+      "id": "n07u1msm89j5",
+      "title": "GTA 6 Leak Reveals Over 500 Cut Songs From Game",
+      "summary": "A datamine by GTAForums user MGgames100 suggests more than 500 radio tracks may have been cut during development, though the figure is a rough estimate and Rockstar hasn't commented.",
+      "source": "ComicBook.com",
+      "category": "Leak",
+      "url": "https://comicbook.com/gaming/news/gta-6-leak-reveals-over-500-cut-songs-from-game/",
+      "publishedAt": 1798016033562,
+      "firstSeen": 1798102433562
+    },
+    {
+      "id": "n08ajgca3j6d",
+      "title": "Pennsylvania Man Arrested Over Armed Robbery During GTA 6 Session",
+      "summary": "A 22-year-old is accused of pulling a gun on the person he was playing GTA 6 with and stealing an Xbox and three pairs of Air Jordans.",
+      "source": "Game Rant",
+      "category": "Community",
+      "url": "https://gamerant.com/pennsylvania-man-arrested-armed-robbery-gta-6-session/",
+      "publishedAt": 1798016033562,
+      "firstSeen": 1798102433562
+    },
+    {
+      "id": "n2afmar30fb4",
+      "title": "GTA 6's Manni Perez Stars as Live-Action Lucia in Travis Scott Music Video For the Game",
+      "summary": "Fresh off her Game Awards win, Manni L. Perez reprises Lucia in a live-action video for Travis Scott's \"Burn This Sh*t Down\", a track that is on the GTA 6 soundtrack.",
+      "source": "ComicBook.com",
+      "category": "Community",
+      "url": "https://comicbook.com/gaming/news/gta-6-manni-perez-stars-travis-scott-grand-theft-auto-inspired-music-video-game/",
+      "publishedAt": 1798016033562,
+      "firstSeen": 1798102433562
+    },
+    {
       "id": "n0qm2bcjtr4f",
       "title": "GTA 6 actor addresses potential story DLC amid fan theories",
       "summary": "Ed Trucco, who plays Ernesto, says he would love to revisit Ernesto and Raymond's story in a DLC but doesn't know if a spin-off is planned.",
@@ -71,42 +101,12 @@
       "url": "https://www.gamespot.com/articles/gta-6-has-given-a-spark-to-the-whole-industry-of-whats-possible-bioshock-creator-says/",
       "publishedAt": 1797985411275,
       "firstSeen": 1798071811275
-    },
-    {
-      "id": "n1fy3f9v4pj7",
-      "title": "GTA 6 Online leak debunked as insider reveals Rockstar has \"hidden\" everything",
-      "summary": "Insider Tex2 dismissed a Reddit datamine claiming crossplay and Gold Bars for GTA 6 Online, saying the references come from Xbox's GDK and Rockstar has hidden its online files.",
-      "source": "Dexerto",
-      "category": "Leak",
-      "url": "https://www.dexerto.com/gta/gta-6-online-leak-debunked-as-insider-reveals-rockstar-has-hidden-everything-3438377/",
-      "publishedAt": 1797966018443,
-      "firstSeen": 1798052418443
-    },
-    {
-      "id": "n1ijwceveklh",
-      "title": "How to find the GTA 6 Satan encounter",
-      "summary": "A guide to the hidden Port Gellhorn Hell House encounter, which has Chapter 2 and time-of-night requirements and rewards a shotgun variant, tattoos and a band shirt.",
-      "source": "GamesRadar",
-      "category": "Update",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-satan-encounter-boss-fight/",
-      "publishedAt": 1797966018443,
-      "firstSeen": 1798052418443
-    },
-    {
-      "id": "n1hrkob3u3ld",
-      "title": "Replaying GTA 4 Made Rockstar's Boss Scrap GTA 6's Original Post-Game Plan",
-      "summary": "Rockstar North co-studio head Rob Nelson told VGC that replaying GTA 4 changed the plan for GTA 6's ending, so the game sends players back to a point before the final mission instead of offering a traditional post-game.",
-      "source": "Forbes",
-      "category": "Update",
-      "url": "https://www.forbes.com/sites/brianmazique/2026/12/22/replaying-gta-4-made-rockstars-boss-scrap-gta-6s-original-post-game-plan/",
-      "publishedAt": 1797956592120,
-      "firstSeen": 1797992592120
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 96145,
-    "outputTokens": 1147,
+    "inputTokens": 122941,
+    "outputTokens": 955,
     "searches": 4
   },
   "added": 3
