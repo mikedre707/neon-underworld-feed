@@ -1,7 +1,17 @@
 {
   "version": 1,
-  "fetchedAt": 1798153034568,
+  "fetchedAt": 1798178577330,
   "items": [
+    {
+      "id": "n1eifz60tuve",
+      "title": "GTA 6 Snow Update Now Feels Unlikely, So a Modder Did It Themselves",
+      "summary": "With no official Rockstar Christmas snow update, a modder released a snow and weather overhaul that works only on unofficial PC versions of GTA 6 and uses snow already built into the game's weather system.",
+      "source": "Game Rant",
+      "category": "Community",
+      "url": "https://gamerant.com/gta-6-snow-update-mod/",
+      "publishedAt": 1798135377330,
+      "firstSeen": 1798178577330
+    },
     {
       "id": "n09n8z1eiqnn",
       "title": "GTA 6 Leak Reveals Hundreds of Cut Vehicles",
@@ -91,23 +101,13 @@
       "url": "https://gamerant.com/pennsylvania-man-arrested-armed-robbery-gta-6-session/",
       "publishedAt": 1798016033562,
       "firstSeen": 1798102433562
-    },
-    {
-      "id": "n2afmar30fb4",
-      "title": "GTA 6's Manni Perez Stars as Live-Action Lucia in Travis Scott Music Video For the Game",
-      "summary": "Fresh off her Game Awards win, Manni L. Perez reprises Lucia in a live-action video for Travis Scott's \"Burn This Sh*t Down\", a track that is on the GTA 6 soundtrack.",
-      "source": "ComicBook.com",
-      "category": "Community",
-      "url": "https://comicbook.com/gaming/news/gta-6-manni-perez-stars-travis-scott-grand-theft-auto-inspired-music-video-game/",
-      "publishedAt": 1798016033562,
-      "firstSeen": 1798102433562
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 116570,
-    "outputTokens": 1122,
-    "searches": 4
+    "inputTokens": 78579,
+    "outputTokens": 653,
+    "searches": 3
   },
   "added": 1
 }
