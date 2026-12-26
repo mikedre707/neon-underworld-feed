@@ -1,7 +1,17 @@
 {
   "version": 1,
-  "fetchedAt": 1798311167682,
+  "fetchedAt": 1798328469659,
   "items": [
+    {
+      "id": "n02vkhxu3rry",
+      "title": "Grand Theft Auto 6 Mod Adds GTA 5's Los Santos to the Game",
+      "summary": "A new mod brings the GTA 5 map of Los Santos into GTA 6, so players can return to it a little over a month after leaving it for Leonida.",
+      "source": "Game Rant",
+      "category": "Community",
+      "url": "https://gamerant.com/gta-6-mod-los-santos/",
+      "publishedAt": 1798321269659,
+      "firstSeen": 1798328469659
+    },
     {
       "id": "n256xpbpio12",
       "title": "YouTuber plays GTA 6 on a pregnancy test before PC release",
@@ -31,6 +41,16 @@
       "url": "https://gamerant.com/gta-6-online-rp-trademark/",
       "publishedAt": 1798296767682,
       "firstSeen": 1798311167682
+    },
+    {
+      "id": "n0zg5lpvqp9q",
+      "title": "GTA 6 Mod Adds Real-Time Path Tracing",
+      "summary": "A modder added real-time path tracing to an unofficial PC port of GTA 6, with an F2 split-screen toggle to compare it against Rockstar's original lighting.",
+      "source": "Game Rant",
+      "category": "Community",
+      "url": "https://gamerant.com/gta-6-mod-real-time-path-tracing/",
+      "publishedAt": 1798296069659,
+      "firstSeen": 1798328469659
     },
     {
       "id": "n0s704geny6a",
@@ -81,33 +101,13 @@
       "url": "https://gamerant.com/gta-6-snow-update-mod/",
       "publishedAt": 1798135377330,
       "firstSeen": 1798178577330
-    },
-    {
-      "id": "n09n8z1eiqnn",
-      "title": "GTA 6 Leak Reveals Hundreds of Cut Vehicles",
-      "summary": "A datamine found files for hundreds of vehicles, many of them not in the game, which may point to future DLC or GTA 6 Online content.",
-      "source": "Game Rant",
-      "category": "Leak",
-      "url": "https://gamerant.com/gta-6-leak-reveals-hundreds-cut-vehicles/",
-      "publishedAt": 1798135034568,
-      "firstSeen": 1798153034568
-    },
-    {
-      "id": "n0z8294zkevk",
-      "title": "GTA 6 Cut Mission Feature Restored by Modder, But Fans Aren't Happy",
-      "summary": "A modder named Speclizer restored the cut mission replay \"Story Recap\" feature and showed it in a short clip, and fans are urging Rockstar to add it officially.",
-      "source": "Game Rant",
-      "category": "Community",
-      "url": "https://gamerant.com/gta-6-mission-replay-restored/",
-      "publishedAt": 1798120173476,
-      "firstSeen": 1798206573476
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 36601,
-    "outputTokens": 888,
+    "inputTokens": 48557,
+    "outputTokens": 660,
     "searches": 2
   },
-  "added": 3
+  "added": 2
 }
