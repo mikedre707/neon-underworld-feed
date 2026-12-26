@@ -1,7 +1,37 @@
 {
   "version": 1,
-  "fetchedAt": 1798290419653,
+  "fetchedAt": 1798311167682,
   "items": [
+    {
+      "id": "n256xpbpio12",
+      "title": "YouTuber plays GTA 6 on a pregnancy test before PC release",
+      "summary": "A YouTuber modded a digital pregnancy test with a 160x80 display and ran GTA 6 on it at over 12 FPS using an Xbox controller.",
+      "source": "Dexerto",
+      "category": "Community",
+      "url": "https://www.dexerto.com/gta/youtuber-plays-gta-6-on-a-pregnancy-test-before-pc-release-3439379/",
+      "publishedAt": 1798307567682,
+      "firstSeen": 1798311167682
+    },
+    {
+      "id": "n0ph8kevygt5",
+      "title": "GTA 6 patch finally adds vignette setting but it's hidden from players",
+      "summary": "Insider Tex2 says a recent patch added a hidden 'Reduce Vignetting' option that Rockstar can switch on server-side.",
+      "source": "Dexerto",
+      "category": "Patch",
+      "url": "https://www.dexerto.com/gta/gta-6-patch-add-long-requested-vignette-setting-but-its-hidden-from-players-3439303/",
+      "publishedAt": 1798300367682,
+      "firstSeen": 1798311167682
+    },
+    {
+      "id": "n11a81v683g6",
+      "title": "GTA 6 Online RP Gets Encouraging Update",
+      "summary": "Take-Two filed a 'SixM' trademark on December 23 that points to a Cfx.re-style roleplay platform for GTA 6 Online.",
+      "source": "Game Rant",
+      "category": "Update",
+      "url": "https://gamerant.com/gta-6-online-rp-trademark/",
+      "publishedAt": 1798296767682,
+      "firstSeen": 1798311167682
+    },
     {
       "id": "n0s704geny6a",
       "title": "GTA 6's Overlooked Design Detail Is a Must-Know for Completionists",
@@ -71,43 +101,13 @@
       "url": "https://gamerant.com/gta-6-mission-replay-restored/",
       "publishedAt": 1798120173476,
       "firstSeen": 1798206573476
-    },
-    {
-      "id": "n1a0sb59yqps",
-      "title": "Lucia Actor Manni Perez Kicks Ass While Bringing Her GTA 6 Character To Life In New Travis Scott Video",
-      "summary": "Travis Scott released the official music video for the GTA 6 track \"Burn This Shit Down\" on Dec 23, starring Lucia actor Manni L. Perez as a live-action Lucia.",
-      "source": "Kotaku",
-      "category": "Community",
-      "url": "https://kotaku.com/lucia-actor-manni-perez-kicks-ass-while-bringing-her-gta-6-character-to-life-in-new-travis-scott-video-2001013035",
-      "publishedAt": 1798120173476,
-      "firstSeen": 1798206573476
-    },
-    {
-      "id": "n200e0mhb7xu",
-      "title": "There may be no snow in Leonida this year, but you can still celebrate Christmas in GTA 6",
-      "summary": "GamesRadar details the holiday easter eggs hidden around Leonida, including the Holiday House, a festive poodle, a Christmas speedboat, and the Candy Fish caught with a special candy cane lure.",
-      "source": "GamesRadar",
-      "category": "Community",
-      "url": "https://gamesradar.com/games/grand-theft-auto/gta-6-christmas",
-      "publishedAt": 1798114619200,
-      "firstSeen": 1798132619200
-    },
-    {
-      "id": "n0yf3mwoaiku",
-      "title": "GTA 6's Flashing Vice City Signs Hide a Secret Message",
-      "summary": "Players found that the flickering letters on seven neon signs near Panos Plaza at night spell out \"CONSUME\", which looks like a nod to a classic 1980s sci-fi film.",
-      "source": "Game Rant",
-      "category": "Community",
-      "url": "https://gamerant.com/gta-6-secrets-easter-eggs-consume-signs/",
-      "publishedAt": 1798046611275,
-      "firstSeen": 1798071811275
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 80793,
-    "outputTokens": 723,
-    "searches": 3
+    "inputTokens": 36601,
+    "outputTokens": 888,
+    "searches": 2
   },
-  "added": 2
+  "added": 3
 }
