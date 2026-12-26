@@ -1,7 +1,27 @@
 {
   "version": 1,
-  "fetchedAt": 1798264509279,
+  "fetchedAt": 1798290419653,
   "items": [
+    {
+      "id": "n0s704geny6a",
+      "title": "GTA 6's Overlooked Design Detail Is a Must-Know for Completionists",
+      "summary": "Revisiting earlier mission locations unlocks hidden secrets, such as stashed cash, Lucia's pistol in a vent and a one-of-a-kind Vitello at Dante Fresh's mansion.",
+      "source": "Game Rant",
+      "category": "Community",
+      "url": "https://gamerant.com/gta-6-revisit-mission-locations-secret-tip/",
+      "publishedAt": 1798204019653,
+      "firstSeen": 1798290419653
+    },
+    {
+      "id": "n19lmcp5uefg",
+      "title": "Players Are Checking GTA 6's Secret Christmas House Today (Here's Where to Find It)",
+      "summary": "Game Rant visited the Key Lento Christmas House on Christmas Day and found no changes or hidden holiday secrets from Rockstar yet.",
+      "source": "Game Rant",
+      "category": "Community",
+      "url": "https://gamerant.com/gta-6-christmas-house-location-rudolph-boat-poodle/",
+      "publishedAt": 1798204019653,
+      "firstSeen": 1798290419653
+    },
     {
       "id": "n0aaj6wyor3p",
       "title": "Just Got GTA 6 for Christmas? Here's Everything You Need to Do in Chapter 1",
@@ -81,33 +101,13 @@
       "url": "https://gamerant.com/gta-6-secrets-easter-eggs-consume-signs/",
       "publishedAt": 1798046611275,
       "firstSeen": 1798071811275
-    },
-    {
-      "id": "n0ckn1s2de8p",
-      "title": "GTA Online Christmas Update is Out Now",
-      "summary": "GTA Online's second Christmas content rotation is live through December 29 with festive modes, snow in Los Santos, and free holiday weapons in the Gun Van.",
-      "source": "Game Rant",
-      "category": "Update",
-      "url": "https://gamerant.com/gta-online-christmas-update-december-2026/",
-      "publishedAt": 1798046219200,
-      "firstSeen": 1798132619200
-    },
-    {
-      "id": "n1fzr69ioajf",
-      "title": "Gun-wielding gamer arrested for stealing man's Xbox and Air Jordans while playing GTA 6",
-      "summary": "A Pennsylvania man was arrested after allegedly pulling a gun on the person he was playing GTA 6 with and taking his Xbox and three pairs of sneakers.",
-      "source": "Dexerto",
-      "category": "Community",
-      "url": "https://www.dexerto.com/gta/gun-wielding-gamer-arrested-for-stealing-mans-xbox-and-air-jordans-while-playing-gta-6-3439058/",
-      "publishedAt": 1798041618443,
-      "firstSeen": 1798052418443
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 117185,
-    "outputTokens": 681,
-    "searches": 4
+    "inputTokens": 80793,
+    "outputTokens": 723,
+    "searches": 3
   },
-  "added": 1
+  "added": 2
 }
