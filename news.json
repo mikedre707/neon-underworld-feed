@@ -1,7 +1,17 @@
 {
   "version": 1,
-  "fetchedAt": 1798243207783,
+  "fetchedAt": 1798264509279,
   "items": [
+    {
+      "id": "n0aaj6wyor3p",
+      "title": "Just Got GTA 6 for Christmas? Here's Everything You Need to Do in Chapter 1",
+      "summary": "A beginner's guide listing the Chapter 1 missions and collectibles to finish before the Tourist Trap mission, which marks the point of no return.",
+      "source": "ComicBook.com",
+      "category": "Community",
+      "url": "https://comicbook.com/gaming/feature/just-got-gta-6-for-christmas-heres-everything-you-need-to-do-in-chapter-1/",
+      "publishedAt": 1798188909279,
+      "firstSeen": 1798264509279
+    },
     {
       "id": "n0qz88z905hd",
       "title": "GTA 6's Best Unofficial PC Port Quietly Ends Development",
@@ -91,22 +101,12 @@
       "url": "https://www.dexerto.com/gta/gun-wielding-gamer-arrested-for-stealing-mans-xbox-and-air-jordans-while-playing-gta-6-3439058/",
       "publishedAt": 1798041618443,
       "firstSeen": 1798052418443
-    },
-    {
-      "id": "n29gp3econab",
-      "title": "'GTA 6' Actor Gets Death Threats Over How His Character Treated Lucia",
-      "summary": "Mike Forbs, who plays Boobie, says he has received death threats and hate mail from fans over how his character treats Lucia.",
-      "source": "Forbes",
-      "category": "Community",
-      "url": "https://www.forbes.com/sites/paultassi/2026/12/23/gta-6-actor-gets-death-threats-over-how-his-character-treated-lucia/",
-      "publishedAt": 1798041618443,
-      "firstSeen": 1798052418443
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 115726,
-    "outputTokens": 520,
+    "inputTokens": 117185,
+    "outputTokens": 681,
     "searches": 4
   },
   "added": 1
