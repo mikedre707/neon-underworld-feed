@@ -1,7 +1,17 @@
 {
   "version": 1,
-  "fetchedAt": 1798228262106,
+  "fetchedAt": 1798243207783,
   "items": [
+    {
+      "id": "n0qz88z905hd",
+      "title": "GTA 6's Best Unofficial PC Port Quietly Ends Development",
+      "summary": "The developer of the Vodka unofficial GTA 6 PC port said they will no longer develop, maintain or distribute it after the 0.9.2 release, and gave no reason.",
+      "source": "Game Rant",
+      "category": "Community",
+      "url": "https://gamerant.com/gta-6-unofficial-pc-port-vodka-development-stopped/",
+      "publishedAt": 1798156807783,
+      "firstSeen": 1798243207783
+    },
     {
       "id": "n1eifz60tuve",
       "title": "GTA 6 Snow Update Now Feels Unlikely, So a Modder Did It Themselves",
@@ -91,23 +101,13 @@
       "url": "https://www.forbes.com/sites/paultassi/2026/12/23/gta-6-actor-gets-death-threats-over-how-his-character-treated-lucia/",
       "publishedAt": 1798041618443,
       "firstSeen": 1798052418443
-    },
-    {
-      "id": "n14nlg44n2hl",
-      "title": "GTA 6 is \"a once in a generation title,\" says Fable creator Peter Molyneux: \"I am blown away\"",
-      "summary": "Peter Molyneux praised GTA 6 for how its systems work together and for how fully realised its world is, adding to the stream of reactions from other game developers.",
-      "source": "GamesRadar",
-      "category": "Community",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-is-a-once-in-a-generation-title-says-fable-creator-peter-molyneux-i-am-blown-away/",
-      "publishedAt": 1798028611275,
-      "firstSeen": 1798071811275
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 91663,
-    "outputTokens": 1059,
+    "inputTokens": 115726,
+    "outputTokens": 520,
     "searches": 4
   },
-  "added": 0
+  "added": 1
 }
