@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": 1798377631430,
+  "fetchedAt": 1798397576529,
   "items": [
     {
       "id": "n0iurmwqqanh",
@@ -105,9 +105,9 @@
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 91334,
-    "outputTokens": 646,
-    "searches": 3
+    "inputTokens": 51709,
+    "outputTokens": 513,
+    "searches": 2
   },
   "added": 0
 }
