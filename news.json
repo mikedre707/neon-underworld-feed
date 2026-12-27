@@ -1,7 +1,17 @@
 {
   "version": 1,
-  "fetchedAt": 1798328469659,
+  "fetchedAt": 1798350477085,
   "items": [
+    {
+      "id": "n0iurmwqqanh",
+      "title": "The Group Representing 38,000 ER Doctors Told Rockstar 'This Is Not A Game' And Wants Violence Out Of 'GTA 6' Hospitals",
+      "summary": "The American College of Emergency Physicians sent Rockstar a letter on December 15 asking it to remove hospital violence missions and make hospitals protected spaces, and Rockstar hadn't responded publicly as of December 26.",
+      "source": "Forbes",
+      "category": "Update",
+      "url": "https://www.forbes.com/sites/brianmazique/2026/12/26/the-group-representing-38000-er-doctors-told-rockstar-this-is-not-a-game-and-wants-violence-out-of-gta-6-hospitals/",
+      "publishedAt": 1798346877085,
+      "firstSeen": 1798350477085
+    },
     {
       "id": "n02vkhxu3rry",
       "title": "Grand Theft Auto 6 Mod Adds GTA 5's Los Santos to the Game",
@@ -83,31 +93,21 @@
       "firstSeen": 1798264509279
     },
     {
-      "id": "n0qz88z905hd",
-      "title": "GTA 6's Best Unofficial PC Port Quietly Ends Development",
-      "summary": "The developer of the Vodka unofficial GTA 6 PC port said they will no longer develop, maintain or distribute it after the 0.9.2 release, and gave no reason.",
+      "id": "n09n8z1eiqnn",
+      "title": "GTA 6 Leak Reveals Hundreds of Cut Vehicles",
+      "summary": "A datamine found files for hundreds of vehicles that aren't in the game, which could point to future DLC or GTA 6 Online content.",
       "source": "Game Rant",
-      "category": "Community",
-      "url": "https://gamerant.com/gta-6-unofficial-pc-port-vodka-development-stopped/",
-      "publishedAt": 1798156807783,
-      "firstSeen": 1798243207783
-    },
-    {
-      "id": "n1eifz60tuve",
-      "title": "GTA 6 Snow Update Now Feels Unlikely, So a Modder Did It Themselves",
-      "summary": "With no official Rockstar Christmas snow update, a modder released a snow and weather overhaul that works only on unofficial PC versions of GTA 6 and uses snow already built into the game's weather system.",
-      "source": "Game Rant",
-      "category": "Community",
-      "url": "https://gamerant.com/gta-6-snow-update-mod/",
-      "publishedAt": 1798135377330,
-      "firstSeen": 1798178577330
+      "category": "Leak",
+      "url": "https://gamerant.com/gta-6-leak-reveals-hundreds-cut-vehicles/",
+      "publishedAt": 1798177677085,
+      "firstSeen": 1798350477085
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 48557,
-    "outputTokens": 660,
-    "searches": 2
+    "inputTokens": 88242,
+    "outputTokens": 983,
+    "searches": 3
   },
   "added": 2
 }
