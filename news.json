@@ -1,7 +1,17 @@
 {
   "version": 1,
-  "fetchedAt": 1798397576529,
+  "fetchedAt": 1798415797597,
   "items": [
+    {
+      "id": "n18b70wf5ndm",
+      "title": "Rockstar Explains What's Still Missing From GTA 6's \"Massive\" Final Safehouse",
+      "summary": "Rockstar North co-studio head Rob Nelson told VGC that the final penthouse, with its supercar garage and helipad, is meant to contrast with what Jason and Lucia still lack: their freedom and their son Tommy.",
+      "source": "ComicBook.com",
+      "category": "Update",
+      "url": "https://comicbook.com/gaming/news/rockstar-explains-whats-still-missing-from-gta-6s-massive-final-safehouse/",
+      "publishedAt": 1798404997597,
+      "firstSeen": 1798415797597
+    },
     {
       "id": "n0iurmwqqanh",
       "title": "The Group Representing 38,000 ER Doctors Told Rockstar 'This Is Not A Game' And Wants Violence Out Of 'GTA 6' Hospitals",
@@ -91,23 +101,13 @@
       "url": "https://comicbook.com/gaming/feature/just-got-gta-6-for-christmas-heres-everything-you-need-to-do-in-chapter-1/",
       "publishedAt": 1798188909279,
       "firstSeen": 1798264509279
-    },
-    {
-      "id": "n09n8z1eiqnn",
-      "title": "GTA 6 Leak Reveals Hundreds of Cut Vehicles",
-      "summary": "A datamine found files for hundreds of vehicles that aren't in the game, which could point to future DLC or GTA 6 Online content.",
-      "source": "Game Rant",
-      "category": "Leak",
-      "url": "https://gamerant.com/gta-6-leak-reveals-hundreds-cut-vehicles/",
-      "publishedAt": 1798177677085,
-      "firstSeen": 1798350477085
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 51709,
-    "outputTokens": 513,
+    "inputTokens": 56018,
+    "outputTokens": 567,
     "searches": 2
   },
-  "added": 0
+  "added": 1
 }
