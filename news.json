@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": 1798415797597,
+  "fetchedAt": 1798439967031,
   "items": [
     {
       "id": "n18b70wf5ndm",
@@ -11,6 +11,16 @@
       "url": "https://comicbook.com/gaming/news/rockstar-explains-whats-still-missing-from-gta-6s-massive-final-safehouse/",
       "publishedAt": 1798404997597,
       "firstSeen": 1798415797597
+    },
+    {
+      "id": "n25gv0t5of7w",
+      "title": "How To Get GTA 6's Most Disturbing Side Quest: By Invitation Only",
+      "summary": "A ComicBook.com guide explains how to trigger the secret \"By Invitation Only\" quest in Capri, which involves a deadly run-in with corrupt cops.",
+      "source": "ComicBook.com",
+      "category": "Community",
+      "url": "https://comicbook.com/gaming/feature/how-to-get-gta-6s-most-disturbing-side-quest-by-invitation-only/",
+      "publishedAt": 1798353567031,
+      "firstSeen": 1798439967031
     },
     {
       "id": "n0iurmwqqanh",
@@ -91,23 +101,13 @@
       "url": "https://gamerant.com/gta-6-christmas-house-location-rudolph-boat-poodle/",
       "publishedAt": 1798204019653,
       "firstSeen": 1798290419653
-    },
-    {
-      "id": "n0aaj6wyor3p",
-      "title": "Just Got GTA 6 for Christmas? Here's Everything You Need to Do in Chapter 1",
-      "summary": "A beginner's guide listing the Chapter 1 missions and collectibles to finish before the Tourist Trap mission, which marks the point of no return.",
-      "source": "ComicBook.com",
-      "category": "Community",
-      "url": "https://comicbook.com/gaming/feature/just-got-gta-6-for-christmas-heres-everything-you-need-to-do-in-chapter-1/",
-      "publishedAt": 1798188909279,
-      "firstSeen": 1798264509279
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 56018,
-    "outputTokens": 567,
-    "searches": 2
+    "inputTokens": 82063,
+    "outputTokens": 611,
+    "searches": 3
   },
   "added": 1
 }
