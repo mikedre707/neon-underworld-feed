@@ -1,7 +1,27 @@
 {
   "version": 1,
-  "fetchedAt": 1798439967031,
+  "fetchedAt": 1798484575940,
   "items": [
+    {
+      "id": "n0hs9ik5tj3l",
+      "title": "GTA 6 players think Airbnb feature was scrapped after finding clues",
+      "summary": "Players found a CribCrash parody of Airbnb around Leonida and theorize Rockstar cut a feature that let Jason and Lucia rent places to sleep, though nothing confirms it.",
+      "source": "Dexerto",
+      "category": "Community",
+      "url": "https://www.dexerto.com/gta/gta-6-players-think-airbnb-feature-was-scrapped-after-finding-clues-3439606/",
+      "publishedAt": 1798470175940,
+      "firstSeen": 1798484575940
+    },
+    {
+      "id": "n1y8v95txg8o",
+      "title": "GTA 6 Money Glitch Is The Fastest Yet & Earns $10 Million in 5 Minutes With Yasmani",
+      "summary": "A newly shown exploit using a stash bag and ladder at Yasmani's shop reportedly earns about $10 million in under five minutes without sacrificing the original bag.",
+      "source": "ComicBook.com",
+      "category": "Community",
+      "url": "https://comicbook.com/gaming/feature/gta-6-money-glitch-is-the-fastest-yet-earns-10-million-in-5-minutes-with-yasmani/",
+      "publishedAt": 1798441375940,
+      "firstSeen": 1798484575940
+    },
     {
       "id": "n18b70wf5ndm",
       "title": "Rockstar Explains What's Still Missing From GTA 6's \"Massive\" Final Safehouse",
@@ -81,33 +101,13 @@
       "url": "https://gamerant.com/gta-6-mod-real-time-path-tracing/",
       "publishedAt": 1798296069659,
       "firstSeen": 1798328469659
-    },
-    {
-      "id": "n0s704geny6a",
-      "title": "GTA 6's Overlooked Design Detail Is a Must-Know for Completionists",
-      "summary": "Revisiting earlier mission locations unlocks hidden secrets, such as stashed cash, Lucia's pistol in a vent and a one-of-a-kind Vitello at Dante Fresh's mansion.",
-      "source": "Game Rant",
-      "category": "Community",
-      "url": "https://gamerant.com/gta-6-revisit-mission-locations-secret-tip/",
-      "publishedAt": 1798204019653,
-      "firstSeen": 1798290419653
-    },
-    {
-      "id": "n19lmcp5uefg",
-      "title": "Players Are Checking GTA 6's Secret Christmas House Today (Here's Where to Find It)",
-      "summary": "Game Rant visited the Key Lento Christmas House on Christmas Day and found no changes or hidden holiday secrets from Rockstar yet.",
-      "source": "Game Rant",
-      "category": "Community",
-      "url": "https://gamerant.com/gta-6-christmas-house-location-rudolph-boat-poodle/",
-      "publishedAt": 1798204019653,
-      "firstSeen": 1798290419653
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 82063,
-    "outputTokens": 611,
+    "inputTokens": 83172,
+    "outputTokens": 882,
     "searches": 3
   },
-  "added": 1
+  "added": 2
 }
