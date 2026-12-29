@@ -1,7 +1,17 @@
 {
   "version": 1,
-  "fetchedAt": 1798484575940,
+  "fetchedAt": 1798513108442,
   "items": [
+    {
+      "id": "n20y2b5rz02g",
+      "title": "Rockstar Games Sued By Actor Over Use of His Alleged Likeness in GTA 6",
+      "summary": "Actor George Anthony Richardson is suing Rockstar for breach of contract and unjust enrichment, claiming the character \"Boobie\" Ike uses his likeness without fair compensation.",
+      "source": "ComicBook.com",
+      "category": "Community",
+      "url": "https://comicbook.com/gaming/news/rockstar-games-sued-by-actor-over-use-of-his-alleged-likeness-in-gta-6/",
+      "publishedAt": 1798487908442,
+      "firstSeen": 1798513108442
+    },
     {
       "id": "n0hs9ik5tj3l",
       "title": "GTA 6 players think Airbnb feature was scrapped after finding clues",
@@ -91,23 +101,13 @@
       "url": "https://gamerant.com/gta-6-online-rp-trademark/",
       "publishedAt": 1798296767682,
       "firstSeen": 1798311167682
-    },
-    {
-      "id": "n0zg5lpvqp9q",
-      "title": "GTA 6 Mod Adds Real-Time Path Tracing",
-      "summary": "A modder added real-time path tracing to an unofficial PC port of GTA 6, with an F2 split-screen toggle to compare it against Rockstar's original lighting.",
-      "source": "Game Rant",
-      "category": "Community",
-      "url": "https://gamerant.com/gta-6-mod-real-time-path-tracing/",
-      "publishedAt": 1798296069659,
-      "firstSeen": 1798328469659
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 83172,
-    "outputTokens": 882,
-    "searches": 3
+    "inputTokens": 51947,
+    "outputTokens": 544,
+    "searches": 2
   },
-  "added": 2
+  "added": 1
 }
