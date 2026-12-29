@@ -1,7 +1,17 @@
 {
   "version": 1,
-  "fetchedAt": 1798547742600,
+  "fetchedAt": 1798578834937,
   "items": [
+    {
+      "id": "n29aaen1yqth",
+      "title": "GTA 6 update leak reveals players can finally adjust vignette filters",
+      "summary": "Dataminers found a hidden \"Reduce Vignetting\" option that removes the vignette on foot and reduces it in fast driving, plus a dev-menu toggle for the yellow filter, but Rockstar hasn't given a release date.",
+      "source": "Dot Esports",
+      "category": "Leak",
+      "url": "https://dotesports.com/gta/news/gta-6-update-leak-datamine-vignette-filter-settings",
+      "publishedAt": 1798557234937,
+      "firstSeen": 1798578834937
+    },
     {
       "id": "n20y2b5rz02g",
       "title": "Rockstar Games Sued By Actor Over Use of His Alleged Likeness in GTA 6",
@@ -43,6 +53,16 @@
       "firstSeen": 1798484575940
     },
     {
+      "id": "n1epudu8gkpz",
+      "title": "Why GTA 6 is the ultimate argument against AI, according to devs: \"Can only be made by humans\"",
+      "summary": "Game developers discuss the long-term impact of GTA 6 on the games industry and why they think it couldn't have been made with AI.",
+      "source": "GamesRadar",
+      "category": "Community",
+      "url": "https://www.gamesradar.com/gta-6/",
+      "publishedAt": 1798406034937,
+      "firstSeen": 1798578834937
+    },
+    {
       "id": "n18b70wf5ndm",
       "title": "Rockstar Explains What's Still Missing From GTA 6's \"Massive\" Final Safehouse",
       "summary": "Rockstar North co-studio head Rob Nelson told VGC that the final penthouse, with its supercar garage and helipad, is meant to contrast with what Jason and Lucia still lack: their freedom and their son Tommy.",
@@ -81,33 +101,13 @@
       "url": "https://www.forbes.com/sites/brianmazique/2026/12/26/the-group-representing-38000-er-doctors-told-rockstar-this-is-not-a-game-and-wants-violence-out-of-gta-6-hospitals/",
       "publishedAt": 1798346877085,
       "firstSeen": 1798350477085
-    },
-    {
-      "id": "n02vkhxu3rry",
-      "title": "Grand Theft Auto 6 Mod Adds GTA 5's Los Santos to the Game",
-      "summary": "A new mod brings the GTA 5 map of Los Santos into GTA 6, so players can return to it a little over a month after leaving it for Leonida.",
-      "source": "Game Rant",
-      "category": "Community",
-      "url": "https://gamerant.com/gta-6-mod-los-santos/",
-      "publishedAt": 1798321269659,
-      "firstSeen": 1798328469659
-    },
-    {
-      "id": "n256xpbpio12",
-      "title": "YouTuber plays GTA 6 on a pregnancy test before PC release",
-      "summary": "A YouTuber modded a digital pregnancy test with a 160x80 display and ran GTA 6 on it at over 12 FPS using an Xbox controller.",
-      "source": "Dexerto",
-      "category": "Community",
-      "url": "https://www.dexerto.com/gta/youtuber-plays-gta-6-on-a-pregnancy-test-before-pc-release-3439379/",
-      "publishedAt": 1798307567682,
-      "firstSeen": 1798311167682
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 90053,
-    "outputTokens": 765,
-    "searches": 3
+    "inputTokens": 23326,
+    "outputTokens": 556,
+    "searches": 1
   },
   "added": 2
 }
