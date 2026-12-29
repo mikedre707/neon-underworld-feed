@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": 1798513108442,
+  "fetchedAt": 1798547742600,
   "items": [
     {
       "id": "n20y2b5rz02g",
@@ -23,6 +23,16 @@
       "firstSeen": 1798484575940
     },
     {
+      "id": "n1ex88fv519f",
+      "title": "GTA 6 Glitch Lets You Keep Playing If Jason or Lucia Dies",
+      "summary": "Players found that carefully timed character switching at the moment of lethal damage hides the Wasted screen, so the surviving protagonist can keep playing.",
+      "source": "Game Rant",
+      "category": "Community",
+      "url": "https://gamerant.com/gta-6-glitch-keep-playing-jason-lucia-dies",
+      "publishedAt": 1798461342600,
+      "firstSeen": 1798547742600
+    },
+    {
       "id": "n1y8v95txg8o",
       "title": "GTA 6 Money Glitch Is The Fastest Yet & Earns $10 Million in 5 Minutes With Yasmani",
       "summary": "A newly shown exploit using a stash bag and ladder at Yasmani's shop reportedly earns about $10 million in under five minutes without sacrificing the original bag.",
@@ -41,6 +51,16 @@
       "url": "https://comicbook.com/gaming/news/rockstar-explains-whats-still-missing-from-gta-6s-massive-final-safehouse/",
       "publishedAt": 1798404997597,
       "firstSeen": 1798415797597
+    },
+    {
+      "id": "n1clqcojnwsx",
+      "title": "The best secrets and hidden missions that GTA 6 doesn't tell you about",
+      "summary": "GamesRadar's updated guide rounds up hidden missions and Easter eggs, including a Capri police mission, a Silent Hill hotel nod and a Domestobot robot.",
+      "source": "GamesRadar",
+      "category": "Community",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-secrets/",
+      "publishedAt": 1798374942600,
+      "firstSeen": 1798547742600
     },
     {
       "id": "n25gv0t5of7w",
@@ -81,33 +101,13 @@
       "url": "https://www.dexerto.com/gta/youtuber-plays-gta-6-on-a-pregnancy-test-before-pc-release-3439379/",
       "publishedAt": 1798307567682,
       "firstSeen": 1798311167682
-    },
-    {
-      "id": "n0ph8kevygt5",
-      "title": "GTA 6 patch finally adds vignette setting but it's hidden from players",
-      "summary": "Insider Tex2 says a recent patch added a hidden 'Reduce Vignetting' option that Rockstar can switch on server-side.",
-      "source": "Dexerto",
-      "category": "Patch",
-      "url": "https://www.dexerto.com/gta/gta-6-patch-add-long-requested-vignette-setting-but-its-hidden-from-players-3439303/",
-      "publishedAt": 1798300367682,
-      "firstSeen": 1798311167682
-    },
-    {
-      "id": "n11a81v683g6",
-      "title": "GTA 6 Online RP Gets Encouraging Update",
-      "summary": "Take-Two filed a 'SixM' trademark on December 23 that points to a Cfx.re-style roleplay platform for GTA 6 Online.",
-      "source": "Game Rant",
-      "category": "Update",
-      "url": "https://gamerant.com/gta-6-online-rp-trademark/",
-      "publishedAt": 1798296767682,
-      "firstSeen": 1798311167682
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 51947,
-    "outputTokens": 544,
-    "searches": 2
+    "inputTokens": 90053,
+    "outputTokens": 765,
+    "searches": 3
   },
-  "added": 1
+  "added": 2
 }
