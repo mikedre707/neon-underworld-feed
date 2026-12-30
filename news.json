@@ -1,7 +1,17 @@
 {
   "version": 1,
-  "fetchedAt": 1798578834937,
+  "fetchedAt": 1798598541908,
   "items": [
+    {
+      "id": "n09aw1kx00gg",
+      "title": "GTA 6 players discover hidden scam call center & bot farm but can't get revenge",
+      "summary": "Players found an Ambrosia office with a bot farm and a 'Top Targets' wall that appears tied to Lucia's spam calls, but no mission lets you shut it down.",
+      "source": "Dexerto",
+      "category": "Community",
+      "url": "https://www.dexerto.com/gta/gta-6-players-discover-hidden-scam-call-center-bot-farm-but-cant-get-revenge-3440108/",
+      "publishedAt": 1798576941908,
+      "firstSeen": 1798598541908
+    },
     {
       "id": "n29aaen1yqth",
       "title": "GTA 6 update leak reveals players can finally adjust vignette filters",
@@ -11,6 +21,16 @@
       "url": "https://dotesports.com/gta/news/gta-6-update-leak-datamine-vignette-filter-settings",
       "publishedAt": 1798557234937,
       "firstSeen": 1798578834937
+    },
+    {
+      "id": "n1qgao1xqjbv",
+      "title": "Next GTA 6 Update Could Be The Most Important Yet",
+      "summary": "Dataminers also found an option to disable the yellow heat filter, but it exists only in the developer debug menu, unlike the hidden vignette toggle.",
+      "source": "Game Rant",
+      "category": "Leak",
+      "url": "https://gamerant.com/gta-6-update-vignette-yellow-filter-settings-options/",
+      "publishedAt": 1798512141908,
+      "firstSeen": 1798598541908
     },
     {
       "id": "n20y2b5rz02g",
@@ -81,33 +101,13 @@
       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-secrets/",
       "publishedAt": 1798374942600,
       "firstSeen": 1798547742600
-    },
-    {
-      "id": "n25gv0t5of7w",
-      "title": "How To Get GTA 6's Most Disturbing Side Quest: By Invitation Only",
-      "summary": "A ComicBook.com guide explains how to trigger the secret \"By Invitation Only\" quest in Capri, which involves a deadly run-in with corrupt cops.",
-      "source": "ComicBook.com",
-      "category": "Community",
-      "url": "https://comicbook.com/gaming/feature/how-to-get-gta-6s-most-disturbing-side-quest-by-invitation-only/",
-      "publishedAt": 1798353567031,
-      "firstSeen": 1798439967031
-    },
-    {
-      "id": "n0iurmwqqanh",
-      "title": "The Group Representing 38,000 ER Doctors Told Rockstar 'This Is Not A Game' And Wants Violence Out Of 'GTA 6' Hospitals",
-      "summary": "The American College of Emergency Physicians sent Rockstar a letter on December 15 asking it to remove hospital violence missions and make hospitals protected spaces, and Rockstar hadn't responded publicly as of December 26.",
-      "source": "Forbes",
-      "category": "Update",
-      "url": "https://www.forbes.com/sites/brianmazique/2026/12/26/the-group-representing-38000-er-doctors-told-rockstar-this-is-not-a-game-and-wants-violence-out-of-gta-6-hospitals/",
-      "publishedAt": 1798346877085,
-      "firstSeen": 1798350477085
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 23326,
-    "outputTokens": 556,
-    "searches": 1
+    "inputTokens": 58076,
+    "outputTokens": 804,
+    "searches": 2
   },
   "added": 2
 }
