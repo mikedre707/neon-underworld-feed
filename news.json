@@ -1,7 +1,17 @@
 {
   "version": 1,
-  "fetchedAt": 1798598541908,
+  "fetchedAt": 1798631653299,
   "items": [
+    {
+      "id": "n1gg1zmvftz8",
+      "title": "GTA 6 has secretly made relationship system even harder in new update",
+      "summary": "Dataminer Tex2 says a recent patch quietly nerfed relationship points from many activities and halved the decay timer from six in-game hours to three, without any mention in the patch notes.",
+      "source": "Dexerto",
+      "category": "Patch",
+      "url": "https://dexerto.com/gta/gta-6-has-secretly-made-relationship-system-even-harder-in-new-update-3440142",
+      "publishedAt": 1798624453299,
+      "firstSeen": 1798631653299
+    },
     {
       "id": "n09aw1kx00gg",
       "title": "GTA 6 players discover hidden scam call center & bot farm but can't get revenge",
@@ -63,6 +73,16 @@
       "firstSeen": 1798547742600
     },
     {
+      "id": "n20ymhpt3yrh",
+      "title": "GTA 6 actor says playing video games is \"the definition of wasted time\"",
+      "summary": "Michael Jai White, who plays Kordell Grant, said in a VladTV interview that he hasn't played any of GTA 6 despite about three years of work on it.",
+      "source": "Dexerto",
+      "category": "Community",
+      "url": "https://www.dexerto.com/gta/gta-6-actor-says-playing-video-games-is-the-definition-of-wasted-time-3439453/",
+      "publishedAt": 1798458853299,
+      "firstSeen": 1798631653299
+    },
+    {
       "id": "n1y8v95txg8o",
       "title": "GTA 6 Money Glitch Is The Fastest Yet & Earns $10 Million in 5 Minutes With Yasmani",
       "summary": "A newly shown exploit using a stash bag and ladder at Yasmani's shop reportedly earns about $10 million in under five minutes without sacrificing the original bag.",
@@ -81,33 +101,13 @@
       "url": "https://www.gamesradar.com/gta-6/",
       "publishedAt": 1798406034937,
       "firstSeen": 1798578834937
-    },
-    {
-      "id": "n18b70wf5ndm",
-      "title": "Rockstar Explains What's Still Missing From GTA 6's \"Massive\" Final Safehouse",
-      "summary": "Rockstar North co-studio head Rob Nelson told VGC that the final penthouse, with its supercar garage and helipad, is meant to contrast with what Jason and Lucia still lack: their freedom and their son Tommy.",
-      "source": "ComicBook.com",
-      "category": "Update",
-      "url": "https://comicbook.com/gaming/news/rockstar-explains-whats-still-missing-from-gta-6s-massive-final-safehouse/",
-      "publishedAt": 1798404997597,
-      "firstSeen": 1798415797597
-    },
-    {
-      "id": "n1clqcojnwsx",
-      "title": "The best secrets and hidden missions that GTA 6 doesn't tell you about",
-      "summary": "GamesRadar's updated guide rounds up hidden missions and Easter eggs, including a Capri police mission, a Silent Hill hotel nod and a Domestobot robot.",
-      "source": "GamesRadar",
-      "category": "Community",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-secrets/",
-      "publishedAt": 1798374942600,
-      "firstSeen": 1798547742600
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 58076,
-    "outputTokens": 804,
-    "searches": 2
+    "inputTokens": 112955,
+    "outputTokens": 819,
+    "searches": 4
   },
   "added": 2
 }
