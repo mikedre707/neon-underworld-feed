@@ -1,7 +1,27 @@
 {
   "version": 1,
-  "fetchedAt": 1798709295645,
+  "fetchedAt": 1798739693030,
   "items": [
+    {
+      "id": "n28h780jyhub",
+      "title": "Rafi Silver Ad-Libbed GTA 6's Most Important Karim Scene",
+      "summary": "The actor who plays Karim says he had input on the character's pivotal Chapter 4 moment, and that Rockstar kept an ad-libbed line of his.",
+      "source": "TheGamer",
+      "category": "Community",
+      "url": "https://thegamer.com/gta-6-rafi-silver-karim-actor-chapter-4-big-moment-ad-lib-rockstar",
+      "publishedAt": 1798736093030,
+      "firstSeen": 1798739693030
+    },
+    {
+      "id": "n2c2603nnef1",
+      "title": "GTA RP trademark for GTA 6 uncovered with \"expansion packs\" and more mentioned",
+      "summary": "Take-Two filed a \"SixM\" trademark in the US and UK covering multiplayer server hosting, modding tools, user-generated content and virtual goods, which points to GTA 6 Online RP plans.",
+      "source": "Dexerto",
+      "category": "Leak",
+      "url": "https://www.dexerto.com/gta/gta-rp-trademark-for-gta-6-uncovered-with-expansion-packs-and-more-mentioned-3440446/",
+      "publishedAt": 1798718093030,
+      "firstSeen": 1798739693030
+    },
     {
       "id": "n0jhfodavqi8",
       "title": "Real-World Company Responds After Appearing in GTA 6",
@@ -21,6 +41,16 @@
       "url": "https://www.gamesradar.com/games/grand-theft-auto/its-one-thing-to-spend-a-lot-of-money-its-another-thing-to-spend-it-this-well-gta-6-is-a-smart-game-that-assumes-its-players-are-smart-veteran-dev-says/",
       "publishedAt": 1798655295645,
       "firstSeen": 1798709295645
+    },
+    {
+      "id": "n2awtgw9te7q",
+      "title": "Hot Dog Infinite Money Glitch in GTA 6",
+      "summary": "A guide to a new stash bag duplication exploit at Emerald Springs that uses two hot dogs and still works after the December 8 update.",
+      "source": "Game Rant",
+      "category": "Community",
+      "url": "https://gamerant.com/gta-6-hot-dog-infinite-money-stash-bag-glitch/",
+      "publishedAt": 1798653293030,
+      "firstSeen": 1798739693030
     },
     {
       "id": "n0sxnqv32uof",
@@ -71,43 +101,13 @@
       "url": "https://www.dexerto.com/gta/gta-6-players-discover-hidden-scam-call-center-bot-farm-but-cant-get-revenge-3440108/",
       "publishedAt": 1798576941908,
       "firstSeen": 1798598541908
-    },
-    {
-      "id": "n1uz6nw9jfkq",
-      "title": "YouTuber Any Austin Responds To Criticism For Vibe-Coding App Used In GTA 6 Video",
-      "summary": "Any Austin faced fan backlash after saying an AI model wrote the code for the bus-route app in his GTA 6 transit video, and he says he is reassessing his use of AI tools.",
-      "source": "Kotaku",
-      "category": "Community",
-      "url": "https://kotaku.com/youtuber-any-austin-responds-to-criticism-for-vibe-coding-app-used-in-gta-6-video-2001014458",
-      "publishedAt": 1798563816514,
-      "firstSeen": 1798679016514
-    },
-    {
-      "id": "n29aaen1yqth",
-      "title": "GTA 6 update leak reveals players can finally adjust vignette filters",
-      "summary": "Dataminers found a hidden \"Reduce Vignetting\" option that removes the vignette on foot and reduces it in fast driving, plus a dev-menu toggle for the yellow filter, but Rockstar hasn't given a release date.",
-      "source": "Dot Esports",
-      "category": "Leak",
-      "url": "https://dotesports.com/gta/news/gta-6-update-leak-datamine-vignette-filter-settings",
-      "publishedAt": 1798557234937,
-      "firstSeen": 1798578834937
-    },
-    {
-      "id": "n1qgao1xqjbv",
-      "title": "Next GTA 6 Update Could Be The Most Important Yet",
-      "summary": "Dataminers also found an option to disable the yellow heat filter, but it exists only in the developer debug menu, unlike the hidden vignette toggle.",
-      "source": "Game Rant",
-      "category": "Leak",
-      "url": "https://gamerant.com/gta-6-update-vignette-yellow-filter-settings-options/",
-      "publishedAt": 1798512141908,
-      "firstSeen": 1798598541908
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 82085,
-    "outputTokens": 1209,
-    "searches": 3
+    "inputTokens": 115062,
+    "outputTokens": 1361,
+    "searches": 4
   },
-  "added": 2
+  "added": 3
 }
