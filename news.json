@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": 1798659254297,
+  "fetchedAt": 1798679016514,
   "items": [
     {
       "id": "n0sxnqv32uof",
@@ -13,6 +13,16 @@
       "firstSeen": 1798659254297
     },
     {
+      "id": "n1q9brtowys1",
+      "title": "Devs hope GTA 6 gives other games the confidence to be weird",
+      "summary": "Developers say GTA 6's success despite its friction-heavy systems and odd side missions could encourage other studios to take bigger creative risks.",
+      "source": "GamesRadar+",
+      "category": "Community",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/devs-hope-gta-6-gives-other-games-the-confidence-to-be-weird-you-dont-have-to-sand-off-the-weirdness-or-the-meanness-or-the-stupid-s-in-order-to-have-broad-appeal/",
+      "publishedAt": 1798646616514,
+      "firstSeen": 1798679016514
+    },
+    {
       "id": "n1gg1zmvftz8",
       "title": "GTA 6 has secretly made relationship system even harder in new update",
       "summary": "Dataminer Tex2 says a recent patch quietly nerfed relationship points from many activities and halved the decay timer from six in-game hours to three, without any mention in the patch notes.",
@@ -23,6 +33,16 @@
       "firstSeen": 1798631653299
     },
     {
+      "id": "n0nszjikoiq8",
+      "title": "GTA 6 Has Already Fallen Behind GTA 5 in a Big Way",
+      "summary": "GTA 6 is trailing GTA 5 in Twitch viewership because roleplay streamers have no GTA 6 RP mode yet, though Take-Two's recent SixM trademark filing hints one is coming.",
+      "source": "GameRant",
+      "category": "Community",
+      "url": "https://gamerant.com/gta-6-gta-5-twitch-viewers/",
+      "publishedAt": 1798592616514,
+      "firstSeen": 1798679016514
+    },
+    {
       "id": "n09aw1kx00gg",
       "title": "GTA 6 players discover hidden scam call center & bot farm but can't get revenge",
       "summary": "Players found an Ambrosia office with a bot farm and a 'Top Targets' wall that appears tied to Lucia's spam calls, but no mission lets you shut it down.",
@@ -31,6 +51,16 @@
       "url": "https://www.dexerto.com/gta/gta-6-players-discover-hidden-scam-call-center-bot-farm-but-cant-get-revenge-3440108/",
       "publishedAt": 1798576941908,
       "firstSeen": 1798598541908
+    },
+    {
+      "id": "n1uz6nw9jfkq",
+      "title": "YouTuber Any Austin Responds To Criticism For Vibe-Coding App Used In GTA 6 Video",
+      "summary": "Any Austin faced fan backlash after saying an AI model wrote the code for the bus-route app in his GTA 6 transit video, and he says he is reassessing his use of AI tools.",
+      "source": "Kotaku",
+      "category": "Community",
+      "url": "https://kotaku.com/youtuber-any-austin-responds-to-criticism-for-vibe-coding-app-used-in-gta-6-video-2001014458",
+      "publishedAt": 1798563816514,
+      "firstSeen": 1798679016514
     },
     {
       "id": "n29aaen1yqth",
@@ -71,43 +101,13 @@
       "url": "https://www.dexerto.com/gta/gta-6-players-think-airbnb-feature-was-scrapped-after-finding-clues-3439606/",
       "publishedAt": 1798470175940,
       "firstSeen": 1798484575940
-    },
-    {
-      "id": "n1ex88fv519f",
-      "title": "GTA 6 Glitch Lets You Keep Playing If Jason or Lucia Dies",
-      "summary": "Players found that carefully timed character switching at the moment of lethal damage hides the Wasted screen, so the surviving protagonist can keep playing.",
-      "source": "Game Rant",
-      "category": "Community",
-      "url": "https://gamerant.com/gta-6-glitch-keep-playing-jason-lucia-dies",
-      "publishedAt": 1798461342600,
-      "firstSeen": 1798547742600
-    },
-    {
-      "id": "n20ymhpt3yrh",
-      "title": "GTA 6 actor says playing video games is \"the definition of wasted time\"",
-      "summary": "Michael Jai White, who plays Kordell Grant, said in a VladTV interview that he hasn't played any of GTA 6 despite about three years of work on it.",
-      "source": "Dexerto",
-      "category": "Community",
-      "url": "https://www.dexerto.com/gta/gta-6-actor-says-playing-video-games-is-the-definition-of-wasted-time-3439453/",
-      "publishedAt": 1798458853299,
-      "firstSeen": 1798631653299
-    },
-    {
-      "id": "n1y8v95txg8o",
-      "title": "GTA 6 Money Glitch Is The Fastest Yet & Earns $10 Million in 5 Minutes With Yasmani",
-      "summary": "A newly shown exploit using a stash bag and ladder at Yasmani's shop reportedly earns about $10 million in under five minutes without sacrificing the original bag.",
-      "source": "ComicBook.com",
-      "category": "Community",
-      "url": "https://comicbook.com/gaming/feature/gta-6-money-glitch-is-the-fastest-yet-earns-10-million-in-5-minutes-with-yasmani/",
-      "publishedAt": 1798441375940,
-      "firstSeen": 1798484575940
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 91067,
-    "outputTokens": 696,
-    "searches": 3
+    "inputTokens": 92441,
+    "outputTokens": 1507,
+    "searches": 4
   },
-  "added": 1
+  "added": 3
 }
