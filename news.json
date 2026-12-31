@@ -1,7 +1,27 @@
 {
   "version": 1,
-  "fetchedAt": 1798679016514,
+  "fetchedAt": 1798709295645,
   "items": [
+    {
+      "id": "n0jhfodavqi8",
+      "title": "Real-World Company Responds After Appearing in GTA 6",
+      "summary": "Dataminer Tex2 found that a Whiffler Bus sign in GTA 6 copies a real TriMet (Portland transit) sign, including its actual lost-and-found phone number, and TriMet jokingly responded on Instagram while Rockstar stayed silent.",
+      "source": "Game Rant",
+      "category": "Community",
+      "url": "https://gamerant.com/real-world-company-responds-sign-gta-6/",
+      "publishedAt": 1798666095645,
+      "firstSeen": 1798709295645
+    },
+    {
+      "id": "n23bmbgvxf7e",
+      "title": "\"It's one thing to spend a lot of money, it's another thing to spend it this well\": GTA 6 is \"a smart game that assumes its players are smart,\" veteran dev says",
+      "summary": "Bithell Games head Mike Bithell praises GTA 6's immersion and the craft of its consistent world, calling it an \"anecdote engine.\"",
+      "source": "GamesRadar+",
+      "category": "Community",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/its-one-thing-to-spend-a-lot-of-money-its-another-thing-to-spend-it-this-well-gta-6-is-a-smart-game-that-assumes-its-players-are-smart-veteran-dev-says/",
+      "publishedAt": 1798655295645,
+      "firstSeen": 1798709295645
+    },
     {
       "id": "n0sxnqv32uof",
       "title": "GTA 6 Chapter 3 has a secret character death cutscene that most players completely missed",
@@ -81,33 +101,13 @@
       "url": "https://gamerant.com/gta-6-update-vignette-yellow-filter-settings-options/",
       "publishedAt": 1798512141908,
       "firstSeen": 1798598541908
-    },
-    {
-      "id": "n20y2b5rz02g",
-      "title": "Rockstar Games Sued By Actor Over Use of His Alleged Likeness in GTA 6",
-      "summary": "Actor George Anthony Richardson is suing Rockstar for breach of contract and unjust enrichment, claiming the character \"Boobie\" Ike uses his likeness without fair compensation.",
-      "source": "ComicBook.com",
-      "category": "Community",
-      "url": "https://comicbook.com/gaming/news/rockstar-games-sued-by-actor-over-use-of-his-alleged-likeness-in-gta-6/",
-      "publishedAt": 1798487908442,
-      "firstSeen": 1798513108442
-    },
-    {
-      "id": "n0hs9ik5tj3l",
-      "title": "GTA 6 players think Airbnb feature was scrapped after finding clues",
-      "summary": "Players found a CribCrash parody of Airbnb around Leonida and theorize Rockstar cut a feature that let Jason and Lucia rent places to sleep, though nothing confirms it.",
-      "source": "Dexerto",
-      "category": "Community",
-      "url": "https://www.dexerto.com/gta/gta-6-players-think-airbnb-feature-was-scrapped-after-finding-clues-3439606/",
-      "publishedAt": 1798470175940,
-      "firstSeen": 1798484575940
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 92441,
-    "outputTokens": 1507,
-    "searches": 4
+    "inputTokens": 82085,
+    "outputTokens": 1209,
+    "searches": 3
   },
-  "added": 3
+  "added": 2
 }
