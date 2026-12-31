@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": 1798739693030,
+  "fetchedAt": 1798760275505,
   "items": [
     {
       "id": "n28h780jyhub",
@@ -13,6 +13,16 @@
       "firstSeen": 1798739693030
     },
     {
+      "id": "n1l2ob0n62qn",
+      "title": "Rockstar Responds to Boobie Ike GTA 6 Lawsuit",
+      "summary": "Court papers show Rockstar and Take-Two maintain that actor George Anthony Richardson's likeness wasn't used for Boobie Ike, and that only his voice was.",
+      "source": "Game Rant",
+      "category": "Community",
+      "url": "https://gamerant.com/rockstar-responds-boobie-ike-gta-6-lawsuit/",
+      "publishedAt": 1798724275505,
+      "firstSeen": 1798760275505
+    },
+    {
       "id": "n2c2603nnef1",
       "title": "GTA RP trademark for GTA 6 uncovered with \"expansion packs\" and more mentioned",
       "summary": "Take-Two filed a \"SixM\" trademark in the US and UK covering multiplayer server hosting, modding tools, user-generated content and virtual goods, which points to GTA 6 Online RP plans.",
@@ -21,6 +31,36 @@
       "url": "https://www.dexerto.com/gta/gta-rp-trademark-for-gta-6-uncovered-with-expansion-packs-and-more-mentioned-3440446/",
       "publishedAt": 1798718093030,
       "firstSeen": 1798739693030
+    },
+    {
+      "id": "n1wqgslgrzdy",
+      "title": "GTA 6 actor responds to backlash for calling gaming a \"waste of time\"",
+      "summary": "Michael Jai White, who plays Kordell Grant, said he was talking about himself as a non-gamer. He said he wasn't disrespecting other players or his work on the game.",
+      "source": "Dexerto",
+      "category": "Community",
+      "url": "https://www.dexerto.com/gta/gta-6-actor-responds-to-backlash-for-calling-gaming-a-waste-of-time-3440437/",
+      "publishedAt": 1798717075505,
+      "firstSeen": 1798760275505
+    },
+    {
+      "id": "n0qwt4z9q763",
+      "title": "GTA 6 Dataminers Claim To Have Discovered An Unused Setting That Addresses One Of The Game's Most Debated Features",
+      "summary": "Dataminers found a hidden \"Reduce Vignetting\" option that Rockstar could switch on in a future update. One dataminer has already hacked it on to show it working.",
+      "source": "Kotaku",
+      "category": "Patch",
+      "url": "https://kotaku.com/gta-6-dataminers-claim-theyve-found-a-currently-unused-setting-to-reduce-the-vignette-2001014820",
+      "publishedAt": 1798673875505,
+      "firstSeen": 1798760275505
+    },
+    {
+      "id": "n1m91k8b602z",
+      "title": "GTA 6 Fan Shows Off Super-Accurate Vicki Cosplay",
+      "summary": "A fan's cosplay of the side character Vicki has drawn attention. The article also touches on the expected 2027 online mode and on single-player expansions.",
+      "source": "Game Rant",
+      "category": "Community",
+      "url": "https://gamerant.com/gta-6-vicki-cosplay",
+      "publishedAt": 1798673875505,
+      "firstSeen": 1798760275505
     },
     {
       "id": "n0jhfodavqi8",
@@ -61,53 +101,13 @@
       "url": "https://www.dexerto.com/gta/gta-6-chapter-3-has-a-secret-character-death-cutscene-that-most-players-completely-missed-3440312/",
       "publishedAt": 1798648454297,
       "firstSeen": 1798659254297
-    },
-    {
-      "id": "n1q9brtowys1",
-      "title": "Devs hope GTA 6 gives other games the confidence to be weird",
-      "summary": "Developers say GTA 6's success despite its friction-heavy systems and odd side missions could encourage other studios to take bigger creative risks.",
-      "source": "GamesRadar+",
-      "category": "Community",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/devs-hope-gta-6-gives-other-games-the-confidence-to-be-weird-you-dont-have-to-sand-off-the-weirdness-or-the-meanness-or-the-stupid-s-in-order-to-have-broad-appeal/",
-      "publishedAt": 1798646616514,
-      "firstSeen": 1798679016514
-    },
-    {
-      "id": "n1gg1zmvftz8",
-      "title": "GTA 6 has secretly made relationship system even harder in new update",
-      "summary": "Dataminer Tex2 says a recent patch quietly nerfed relationship points from many activities and halved the decay timer from six in-game hours to three, without any mention in the patch notes.",
-      "source": "Dexerto",
-      "category": "Patch",
-      "url": "https://dexerto.com/gta/gta-6-has-secretly-made-relationship-system-even-harder-in-new-update-3440142",
-      "publishedAt": 1798624453299,
-      "firstSeen": 1798631653299
-    },
-    {
-      "id": "n0nszjikoiq8",
-      "title": "GTA 6 Has Already Fallen Behind GTA 5 in a Big Way",
-      "summary": "GTA 6 is trailing GTA 5 in Twitch viewership because roleplay streamers have no GTA 6 RP mode yet, though Take-Two's recent SixM trademark filing hints one is coming.",
-      "source": "GameRant",
-      "category": "Community",
-      "url": "https://gamerant.com/gta-6-gta-5-twitch-viewers/",
-      "publishedAt": 1798592616514,
-      "firstSeen": 1798679016514
-    },
-    {
-      "id": "n09aw1kx00gg",
-      "title": "GTA 6 players discover hidden scam call center & bot farm but can't get revenge",
-      "summary": "Players found an Ambrosia office with a bot farm and a 'Top Targets' wall that appears tied to Lucia's spam calls, but no mission lets you shut it down.",
-      "source": "Dexerto",
-      "category": "Community",
-      "url": "https://www.dexerto.com/gta/gta-6-players-discover-hidden-scam-call-center-bot-farm-but-cant-get-revenge-3440108/",
-      "publishedAt": 1798576941908,
-      "firstSeen": 1798598541908
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 115062,
-    "outputTokens": 1361,
+    "inputTokens": 113018,
+    "outputTokens": 1455,
     "searches": 4
   },
-  "added": 3
+  "added": 4
 }
