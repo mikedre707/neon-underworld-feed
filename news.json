@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": 1798786651256,
+  "fetchedAt": 1798821773040,
   "items": [
     {
       "id": "n2dh1vshvh4b",
@@ -31,6 +31,16 @@
       "url": "https://thegamer.com/gta-6-rafi-silver-karim-actor-chapter-4-big-moment-ad-lib-rockstar",
       "publishedAt": 1798736093030,
       "firstSeen": 1798739693030
+    },
+    {
+      "id": "n1fpttq3ogvx",
+      "title": "GTA Online weekly update (December 31)",
+      "summary": "This week's GTA Online event schedule runs December 31 to January 6, with the Übermacht SC1 as the Prize Ride and triple rewards on Snowball Deathmatches and festive Adversary Modes.",
+      "source": "Dexerto",
+      "category": "Update",
+      "url": "https://www.dexerto.com/gta/gta-online-weekly-update-patch-notes-1498644/",
+      "publishedAt": 1798735373040,
+      "firstSeen": 1798821773040
     },
     {
       "id": "n1l2ob0n62qn",
@@ -91,23 +101,13 @@
       "url": "https://gamerant.com/gta-6-vicki-cosplay",
       "publishedAt": 1798673875505,
       "firstSeen": 1798760275505
-    },
-    {
-      "id": "n0jhfodavqi8",
-      "title": "Real-World Company Responds After Appearing in GTA 6",
-      "summary": "Dataminer Tex2 found that a Whiffler Bus sign in GTA 6 copies a real TriMet (Portland transit) sign, including its actual lost-and-found phone number, and TriMet jokingly responded on Instagram while Rockstar stayed silent.",
-      "source": "Game Rant",
-      "category": "Community",
-      "url": "https://gamerant.com/real-world-company-responds-sign-gta-6/",
-      "publishedAt": 1798666095645,
-      "firstSeen": 1798709295645
     }
   ],
-  "model": "claude-sonnet-5-5",
+  "model": "claude-opus-4-8",
   "usage": {
-    "inputTokens": 81237,
-    "outputTokens": 1073,
-    "searches": 3
+    "inputTokens": 87811,
+    "outputTokens": 886,
+    "searches": 4
   },
-  "added": 3
+  "added": 1
 }
