@@ -1,7 +1,27 @@
 {
   "version": 1,
-  "fetchedAt": 1798821773040,
+  "fetchedAt": 1798846804493,
   "items": [
+    {
+      "id": "n1vnloqzmftt",
+      "title": "GTA 6's Real Dimez Has Some Extra Content You May Have Missed",
+      "summary": "A hidden part of the Real Dimez questline unlocks if you listen to the Drunk Kings in-game podcast after the rapper's feud with DWNPLY, which has interviews with both sides.",
+      "source": "Game Rant",
+      "category": "Community",
+      "url": "https://gamerant.com/gta-6-real-dimez-podcast-episode-missed-explained/",
+      "publishedAt": 1798810804493,
+      "firstSeen": 1798846804493
+    },
+    {
+      "id": "n0v7m2uu2dhw",
+      "title": "January 7 Could Be a Very Exciting Day for GTA 6 Players",
+      "summary": "Take-Two CEO Strauss Zelnick and Geoff Keighley give a CES 2027 keynote on January 7, which could bring news about GTA 6 Online, though nothing is confirmed.",
+      "source": "Game Rant",
+      "category": "Update",
+      "url": "https://gamerant.com/gta-6-online-strauss-zelnick-ces-keynote-january-7-2027/",
+      "publishedAt": 1798803604493,
+      "firstSeen": 1798846804493
+    },
     {
       "id": "n2dh1vshvh4b",
       "title": "It's Official: Grand Theft Auto 6 Has Beaten Skyrim",
@@ -81,33 +101,13 @@
       "url": "https://gamerant.com/gta-6-bank-vault-no-armored-truck-trick",
       "publishedAt": 1798700251256,
       "firstSeen": 1798786651256
-    },
-    {
-      "id": "n0qwt4z9q763",
-      "title": "GTA 6 Dataminers Claim To Have Discovered An Unused Setting That Addresses One Of The Game's Most Debated Features",
-      "summary": "Dataminers found a hidden \"Reduce Vignetting\" option that Rockstar could switch on in a future update. One dataminer has already hacked it on to show it working.",
-      "source": "Kotaku",
-      "category": "Patch",
-      "url": "https://kotaku.com/gta-6-dataminers-claim-theyve-found-a-currently-unused-setting-to-reduce-the-vignette-2001014820",
-      "publishedAt": 1798673875505,
-      "firstSeen": 1798760275505
-    },
-    {
-      "id": "n1m91k8b602z",
-      "title": "GTA 6 Fan Shows Off Super-Accurate Vicki Cosplay",
-      "summary": "A fan's cosplay of the side character Vicki has drawn attention. The article also touches on the expected 2027 online mode and on single-player expansions.",
-      "source": "Game Rant",
-      "category": "Community",
-      "url": "https://gamerant.com/gta-6-vicki-cosplay",
-      "publishedAt": 1798673875505,
-      "firstSeen": 1798760275505
     }
   ],
-  "model": "claude-opus-4-8",
+  "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 87811,
-    "outputTokens": 886,
+    "inputTokens": 110774,
+    "outputTokens": 1400,
     "searches": 4
   },
-  "added": 1
+  "added": 2
 }
