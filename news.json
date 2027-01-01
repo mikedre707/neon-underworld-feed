@@ -1,7 +1,27 @@
 {
   "version": 1,
-  "fetchedAt": 1798760275505,
+  "fetchedAt": 1798786651256,
   "items": [
+    {
+      "id": "n2dh1vshvh4b",
+      "title": "It's Official: Grand Theft Auto 6 Has Beaten Skyrim",
+      "summary": "Alinea Analytics estimates GTA 6 has sold 65.4 million copies in 40 days, which puts it ahead of Skyrim and The Witcher 3 at 65 million each.",
+      "source": "Game Rant",
+      "category": "Update",
+      "url": "https://gamerant.com/gta-6-beats-skyrim/",
+      "publishedAt": 1798768651256,
+      "firstSeen": 1798786651256
+    },
+    {
+      "id": "n1n1tiou666h",
+      "title": "GTA 6 Player Finds Floating Beta Gun Developers Forgot About",
+      "summary": "Players found an untextured assault rifle with no collision floating above a Rockridge gas station roof, which looks like a leftover beta asset.",
+      "source": "Game Rant",
+      "category": "Community",
+      "url": "https://gamerant.com/gta-6-beta-floating-gun/",
+      "publishedAt": 1798757851256,
+      "firstSeen": 1798786651256
+    },
     {
       "id": "n28h780jyhub",
       "title": "Rafi Silver Ad-Libbed GTA 6's Most Important Karim Scene",
@@ -43,6 +63,16 @@
       "firstSeen": 1798760275505
     },
     {
+      "id": "n039wegm9c12",
+      "title": "GTA 6's New Bank Vault Trick Could Unlock Bigger Heist Payouts",
+      "summary": "Shooting the handle of the Ocean Beach Fleeca Bank vault from a specific angle opens it without waiting for an armored truck, and Game Rant says it tested the trick and it works.",
+      "source": "Game Rant",
+      "category": "Community",
+      "url": "https://gamerant.com/gta-6-bank-vault-no-armored-truck-trick",
+      "publishedAt": 1798700251256,
+      "firstSeen": 1798786651256
+    },
+    {
       "id": "n0qwt4z9q763",
       "title": "GTA 6 Dataminers Claim To Have Discovered An Unused Setting That Addresses One Of The Game's Most Debated Features",
       "summary": "Dataminers found a hidden \"Reduce Vignetting\" option that Rockstar could switch on in a future update. One dataminer has already hacked it on to show it working.",
@@ -71,43 +101,13 @@
       "url": "https://gamerant.com/real-world-company-responds-sign-gta-6/",
       "publishedAt": 1798666095645,
       "firstSeen": 1798709295645
-    },
-    {
-      "id": "n23bmbgvxf7e",
-      "title": "\"It's one thing to spend a lot of money, it's another thing to spend it this well\": GTA 6 is \"a smart game that assumes its players are smart,\" veteran dev says",
-      "summary": "Bithell Games head Mike Bithell praises GTA 6's immersion and the craft of its consistent world, calling it an \"anecdote engine.\"",
-      "source": "GamesRadar+",
-      "category": "Community",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/its-one-thing-to-spend-a-lot-of-money-its-another-thing-to-spend-it-this-well-gta-6-is-a-smart-game-that-assumes-its-players-are-smart-veteran-dev-says/",
-      "publishedAt": 1798655295645,
-      "firstSeen": 1798709295645
-    },
-    {
-      "id": "n2awtgw9te7q",
-      "title": "Hot Dog Infinite Money Glitch in GTA 6",
-      "summary": "A guide to a new stash bag duplication exploit at Emerald Springs that uses two hot dogs and still works after the December 8 update.",
-      "source": "Game Rant",
-      "category": "Community",
-      "url": "https://gamerant.com/gta-6-hot-dog-infinite-money-stash-bag-glitch/",
-      "publishedAt": 1798653293030,
-      "firstSeen": 1798739693030
-    },
-    {
-      "id": "n0sxnqv32uof",
-      "title": "GTA 6 Chapter 3 has a secret character death cutscene that most players completely missed",
-      "summary": "Players found that Gil Reynolds can be killed during the Chapter 3 Safe Word mission, and Rockstar added an alternate cutscene for that outcome.",
-      "source": "Dexerto",
-      "category": "Community",
-      "url": "https://www.dexerto.com/gta/gta-6-chapter-3-has-a-secret-character-death-cutscene-that-most-players-completely-missed-3440312/",
-      "publishedAt": 1798648454297,
-      "firstSeen": 1798659254297
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 113018,
-    "outputTokens": 1455,
-    "searches": 4
+    "inputTokens": 81237,
+    "outputTokens": 1073,
+    "searches": 3
   },
-  "added": 4
+  "added": 3
 }
