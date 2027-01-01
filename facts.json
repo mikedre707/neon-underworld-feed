@@ -1,156 +1,150 @@
 {
   "version": 1,
-  "fetchedAt": 1798752771537,
+  "fetchedAt": 1798804305950,
   "items": [
     {
       "topic": "story",
-      "fact": "The campaign has five chapters and 93 story missions, according to Push Square's count, though other outlets list 91 once optional missions are excluded.",
-      "source": "pushsquare.com",
-      "url": "https://www.pushsquare.com/guides/gta-6-chapters-and-story-missions"
-    },
-    {
-      "topic": "story",
-      "fact": "By one count the 91 main missions break down as 22, 11, 26, 25 and 7 across the five chapters, and the story follows Jason and Lucia through Leonida's criminal underworld.",
-      "source": "thegamer.com",
-      "url": "https://www.thegamer.com/grand-theft-auto-all-story-missions-list-guide/"
-    },
-    {
-      "topic": "story",
-      "fact": "Chapter 1 is set in the Leonida Keys, Chapter 2 in Port Gellhorn, and Chapters 3 to 5 mostly in Vice City. Chapter 5 is the 7-mission finale chapter, ending with 'The End of the Road'.",
+      "fact": "The campaign has five chapters: Just Like Paradise, Paradise Lost, Tits Ass Drug Money, Vice City Baby, and Top of the World, Ma. They are set in the Leonida Keys, Port Gellhorn, and Vice City.",
       "source": "gamesradar.com",
       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-mission-list/"
     },
     {
+      "topic": "story",
+      "fact": "TheGamer counts 91 main story missions. They split 22, 11, 26, 25 and 7 across Chapters 1 to 5. Other outlets give slightly different totals, and Push Square lists 93.",
+      "source": "thegamer.com",
+      "url": "https://www.thegamer.com/grand-theft-auto-all-story-missions-list-guide/"
+    },
+    {
       "topic": "characters",
-      "fact": "Jason and Lucia are the two playable leads. Chapter 2 introduces Moses, the mechanic who buys stolen cars, and Dunk, who buys loot, and Chapter 3 brings in Randy, who deals in high-end car theft.",
-      "source": "gamespot.com",
-      "url": "https://www.gamespot.com/articles/best-ways-to-make-money-fast-in-gta-6/"
+      "fact": "The story follows the duo Jason and Lucia through Leonida's criminal underworld.",
+      "source": "thegamer.com",
+      "url": "https://www.thegamer.com/grand-theft-auto-all-story-missions-list-guide/"
+    },
+    {
+      "topic": "characters",
+      "fact": "Key supporting characters include Cal, Brian, Donnie, Dre'Quan, Raul, Boobie, Moses, Randy, and Vicki, and each one appears in specific story missions.",
+      "source": "pcgamer.com",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
     },
     {
       "topic": "map",
-      "fact": "Leonida is divided into five counties, and collectible cards are spread across all of them.",
+      "fact": "Collectibles are spread across five counties of Leonida. Regions named in guides include Key Lento in the Keys, Port Gellhorn, Hamlet, Capri, and Vice City.",
       "source": "gamerant.com",
       "url": "https://gamerant.com/gta-6-what-do-collectible-cards-how-sell-where/"
     },
     {
-      "topic": "map",
-      "fact": "Chapter 1 takes place in Mariana County around Key Lento, Hamlet and Watson Bay. Chapter 2 moves to Kelly County, with Port Gellhorn, Ambrosia and Buckskin Swamp.",
-      "source": "gamespot.com",
-      "url": "https://www.gamespot.com/articles/gta-6-collectible-cards-mariana-county/"
-    },
-    {
-      "topic": "map",
-      "fact": "The Vice City area includes districts such as Little Cuba, Downtown, Balsero, Rockridge, Crosstown, Washington Beach, Vice Beach and Ocean Beach, plus Catalan Bay with Catalan Key and Port Vice City.",
-      "source": "gamespot.com",
-      "url": "https://www.gamespot.com/articles/gta-6-collectible-cards-vice-dale-county-vice-city/"
-    },
-    {
       "topic": "collectibles",
-      "fact": "There are 18 collectible card sets totalling about 480 cards, and they are the game's most plentiful collectible. Dexerto's map pins 483.",
+      "fact": "There are 18 collectible card sets, and GameSpot puts the total at 480 cards. The sets run from sports teams to dancers and comics.",
       "source": "gamespot.com",
       "url": "https://www.gamespot.com/articles/gta-6-collectible-cards-mariana-county/"
     },
     {
       "topic": "collectibles",
-      "fact": "The game has 27 unique magazines, books and comics, and none of them are missable. You get no trophy or achievement for finding them all.",
+      "fact": "You only need to complete 15 of the 18 card sets to count toward 100% completion.",
+      "source": "pushsquare.com",
+      "url": "https://www.pushsquare.com/guides/gta-6-trophy-guide-and-roadmap"
+    },
+    {
+      "topic": "collectibles",
+      "fact": "There are 27 unique magazines, books and comics. None are missable, and there is no trophy for finding them all.",
       "source": "gamerant.com",
       "url": "https://gamerant.com/gta-6-comics-magazines-books-all-locations/"
     },
     {
       "topic": "collectibles",
-      "fact": "There are 35 WAiNK Curiosities, which are small odd objects or bits of infrastructure scattered around Leonida.",
-      "source": "pushsquare.com",
-      "url": "https://www.pushsquare.com/guides/gta-6-waink-curiosities-locations"
+      "fact": "There are seven Book Swap spots across the regions. They are not marked on the map, and the game tracks only how many you have collected.",
+      "source": "gamerant.com",
+      "url": "https://gamerant.com/all-book-swap-locations-in-gta-6/"
+    },
+    {
+      "topic": "activities",
+      "fact": "Underwater treasure hunting unlocks after the Island Dreams mission, when you visit Kenton in Key Lento. You dive shipwrecks and sell the loot to him.",
+      "source": "dexerto.com",
+      "url": "https://www.dexerto.com/wikis/gta-6/how-to-make-money-fast/"
+    },
+    {
+      "topic": "activities",
+      "fact": "Races at Gellhorn Raceway are open once you sign up with the organizer and finish a supervised lap. Winning pays cash, but you need a vehicle that meets the event's requirements.",
+      "source": "comicbook.com",
+      "url": "https://comicbook.com/gaming/list/how-to-make-money-early-in-gta-6-with-without-glitches/"
     },
     {
       "topic": "money",
-      "fact": "Rival gang hideouts and illegal operations are among the best early earners, and hovering over one on the map shows its security level and potential score. You can fence loot such as narcotics, jewelry and marked bills.",
+      "fact": "Robberies are the fastest money source. The map's Robberies index shows the potential take and key valuables for each target.",
       "source": "gamesradar.com",
       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-make-money-fast/"
     },
     {
       "topic": "money",
-      "fact": "From Chapter 2, stolen cars sell to Moses. Chapter 3 adds Randy, who gives you key-cloning tools and a wish list of higher-end cars, and the payout is bigger if you keep the car in good condition.",
-      "source": "gamespot.com",
-      "url": "https://www.gamespot.com/articles/best-ways-to-make-money-fast-in-gta-6/"
+      "fact": "Large bank vault robberies can pay up to $200,000. They need Chapter 4, the side quest 'That's Where The Money Is...', and two Payday Loan jobs.",
+      "source": "dexerto.com",
+      "url": "https://www.dexerto.com/wikis/gta-6/how-to-make-money-fast/"
     },
     {
       "topic": "money",
-      "fact": "From Chapter 4, vault robberies can pay over $200k at once but trigger an automatic 4-star wanted level. Tyrone is the best fence for narcotics, and Yasmani is the best for jewelry and marked bills.",
-      "source": "gamerant.com",
-      "url": "https://gamerant.com/gta-6-how-to-make-money-fast/"
+      "fact": "Moses buys stolen cars from Chapter 2, but only ones without trackers. Guides report roughly $1,000 to $5,000 per car.",
+      "source": "videogameschronicle.com",
+      "url": "https://www.videogameschronicle.com/guide/how-to-make-money-in-gta-6/"
     },
     {
-      "topic": "activities",
-      "fact": "Side activities include treasure diving for Kenton, demolition derby and circuit races, hunting for Bret, and delivery flights for Pilot Pete that pay $10,000-$20,000.",
-      "source": "pcgamer.com",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/"
+      "topic": "vehicles",
+      "fact": "Randy's Wish List has 18 high-end sports cars that pay $30,000 or more each. It unlocks partway through Chapter 3.",
+      "source": "insider-gaming.com",
+      "url": "https://insider-gaming.com/gta-6-money-making/"
     },
     {
-      "topic": "activities",
-      "fact": "Dirt-track racing is at the Thrillbilly Mud Club in North Kelly County, and circuit racing is at Gellhorn Motorsports Park.",
+      "topic": "vehicles",
+      "fact": "Check for trackers with the WAiNK app before boosting a car, because tracked vehicles cannot be sold to Moses. Stealing parked, unalarmed cars with the Slim Jim helps you avoid police.",
       "source": "thegamer.com",
-      "url": "https://www.thegamer.com/grand-theft-auto-6-how-to-get-rich-without-completing-missions/"
-    },
-    {
-      "topic": "vehicles",
-      "fact": "Stolen cars with trackers can't be sold to Moses early on. Randy's wish list eventually unlocks the ability to sell cars with advanced trackers.",
-      "source": "gamerant.com",
-      "url": "https://gamerant.com/gta-6-how-to-make-money-fast/"
-    },
-    {
-      "topic": "vehicles",
-      "fact": "Vans have 10 stash bag slots, which makes them the best vehicle for hauling loot.",
-      "source": "pcgamer.com",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-infinite-money-glitch/"
+      "url": "https://www.thegamer.com/grand-theft-auto-6-make-money-fast/"
     },
     {
       "topic": "tips",
-      "fact": "Deposit cash at ATMs through the BuckMe app, and use Family Savings for money that can't be lost, though you can't withdraw it.",
+      "fact": "Tourist Trap is the Chapter 1 point of no return. Finish the pink-icon missions before you start it, because some timed tasks are locked out for good after it.",
+      "source": "gamesradar.com",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-tourist-trap/"
+    },
+    {
+      "topic": "tips",
+      "fact": "In Chapter 2, pay off the motel manager Linda quickly, because the checkout fee rises the longer you wait. Grab the motel's collectibles before the chapter ends with Checking Out.",
+      "source": "gamespot.com",
+      "url": "https://www.gamespot.com/articles/gta-6-dont-finish-chapter-2-before-doing-these-things/"
+    },
+    {
+      "topic": "tips",
+      "fact": "Complete 'Bad Driver!' before starting 'Power Play'. Killing Felipe pays $20,000 immediately, while sparing him leads to a follow-up mission and a car.",
+      "source": "comicbook.com",
+      "url": "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
+    },
+    {
+      "topic": "tips",
+      "fact": "Deposit cash through BuckMe at ATMs regularly so you don't lose it if you get busted or wasted.",
       "source": "dotesports.com",
       "url": "https://dotesports.com/gta/guides/best-ways-to-make-money-early-in-gta-6"
     },
     {
-      "topic": "tips",
-      "fact": "In Chapter 4, if you want the 'Bad Driver!' mission rewards, complete it before starting 'Power Play'. Killing Felipe pays $20,000, and sparing him leads to a follow-up car mission.",
-      "source": "comicbook.com",
-      "url": "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
-    },
-    {
-      "topic": "tips",
-      "fact": "Pick up the five magazines and books in Jason's house before you lose access to it. Also grab Donnie's H&L .38 revolver from the car trunk in 'Don Gone' before disposing of the car.",
-      "source": "comicbook.com",
-      "url": "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
+      "topic": "patches",
+      "fact": "Update 1.003.000 (Nov. 30) added no new content and listed 117 fixes. They covered audio, crashes, black screens, a Chapter 2 time-of-day bug, weather, and blocked BuckMe interest payments.",
+      "source": "forbes.com",
+      "url": "https://www.forbes.com/sites/brianmazique/2026/12/01/rockstars-new-gta-6-update-doesnt-add-anything-it-tries-to-unstick-the-story-the-weather-and-the-crashes/"
     },
     {
       "topic": "patches",
-      "fact": "The December 8 update (930.087.001) fixes soft-locks in Fully Catered, Power Play and The Cartel Heist, plus autosave, player model and wanted-level issues.",
-      "source": "gamerant.com",
-      "url": "https://gamerant.com/gta-6-update-patch-notes-december-8-2026/"
-    },
-    {
-      "topic": "patches",
-      "fact": "The December 8 update also patched a known money glitch.",
+      "fact": "The Dec. 8 update (930.087.001) fixed softlocks in Fully Catered, Power Play, and The Cartel Heist. It also improved autosaves and fixed wanted-level problems.",
       "source": "gamesradar.com",
       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-update-patch-notes/"
     },
     {
       "topic": "patches",
-      "fact": "The November 30 update (01.003.000) was the biggest so far. It fixed progress-blocking bugs, crashes, weather, GPS problems and a Quick Resume frame-rate glitch on Xbox.",
-      "source": "gamerant.com",
-      "url": "https://gamerant.com/new-gta-6-update-patch-notes-november-30-2026/"
-    },
-    {
-      "topic": "patches",
-      "fact": "The first post-launch patch, 1.002.002 on November 23, mainly fixed crashes, autosaving, weather and phone calls that didn't trigger story missions.",
-      "source": "comicbook.com",
-      "url": "https://comicbook.com/gaming/news/gta-6-grand-theft-auto-vi-update-patch-notes-ps5-xbox-november-23/"
+      "fact": "Some players lost early progress to autosave failures, and the first post-launch patch (01.002.002) targeted this. VGC advises pausing to save manually.",
+      "source": "videogameschronicle.com",
+      "url": "https://www.videogameschronicle.com/news/grand-theft-auto-6-has-received-a-new-patch-which-fixes-autosaving/"
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 104155,
-    "outputTokens": 3206,
+    "inputTokens": 94109,
+    "outputTokens": 3308,
     "searches": 4
   }
 }
