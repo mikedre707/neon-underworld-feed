@@ -1,7 +1,27 @@
 {
   "version": 1,
-  "fetchedAt": 1798846804493,
+  "fetchedAt": 1798870874304,
   "items": [
+    {
+      "id": "n1b6rjfzp87z",
+      "title": "GTA 6 Players Reveal the Hardest Place to Rob",
+      "summary": "A Reddit thread named the Thirsty Wolf biker bar as the toughest robbery location, and players shared tips such as using police distractions to clear it.",
+      "source": "ComicBook.com",
+      "category": "Community",
+      "url": "https://comicbook.com/gaming/news/gta-6-players-reveal-the-hardest-place-to-rob/",
+      "publishedAt": 1798838474304,
+      "firstSeen": 1798870874304
+    },
+    {
+      "id": "n0iyibazvovo",
+      "title": "GTA 6 Leaker Cyberleek Still Hasn't Been Caught",
+      "summary": "Months after the pre-launch leaks, Take-Two's subpoenas haven't identified Cyberleek, who last leaked on Nov 23 by releasing an Xbox build executable that enabled unofficial PC recompilation projects.",
+      "source": "Game Rant",
+      "category": "Leak",
+      "url": "https://gamerant.com/gta-6-leaker-cyberleek-still-not-caught/",
+      "publishedAt": 1798827674304,
+      "firstSeen": 1798870874304
+    },
     {
       "id": "n1vnloqzmftt",
       "title": "GTA 6's Real Dimez Has Some Extra Content You May Have Missed",
@@ -21,6 +41,16 @@
       "url": "https://gamerant.com/gta-6-online-strauss-zelnick-ces-keynote-january-7-2027/",
       "publishedAt": 1798803604493,
       "firstSeen": 1798846804493
+    },
+    {
+      "id": "n1a1mglpgt2o",
+      "title": "GTA 6 Has a New Infinite Money Glitch That Involves Hot Dogs",
+      "summary": "Players found a hot dog and stash bag exploit that reportedly boosts a bag's value to hundreds of thousands of dollars and survived the December 8 patch.",
+      "source": "ComicBook.com",
+      "category": "Community",
+      "url": "https://comicbook.com/gaming/news/gta-6-has-a-new-infinite-money-glitch-that-involves-hot-dogs-heres-how-you-do-it/",
+      "publishedAt": 1798784474304,
+      "firstSeen": 1798870874304
     },
     {
       "id": "n2dh1vshvh4b",
@@ -71,43 +101,13 @@
       "url": "https://gamerant.com/rockstar-responds-boobie-ike-gta-6-lawsuit/",
       "publishedAt": 1798724275505,
       "firstSeen": 1798760275505
-    },
-    {
-      "id": "n2c2603nnef1",
-      "title": "GTA RP trademark for GTA 6 uncovered with \"expansion packs\" and more mentioned",
-      "summary": "Take-Two filed a \"SixM\" trademark in the US and UK covering multiplayer server hosting, modding tools, user-generated content and virtual goods, which points to GTA 6 Online RP plans.",
-      "source": "Dexerto",
-      "category": "Leak",
-      "url": "https://www.dexerto.com/gta/gta-rp-trademark-for-gta-6-uncovered-with-expansion-packs-and-more-mentioned-3440446/",
-      "publishedAt": 1798718093030,
-      "firstSeen": 1798739693030
-    },
-    {
-      "id": "n1wqgslgrzdy",
-      "title": "GTA 6 actor responds to backlash for calling gaming a \"waste of time\"",
-      "summary": "Michael Jai White, who plays Kordell Grant, said he was talking about himself as a non-gamer. He said he wasn't disrespecting other players or his work on the game.",
-      "source": "Dexerto",
-      "category": "Community",
-      "url": "https://www.dexerto.com/gta/gta-6-actor-responds-to-backlash-for-calling-gaming-a-waste-of-time-3440437/",
-      "publishedAt": 1798717075505,
-      "firstSeen": 1798760275505
-    },
-    {
-      "id": "n039wegm9c12",
-      "title": "GTA 6's New Bank Vault Trick Could Unlock Bigger Heist Payouts",
-      "summary": "Shooting the handle of the Ocean Beach Fleeca Bank vault from a specific angle opens it without waiting for an armored truck, and Game Rant says it tested the trick and it works.",
-      "source": "Game Rant",
-      "category": "Community",
-      "url": "https://gamerant.com/gta-6-bank-vault-no-armored-truck-trick",
-      "publishedAt": 1798700251256,
-      "firstSeen": 1798786651256
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 110774,
-    "outputTokens": 1400,
-    "searches": 4
+    "inputTokens": 84323,
+    "outputTokens": 964,
+    "searches": 3
   },
-  "added": 2
+  "added": 3
 }
