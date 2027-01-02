@@ -1,7 +1,37 @@
 {
   "version": 1,
-  "fetchedAt": 1798870874304,
+  "fetchedAt": 1798903271027,
   "items": [
+    {
+      "id": "n0wbzr81439g",
+      "title": "A Far-Fetched 'GTA 6' Storyline Has Now Come To The Real World",
+      "summary": "Forbes compares GTA 6's Cellerica vape side story, in which the vapes are laced with crack, to a real Sydney case of cannabis vapes laced with a powerful synthetic opioid.",
+      "source": "Forbes",
+      "category": "Community",
+      "url": "https://www.forbes.com/sites/paultassi/2027/01/02/a-far-fetched-gta-6-storyline-has-now-come-to-the-real-world/",
+      "publishedAt": 1798881671027,
+      "firstSeen": 1798903271027
+    },
+    {
+      "id": "n16zfjtc7g7z",
+      "title": "GTA 6 Fan Spots Hidden Message During Secret UFO Encounter",
+      "summary": "A Reddit user found that the UFO at the end of the alien quest blinks \"thank you\" in Morse code, and Bud's headlamp also flashes a message.",
+      "source": "TheGamer",
+      "category": "Community",
+      "url": "https://www.thegamer.com/gta-6-ufo-hidden-message/",
+      "publishedAt": 1798874471027,
+      "firstSeen": 1798903271027
+    },
+    {
+      "id": "n1uz1xvs2n6c",
+      "title": "All Key Lento Serial Killer Crime Scene Locations in GTA 6 (& Who Are They?)",
+      "summary": "Players have found crime scenes that point to a possible fourth serial killer in Key Lento, with Mandy and Dexter Morgan as the main suspects.",
+      "source": "Game Rant",
+      "category": "Community",
+      "url": "https://gamerant.com/gta-6-key-lento-serial-killer-locations/",
+      "publishedAt": 1798852871027,
+      "firstSeen": 1798903271027
+    },
     {
       "id": "n1b6rjfzp87z",
       "title": "GTA 6 Players Reveal the Hardest Place to Rob",
@@ -71,42 +101,12 @@
       "url": "https://gamerant.com/gta-6-beta-floating-gun/",
       "publishedAt": 1798757851256,
       "firstSeen": 1798786651256
-    },
-    {
-      "id": "n28h780jyhub",
-      "title": "Rafi Silver Ad-Libbed GTA 6's Most Important Karim Scene",
-      "summary": "The actor who plays Karim says he had input on the character's pivotal Chapter 4 moment, and that Rockstar kept an ad-libbed line of his.",
-      "source": "TheGamer",
-      "category": "Community",
-      "url": "https://thegamer.com/gta-6-rafi-silver-karim-actor-chapter-4-big-moment-ad-lib-rockstar",
-      "publishedAt": 1798736093030,
-      "firstSeen": 1798739693030
-    },
-    {
-      "id": "n1fpttq3ogvx",
-      "title": "GTA Online weekly update (December 31)",
-      "summary": "This week's GTA Online event schedule runs December 31 to January 6, with the Übermacht SC1 as the Prize Ride and triple rewards on Snowball Deathmatches and festive Adversary Modes.",
-      "source": "Dexerto",
-      "category": "Update",
-      "url": "https://www.dexerto.com/gta/gta-online-weekly-update-patch-notes-1498644/",
-      "publishedAt": 1798735373040,
-      "firstSeen": 1798821773040
-    },
-    {
-      "id": "n1l2ob0n62qn",
-      "title": "Rockstar Responds to Boobie Ike GTA 6 Lawsuit",
-      "summary": "Court papers show Rockstar and Take-Two maintain that actor George Anthony Richardson's likeness wasn't used for Boobie Ike, and that only his voice was.",
-      "source": "Game Rant",
-      "category": "Community",
-      "url": "https://gamerant.com/rockstar-responds-boobie-ike-gta-6-lawsuit/",
-      "publishedAt": 1798724275505,
-      "firstSeen": 1798760275505
     }
   ],
   "model": "claude-sonnet-5-5",
   "usage": {
-    "inputTokens": 84323,
-    "outputTokens": 964,
+    "inputTokens": 81801,
+    "outputTokens": 1007,
     "searches": 3
   },
   "added": 3
